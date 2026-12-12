@@ -1,0 +1,68 @@
+{
+  "run_timestamp": "2026-12-13 00:22:46",
+  "tables": {
+    "dim_customers": {
+      "raw_rows": 2711,
+      "clean_rows": 2684,
+      "dropped_rows": 27
+    },
+    "fact_mrr_monthly": {
+      "raw_rows": 21849,
+      "clean_rows": 21511,
+      "dropped_rows": 338
+    },
+    "fact_onboarding_events": {
+      "raw_rows": 10195,
+      "clean_rows": 10195,
+      "dropped_rows": 0
+    },
+    "fact_support_tickets": {
+      "raw_rows": 6330,
+      "clean_rows": 6330,
+      "dropped_rows": 0
+    },
+    "fact_ab_experiment": {
+      "raw_rows": 1162,
+      "clean_rows": 1162,
+      "dropped_rows": 0
+    }
+  },
+  "issues_remediated": [
+    {
+      "table": "dim_customers",
+      "issue": "Duplicate signup rows removed",
+      "count": 27,
+      "severity": "High"
+    },
+    {
+      "table": "dim_customers",
+      "issue": "Acquisition channel casing/whitespace standardized",
+      "count": 90,
+      "severity": "Medium"
+    },
+    {
+      "table": "dim_customers",
+      "issue": "Missing/N/A regions imputed as 'Unknown'",
+      "count": 52,
+      "severity": "Low"
+    },
+    {
+      "table": "fact_mrr_monthly",
+      "issue": "Duplicate webhook invoices deduplicated",
+      "count": 265,
+      "severity": "High"
+    },
+    {
+      "table": "fact_mrr_monthly",
+      "issue": "Corrupted negative-MRR billing error rows quarantined",
+      "count": 73,
+      "severity": "Critical"
+    },
+    {
+      "table": "fact_mrr_monthly",
+      "issue": "Non-ISO billing_month strings normalized (YYYY/MM -> YYYY-MM)",
+      "count": 420,
+      "severity": "Medium"
+    }
+  ]
+}

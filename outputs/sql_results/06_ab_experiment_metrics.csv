@@ -1,0 +1,9 @@
+segment_type,segment_value,variant,sample_size,activated_users,activation_rate_pct,retained_60d_users,retention_60d_pct,avg_mrr_at_day_60
+ALL,All Plans,control,591,224,37.9,485,82.06,65.6
+ALL,All Plans,treatment,571,290,50.79,497,87.04,64.63
+PLAN_TIER,Business,control,144,70,48.61,125,86.81,167.04
+PLAN_TIER,Business,treatment,124,78,62.9,109,87.9,169.65
+PLAN_TIER,Pro,control,215,84,39.07,179,83.26,52.38
+PLAN_TIER,Pro,treatment,215,108,50.23,189,87.91,55.91
+PLAN_TIER,Starter,control,232,70,30.17,181,78.02,14.88
+PLAN_TIER,Starter,treatment,232,104,44.83,199,85.78,16.58

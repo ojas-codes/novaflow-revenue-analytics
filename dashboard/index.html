@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaFlow Revenue &amp; Retention Intelligence — Executive Analytics Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">NF</div>
+      <div>
+        <h1>NovaFlow Revenue &amp; Retention Intelligence</h1>
+        <p>End-to-End SaaS Analytics &middot; 24 Months (Jan 2025 &ndash; Dec 2026) &middot; PostgreSQL + Python + Experimentation</p>
+      </div>
+    </div>
+    <div class="topbar-controls" aria-label="Global dashboard filters">
+      <select id="filter-channel" class="filter-select" aria-label="Filter by acquisition channel">
+        <option value="ALL">All Channels</option>
+      </select>
+      <select id="filter-plan" class="filter-select" aria-label="Filter by plan tier">
+        <option value="ALL">All Plans</option>
+        <option value="Starter">Starter ($19)</option>
+        <option value="Pro">Pro ($49)</option>
+        <option value="Business">Business ($129)</option>
+      </select>
+      <select id="filter-billing" class="filter-select" aria-label="Filter by billing cycle">
+        <option value="ALL">All Billing Cycles</option>
+        <option value="Monthly">Monthly</option>
+        <option value="Annual">Annual</option>
+      </select>
+      <button id="theme-toggle" class="btn" type="button">Light Mode</button>
+    </div>
+  </header>
+
+  <nav class="tabs-wrap" role="tablist" aria-label="Analytics sections">
+    <button class="tab-btn active" role="tab" data-tab="overview">Executive Overview</button>
+    <button class="tab-btn" role="tab" data-tab="cohorts">Cohort Retention &amp; LTV</button>
+    <button class="tab-btn" role="tab" data-tab="churn">Churn Diagnostics &amp; At-Risk Radar</button>
+    <button class="tab-btn" role="tab" data-tab="ab">A/B Experiment Lab</button>
+    <button class="tab-btn" role="tab" data-tab="sql">SQL &amp; Data Quality Lineage</button>
+    <button class="tab-btn" role="tab" data-tab="recs">Executive Recommendations</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: EXECUTIVE OVERVIEW -->
+    <section id="panel-overview" class="tab-panel active">
+      <div id="filter-banner" class="filter-banner">
+        <span id="filter-banner-text"></span>
+        <button id="reset-filters-btn" class="btn" type="button">Reset Filters</button>
+      </div>
+
+      <div id="overview-kpis" class="kpi-grid"></div>
+
+      <div class="grid-12">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">MRR Growth Trajectory (24 Months)</h2>
+              <p class="card-subtitle">Hover points for ARR, active accounts &amp; monthly logo churn. Responds to top-bar slice filters.</p>
+            </div>
+          </div>
+          <div id="chart-mrr-trend" class="chart-box"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">MRR Waterfall Components (Last 12 Months)</h2>
+              <p class="card-subtitle">New + Expansion MRR vs. Churned + Contraction MRR</p>
+            </div>
+          </div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="legend-dot" style="background:var(--accent)"></span>New MRR</span>
+            <span class="legend-item"><span class="legend-dot" style="background:var(--green)"></span>Expansion MRR</span>
+            <span class="legend-item"><span class="legend-dot" style="background:var(--red)"></span>Churned &amp; Contraction</span>
+          </div>
+          <div id="chart-mrr-waterfall" class="chart-box"></div>
+        </div>
+      </div>
+
+      <div class="grid-12">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Acquisition Channel Unit Economics (The Vanity Metric Trap)</h2>
+              <p class="card-subtitle">Comparing CAC against true steady-state LTV (80% gross margin / monthly churn)</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Channel</th>
+                  <th class="num">Customers</th>
+                  <th class="num">7d Act.</th>
+                  <th class="num">Avg CAC</th>
+                  <th class="num">Est. LTV</th>
+                  <th class="num">LTV:CAC</th>
+                  <th class="num">Payback</th>
+                  <th class="num">Mo. Churn</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="channel-econ-tbody"></tbody>
+            </table>
+          </div>
+          <div class="insight-callout warn">
+            <strong>Key Finding:</strong> <em>Paid Social</em> looks attractive on raw CAC ($315 vs. $489 Paid Search) and drives the highest signup volume, but suffers 10.35%/mo churn and an unprofitable <strong>1.48x LTV:CAC</strong> (below the 3.0x SaaS threshold). Reallocating spend to Organic &amp; Partner channels yields 6&ndash;7x higher capital efficiency.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">7-Day Onboarding Activation Funnel</h2>
+              <p class="card-subtitle">Identifying the exact drop-off bottleneck before the "Aha Moment"</p>
+            </div>
+          </div>
+          <div id="funnel-bars"></div>
+          <div class="insight-callout">
+            <strong>Primary Bottleneck:</strong> The steepest drop-off occurs at <strong>Step 3 (Connected Integration within 7 days)</strong>. Customers who complete Steps 3 &amp; 4 retain at drastically higher rates and generate ~6x higher lifetime value.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: COHORT RETENTION -->
+    <section id="panel-cohorts" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Average Retention Decay: Logo Retention vs. Net Dollar Retention</h2>
+            <p class="card-subtitle">Expansion MRR from seat additions &amp; tier upgrades cushions logo churn across Months 0&ndash;12</p>
+          </div>
+          <div class="chart-legend" style="margin:0">
+            <span class="legend-item"><span class="legend-dot" style="background:var(--green)"></span>Net Dollar Retention %</span>
+            <span class="legend-item"><span class="legend-dot" style="background:var(--accent)"></span>Logo Retention %</span>
+          </div>
+        </div>
+        <div id="chart-retention-curve" class="chart-box"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Monthly Signup Cohort Retention Heatmap (M0 &ndash; M12)</h2>
+            <p class="card-subtitle">Switch between Customer Logo Retention % and Net Dollar Retention %</p>
+          </div>
+          <select id="cohort-metric-select" class="filter-select" aria-label="Choose cohort metric">
+            <option value="logo_retention_pct">Logo Retention %</option>
+            <option value="net_dollar_retention_pct">Net Dollar Retention %</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table id="cohort-table" class="cohort-table"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: CHURN DIAGNOSTICS & AT-RISK RADAR -->
+    <section id="panel-churn" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Driver 1: 7-Day Activation ("Aha Moment" Cliff)</h2>
+              <p class="card-subtitle">Activated accounts integrate a tool + invite a teammate within 7 days</p>
+            </div>
+          </div>
+          <div id="driver-activation"></div>
+          <div class="insight-callout good">
+            Activated accounts churn <strong>~4x less</strong> per month and deliver ~6x higher estimated LTV than unactivated signups.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Driver 2: Billing Cycle Commitment</h2>
+              <p class="card-subtitle">Annual contracts vs. Monthly self-serve billing churn rate</p>
+            </div>
+          </div>
+          <div id="driver-billing"></div>
+          <div class="insight-callout">
+            Converting tenured Monthly Pro &amp; Business accounts to Annual billing is one of the fastest high-margin retention levers.
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Driver 3: Support Ticket Friction (Survivorship-Bias-Free Panel)</h2>
+              <p class="card-subtitle">Monthly churn conditioned on slow (&gt;24h FRT) or unresolved tickets in trailing 60 days</p>
+            </div>
+          </div>
+          <div id="driver-friction"></div>
+          <div class="insight-callout warn">
+            <strong>Methodological Rigor:</strong> Measured at the customer-month panel level (not naive lifetime totals) to eliminate survivorship bias. 2+ recent friction tickets triples monthly churn risk (4.3% &rarr; 13.3%).
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Leading Indicator: 30-Day Pre-Churn Usage Decay</h2>
+              <p class="card-subtitle">Active days per 30d drop &gt;50% one full month BEFORE cancellation</p>
+            </div>
+          </div>
+          <div id="driver-usage-decay"></div>
+          <div class="insight-callout good">
+            <strong>Actionable Window:</strong> Usage collapses from 13.6 active days to <strong>6.0 days</strong> one month before churn, giving Customer Success a 30-day early-warning intervention window.
+          </div>
+        </div>
+      </div>
+
+      <div id="health-segments" class="kpi-grid"></div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">High-Value At-Risk Accounts Radar (Top 40 by ARR)</h2>
+            <p class="card-subtitle">Active accounts with Health Score &lt; 48 and MRR &ge; $49 requiring immediate CSM outreach</p>
+          </div>
+          <input id="at-risk-search" class="search-input" type="search" placeholder="Search company, ID, plan, channel..." aria-label="Search at-risk accounts" />
+        </div>
+        <div class="table-wrap" style="max-height:460px;overflow-y:auto">
+          <table>
+            <thead>
+              <tr>
+                <th>Account ID</th>
+                <th>Company</th>
+                <th>Plan &amp; Billing</th>
+                <th>Channel</th>
+                <th class="num">ARR at Risk</th>
+                <th class="num">Usage (MoM &Delta;)</th>
+                <th class="num">Bad Tix (60d)</th>
+                <th class="num">Health</th>
+                <th>Recommended CS Play</th>
+              </tr>
+            </thead>
+            <tbody id="at-risk-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: A/B EXPERIMENT LAB -->
+    <section id="panel-ab" class="tab-panel">
+      <div class="card" style="border-color:color-mix(in srgb, var(--green) 45%, transparent)">
+        <div class="card-header" style="margin-bottom:0">
+          <div>
+            <span class="badge badge-green" style="margin-bottom:6px">EXPERIMENT DECISION: TARGETED ROLLOUT (STARTER &amp; PRO)</span>
+            <h2 class="card-title">Experiment: Guided Interactive Onboarding Checklist (<code>guided_onboarding_v2</code>)</h2>
+            <p class="card-subtitle">50/50 randomized controlled test across 1,162 new signups (Feb &ndash; Oct 2026) with complete 60-day post-assignment observation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="ab-kpis" class="kpi-grid"></div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">95% Confidence Intervals for Treatment Lift (Forest Plot)</h2>
+            <p class="card-subtitle">Intervals strictly right of the red 0 pp line are statistically significant at &alpha; = 0.05</p>
+          </div>
+          <div class="chart-legend" style="margin:0">
+            <span class="legend-item"><span class="legend-dot" style="background:var(--accent)"></span>7-Day Activation Lift (pp)</span>
+            <span class="legend-item"><span class="legend-dot" style="background:var(--green)"></span>60-Day Retention (Sig.)</span>
+            <span class="legend-item"><span class="legend-dot" style="background:var(--amber)"></span>60-Day Retention (Not Sig.)</span>
+          </div>
+        </div>
+        <div id="chart-ab-forest" class="chart-box"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Subgroup Heterogeneity Readout (By Plan Tier)</h2>
+            <p class="card-subtitle">Why a Senior Analyst slices experiment results before recommending a blanket rollout</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Segment</th>
+                <th class="num">Total N</th>
+                <th class="num">7d Activation (C &rarr; T)</th>
+                <th class="num">Act. Lift</th>
+                <th>Act. Significance</th>
+                <th class="num">60d Retention (C &rarr; T)</th>
+                <th class="num">Ret. Lift [95% CI]</th>
+                <th>Ret. Significance</th>
+              </tr>
+            </thead>
+            <tbody id="ab-plan-tbody"></tbody>
+          </table>
+        </div>
+        <div class="insight-callout good">
+          <strong>Strategic Nuance:</strong> While overall 60-day retention improved significantly (+4.98pp, p = 0.019), slicing by tier reveals the lift is concentrated in self-serve <strong>Starter (+7.76pp, p = 0.030)</strong> and <strong>Pro (+4.65pp directional)</strong>, whereas <strong>Business (+1.10pp, p = 0.788)</strong> already benefits from human onboarding calls. Ship immediately to Starter &amp; Pro!
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: SQL & DATA LINEAGE -->
+    <section id="panel-sql" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">PostgreSQL Data Warehouse Tables</h2>
+              <p class="card-subtitle">Normalized star schema with primary/foreign keys, CHECK constraints &amp; BI CSV exports</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Table</th>
+                  <th class="num">Raw Rows</th>
+                  <th class="num">Clean Rows</th>
+                  <th class="num">Dropped</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="dq-tables-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Automated Data Quality Audit Log</h2>
+              <p class="card-subtitle">Real-world anomalies detected and remediated by <code>02_data_cleaning_and_etl.py</code></p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Table</th>
+                  <th>Issue Remediated</th>
+                  <th class="num">Records</th>
+                  <th>Severity</th>
+                </tr>
+              </thead>
+              <tbody id="dq-issues-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">Production PostgreSQL Analytics Suite Inspector</h2>
+            <p class="card-subtitle">All 7 PostgreSQL scripts (schema DDL + 6 analytics queries) targeting <code>novaflow_dw</code></p>
+          </div>
+          <button id="copy-sql-btn" class="btn" type="button">Copy SQL</button>
+        </div>
+        <div class="sql-layout">
+          <div id="sql-file-list" class="sql-list"></div>
+          <div>
+            <div style="font-size:12px;color:var(--text-muted);margin-bottom:6px;font-family:var(--font-mono)" id="sql-code-title"></div>
+            <pre id="sql-code-viewer" class="code-block"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: EXECUTIVE RECOMMENDATIONS -->
+    <section id="panel-recs" class="tab-panel">
+      <div class="card" style="background:linear-gradient(135deg, var(--bg-card), color-mix(in srgb, var(--green) 10%, var(--bg-card)))">
+        <div style="font-size:12px;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-muted);margin-bottom:4px">
+          Prioritized FY27 Growth &amp; Retention Roadmap
+        </div>
+        <h2 id="rec-total-headline" style="margin:0 0 6px;font-size:24px"></h2>
+        <p style="margin:0;font-size:13.5px;color:var(--text-muted)">
+          Every dollar projection below is computed directly from observed PostgreSQL warehouse metrics and A/B test effect sizes with conservative realization haircuts.
+        </p>
+      </div>
+
+      <div id="rec-cards-container"></div>
+    </section>
+
+    <p class="footer-note">
+      NovaFlow Revenue &amp; Retention Intelligence &middot; Reproducible Portfolio Project (PostgreSQL + Python + Interactive BI)
+    </p>
+  </main>
+
+  <div id="chart-tooltip" role="status" aria-live="polite"></div>
+
+  <script src="dashboard_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

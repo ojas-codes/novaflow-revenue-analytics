@@ -1,0 +1,1745 @@
+customer_id,company_name,plan_tier,billing_cycle,acquisition_channel,mrr_usd,arr_usd,tenure_months,active_days_30d,usage_mom_delta_pct,bad_tickets_60d,health_score,customer_segment
+CUST-2184,Bloom HQ 50,Business,Monthly,Organic Search,237.0,2844.0,12,6,-45.5,0,29,At-Risk High Value
+CUST-2887,Cloud Media 74,Business,Monthly,Product-Led Viral,237.0,2844.0,6,7,-46.2,0,29,At-Risk High Value
+CUST-3318,Delta Ops 20,Business,Monthly,Product-Led Viral,231.0,2772.0,3,6,0.0,1,19,At-Risk High Value
+CUST-3240,Lumen Collective 39,Business,Monthly,Organic Search,225.0,2700.0,3,8,14.3,1,41,At-Risk High Value
+CUST-3247,Grid Partners 46,Business,Monthly,Product-Led Viral,225.0,2700.0,3,10,100.0,1,43,At-Risk High Value
+CUST-3109,Flux Partners 5,Business,Monthly,Product-Led Viral,219.0,2628.0,4,7,0.0,1,27,At-Risk High Value
+CUST-3381,Zenith Group 83,Business,Monthly,Paid Search,213.0,2556.0,2,10,0.0,1,25,At-Risk High Value
+CUST-2967,Echo Works 57,Business,Monthly,Paid Search,213.0,2556.0,5,4,-66.7,0,29,At-Risk High Value
+CUST-1910,Echo Ops 67,Business,Monthly,Paid Social,212.76,2553.12,14,5,400.0,1,27,At-Risk High Value
+CUST-1613,Orbit Works 61,Business,Annual,Paid Social,211.65,2539.8,17,6,50.0,0,45,At-Risk High Value
+CUST-2340,Halo Commerce 12,Business,Monthly,Organic Search,207.0,2484.0,10,1,-83.3,0,21,At-Risk High Value
+CUST-3298,Bright Media 0,Business,Monthly,Product-Led Viral,207.0,2484.0,3,11,-31.3,1,35,At-Risk High Value
+CUST-2509,Unity Works 84,Business,Annual,Paid Social,205.65,2467.8,9,3,-72.7,1,19,At-Risk High Value
+CUST-1982,Craft Media 42,Business,Annual,Organic Search,205.65,2467.8,14,6,100.0,1,27,At-Risk High Value
+CUST-1362,Echo Commerce 4,Business,Annual,Organic Search,205.65,2467.8,20,7,0.0,1,35,At-Risk High Value
+CUST-2450,Quanta Group 25,Business,Annual,Paid Social,205.65,2467.8,9,7,0.0,0,45,At-Risk High Value
+CUST-3428,Bright Ops 33,Business,Monthly,Organic Search,201.0,2412.0,2,5,-28.6,0,29,At-Risk High Value
+CUST-3556,Bright Ventures 64,Business,Monthly,Paid Social,201.0,2412.0,1,5,0.0,0,37,At-Risk High Value
+CUST-1710,Zenith Collective 61,Business,Monthly,Organic Search,201.0,2412.0,16,7,16.7,0,45,At-Risk High Value
+CUST-1512,Quanta Commerce 57,Business,Annual,Paid Search,199.65,2395.8,18,7,0.0,0,45,At-Risk High Value
+CUST-2840,Scale HQ 27,Business,Monthly,Organic Search,195.0,2340.0,6,7,-41.7,1,3,At-Risk High Value
+CUST-3052,Nexus Digital 45,Business,Monthly,Organic Search,195.0,2340.0,5,7,-30.0,0,21,At-Risk High Value
+CUST-2069,Orbit Works 32,Business,Annual,Partner Referral,193.65,2323.8,13,6,-33.3,0,37,At-Risk High Value
+CUST-1974,Halo Labs 34,Business,Annual,Paid Search,193.65,2323.8,14,6,-45.5,0,37,At-Risk High Value
+CUST-1673,Metric Collective 24,Business,Annual,Product-Led Viral,193.65,2323.8,16,9,-30.8,1,41,At-Risk High Value
+CUST-1506,Forge Partners 51,Business,Annual,Paid Search,190.13,2281.56,18,2,-60.0,1,3,At-Risk High Value
+CUST-3498,Quanta Systems 6,Business,Monthly,Paid Social,189.0,2268.0,2,7,-30.0,0,29,At-Risk High Value
+CUST-2986,Pivot Ventures 76,Business,Monthly,Paid Social,189.0,2268.0,5,5,-16.7,0,37,At-Risk High Value
+CUST-1042,Echo Commerce 72,Business,Monthly,Product-Led Viral,189.0,2268.0,24,5,25.0,0,45,At-Risk High Value
+CUST-2975,Ridge Media 65,Business,Annual,Product-Led Viral,187.65,2251.8,5,5,-50.0,2,1,At-Risk High Value
+CUST-1129,Metric Digital 62,Business,Monthly,Organic Search,185.77,2229.24,23,9,-25.0,2,41,At-Risk High Value
+CUST-3140,Strata Systems 36,Business,Monthly,Paid Search,183.0,2196.0,4,7,-63.2,1,11,At-Risk High Value
+CUST-2661,Quanta Co 42,Business,Monthly,Product-Led Viral,183.0,2196.0,8,0,-100.0,0,21,At-Risk High Value
+CUST-3342,Strata Digital 44,Business,Monthly,Organic Search,183.0,2196.0,3,8,-38.5,0,43,At-Risk High Value
+CUST-2006,Forge Commerce 66,Business,Annual,Paid Social,181.65,2179.8,13,3,-70.0,1,11,At-Risk High Value
+CUST-3099,Ion Digital 92,Business,Annual,Paid Social,181.65,2179.8,4,4,-71.4,1,19,At-Risk High Value
+CUST-3295,Vector Commerce 94,Business,Annual,Partner Referral,181.65,2179.8,3,2,-84.6,0,37,At-Risk High Value
+CUST-1024,Nexus Co 54,Business,Annual,Product-Led Viral,181.65,2179.8,24,9,200.0,1,41,At-Risk High Value
+CUST-2605,Halo Labs 83,Business,Monthly,Organic Search,177.0,2124.0,8,4,-42.9,1,0,At-Risk High Value
+CUST-2300,Apex Partners 69,Business,Monthly,Organic Search,177.0,2124.0,11,9,-30.8,0,43,At-Risk High Value
+CUST-2822,Strata HQ 9,Business,Monthly,Organic Search,177.0,2124.0,6,7,-12.5,0,45,At-Risk High Value
+CUST-3331,Flux Ops 33,Business,Annual,Partner Referral,175.65,2107.8,3,5,-37.5,0,37,At-Risk High Value
+CUST-2599,Lumen Interactive 77,Business,Annual,Paid Social,175.65,2107.8,8,6,-57.1,0,37,At-Risk High Value
+CUST-1654,Bloom Works 5,Business,Annual,Paid Social,175.65,2107.8,17,7,-46.2,0,45,At-Risk High Value
+CUST-1181,Bright Technologies 17,Business,Monthly,Paid Social,171.0,2052.0,22,9,-18.2,2,33,At-Risk High Value
+CUST-3535,Kite Media 43,Business,Monthly,Product-Led Viral,171.0,2052.0,1,4,0.0,0,45,At-Risk High Value
+CUST-3236,Shift Collective 35,Business,Annual,Organic Search,169.65,2035.8,3,7,-58.8,1,19,At-Risk High Value
+CUST-2422,Nexus Labs 94,Business,Annual,Paid Social,169.65,2035.8,10,6,-53.8,0,37,At-Risk High Value
+CUST-2952,Ridge Co 42,Business,Monthly,Partner Referral,167.28,2007.36,5,12,-36.8,2,35,At-Risk High Value
+CUST-2489,Unity Group 64,Business,Annual,Paid Search,163.65,1963.8,9,7,-58.8,1,27,At-Risk High Value
+CUST-1306,Ridge Analytics 45,Business,Monthly,Organic Search,157.8,1893.6,20,3,50.0,0,37,At-Risk High Value
+CUST-1260,Tempo Technologies 96,Business,Annual,Paid Social,155.98,1871.76,21,4,-63.6,1,19,At-Risk High Value
+CUST-3269,Pivot Analytics 68,Business,Annual,Product-Led Viral,151.65,1819.8,3,7,250.0,1,27,At-Risk High Value
+CUST-2813,Forge Solutions 0,Business,Annual,Product-Led Viral,151.65,1819.8,6,10,-33.3,1,35,At-Risk High Value
+CUST-3554,Apex Ventures 62,Business,Annual,Paid Search,151.65,1819.8,1,6,0.0,0,45,At-Risk High Value
+CUST-2927,Craft Studio 17,Business,Annual,Organic Search,151.65,1819.8,6,7,-41.7,0,45,At-Risk High Value
+CUST-3089,Scale Ops 82,Business,Annual,Organic Search,127.65,1531.8,4,6,0.0,1,45,At-Risk High Value
+CUST-1337,Vector Partners 76,Pro,Annual,Organic Search,77.65,931.8,20,8,-52.9,2,17,At-Risk High Value
+CUST-1388,Spark Ventures 30,Pro,Annual,Organic Search,73.65,883.8,20,0,-100.0,0,21,At-Risk High Value
+CUST-1220,Craft Solutions 56,Pro,Annual,Partner Referral,73.65,883.8,22,3,-25.0,0,45,At-Risk High Value
+CUST-1438,Grid Solutions 80,Pro,Monthly,Partner Referral,73.0,876.0,19,13,-18.8,1,45,At-Risk High Value
+CUST-1972,Kite HQ 32,Pro,Annual,Product-Led Viral,69.65,835.8,14,5,-28.6,1,27,At-Risk High Value
+CUST-1856,Shift Ops 13,Pro,Monthly,Product-Led Viral,69.0,828.0,15,3,-75.0,2,0,At-Risk High Value
+CUST-3678,Flux Group 89,Pro,Monthly,Partner Referral,69.0,828.0,1,0,0.0,1,11,At-Risk High Value
+CUST-3531,Strata Solutions 39,Pro,Monthly,Organic Search,69.0,828.0,1,0,0.0,1,11,At-Risk High Value
+CUST-2553,Ripple Digital 31,Pro,Monthly,Organic Search,69.0,828.0,9,4,-50.0,0,13,At-Risk High Value
+CUST-1485,Ridge Co 30,Pro,Monthly,Paid Social,69.0,828.0,18,6,-45.5,0,13,At-Risk High Value
+CUST-1331,Echo Group 70,Pro,Monthly,Organic Search,69.0,828.0,20,10,-23.1,2,17,At-Risk High Value
+CUST-2776,Nexus Technologies 60,Pro,Monthly,Partner Referral,69.0,828.0,7,7,-36.4,0,21,At-Risk High Value
+CUST-2728,Halo Media 12,Pro,Monthly,Organic Search,69.0,828.0,7,7,-53.3,0,21,At-Risk High Value
+CUST-2612,Delta Analytics 90,Pro,Monthly,Paid Social,69.0,828.0,8,8,-33.3,1,25,At-Risk High Value
+CUST-2758,Ion Analytics 42,Pro,Monthly,Paid Social,69.0,828.0,7,3,-66.7,0,29,At-Risk High Value
+CUST-3621,Unity Ventures 32,Pro,Monthly,Organic Search,69.0,828.0,1,7,0.0,0,29,At-Risk High Value
+CUST-3188,Tempo Co 84,Pro,Monthly,Paid Social,69.0,828.0,4,7,-30.0,0,29,At-Risk High Value
+CUST-2058,Nexus Media 21,Pro,Monthly,Paid Search,69.0,828.0,13,6,-57.1,0,31,At-Risk High Value
+CUST-1818,Scale Technologies 72,Pro,Monthly,Organic Search,69.0,828.0,15,7,-30.0,0,31,At-Risk High Value
+CUST-3334,Nexus Media 36,Pro,Monthly,Paid Search,69.0,828.0,3,8,-38.5,0,35,At-Risk High Value
+CUST-2361,Velo Solutions 33,Pro,Monthly,Paid Search,69.0,828.0,10,5,-28.6,0,37,At-Risk High Value
+CUST-3655,Orbit Technologies 66,Pro,Monthly,Partner Referral,69.0,828.0,1,7,0.0,0,37,At-Risk High Value
+CUST-2173,Kite HQ 39,Pro,Monthly,Organic Search,69.0,828.0,12,8,33.3,0,43,At-Risk High Value
+CUST-3682,Velo Partners 93,Pro,Monthly,Paid Search,69.0,828.0,1,9,0.0,0,43,At-Risk High Value
+CUST-3468,Ion Media 73,Pro,Monthly,Partner Referral,69.0,828.0,2,9,-10.0,0,43,At-Risk High Value
+CUST-2528,Bloom Interactive 6,Pro,Monthly,Partner Referral,69.0,828.0,9,10,-28.6,0,43,At-Risk High Value
+CUST-1805,Flux Ops 59,Pro,Monthly,Organic Search,69.0,828.0,15,13,-23.5,2,43,At-Risk High Value
+CUST-1736,Strata Media 87,Pro,Monthly,Paid Social,69.0,828.0,16,13,-31.6,0,45,At-Risk High Value
+CUST-2050,Quanta Works 13,Pro,Annual,Paid Search,65.65,787.8,13,12,71.4,1,43,At-Risk High Value
+CUST-3472,Crest Media 77,Pro,Monthly,Paid Search,65.0,780.0,2,6,-33.3,1,0,At-Risk High Value
+CUST-2408,Craft Analytics 80,Pro,Monthly,Product-Led Viral,65.0,780.0,10,6,-45.5,1,3,At-Risk High Value
+CUST-3306,Unity Interactive 8,Pro,Monthly,Partner Referral,65.0,780.0,3,2,-66.7,0,13,At-Risk High Value
+CUST-3231,Ion Ops 30,Pro,Monthly,Paid Search,65.0,780.0,3,3,-62.5,0,13,At-Risk High Value
+CUST-1745,Forge Works 96,Pro,Monthly,Organic Search,65.0,780.0,16,3,-62.5,0,13,At-Risk High Value
+CUST-3516,Unity Digital 24,Pro,Monthly,Partner Referral,65.0,780.0,2,7,-30.0,0,21,At-Risk High Value
+CUST-3105,Bloom Co 1,Pro,Monthly,Paid Social,65.0,780.0,4,1,0.0,0,29,At-Risk High Value
+CUST-3136,Wave Ventures 32,Pro,Monthly,Paid Social,65.0,780.0,4,4,-33.3,0,29,At-Risk High Value
+CUST-3680,Orbit Analytics 91,Pro,Monthly,Paid Search,65.0,780.0,1,6,0.0,0,29,At-Risk High Value
+CUST-3637,Halo Analytics 48,Pro,Monthly,Product-Led Viral,65.0,780.0,1,6,0.0,0,29,At-Risk High Value
+CUST-2842,Ion Interactive 29,Pro,Monthly,Organic Search,65.0,780.0,6,7,-22.2,0,29,At-Risk High Value
+CUST-2634,Shift Systems 15,Pro,Monthly,Partner Referral,65.0,780.0,8,6,0.0,0,37,At-Risk High Value
+CUST-3404,Flux Ops 9,Pro,Monthly,Paid Search,65.0,780.0,2,7,600.0,0,37,At-Risk High Value
+CUST-3135,Spark Systems 31,Pro,Monthly,Organic Search,65.0,780.0,4,11,-42.1,1,37,At-Risk High Value
+CUST-3649,Ridge Co 60,Pro,Monthly,Partner Referral,65.0,780.0,1,9,0.0,0,43,At-Risk High Value
+CUST-1191,Tempo Systems 27,Pro,Monthly,Organic Search,65.0,780.0,22,9,-30.8,0,43,At-Risk High Value
+CUST-3449,Nexus Group 54,Pro,Monthly,Organic Search,65.0,780.0,2,14,75.0,1,43,At-Risk High Value
+CUST-1847,Echo Ops 4,Pro,Monthly,Paid Social,65.0,780.0,15,6,0.0,0,45,At-Risk High Value
+CUST-3469,Nexus Co 74,Pro,Monthly,Organic Search,65.0,780.0,2,7,-12.5,0,45,At-Risk High Value
+CUST-2757,Apex Partners 41,Pro,Annual,Paid Social,61.65,739.8,7,6,-45.5,0,21,At-Risk High Value
+CUST-3415,Unity Digital 20,Pro,Annual,Partner Referral,61.65,739.8,2,7,-30.0,0,21,At-Risk High Value
+CUST-1587,Wave Technologies 35,Pro,Annual,Paid Social,61.65,739.8,17,7,-30.0,0,29,At-Risk High Value
+CUST-3154,Flux Co 50,Pro,Annual,Paid Social,61.65,739.8,4,8,0.0,1,33,At-Risk High Value
+CUST-3223,Scale Interactive 22,Pro,Annual,Organic Search,61.65,739.8,4,8,-20.0,1,33,At-Risk High Value
+CUST-1946,Tempo Systems 6,Pro,Annual,Paid Social,61.65,739.8,14,7,250.0,0,37,At-Risk High Value
+CUST-3011,Flux Solutions 4,Pro,Annual,Paid Search,61.65,739.8,5,8,14.3,1,41,At-Risk High Value
+CUST-3370,Lumen Commerce 72,Pro,Monthly,Paid Search,61.0,732.0,3,2,-71.4,1,0,At-Risk High Value
+CUST-3407,Halo Solutions 12,Pro,Monthly,Paid Search,61.0,732.0,2,4,-42.9,1,3,At-Risk High Value
+CUST-3620,Flux Technologies 31,Pro,Monthly,Organic Search,61.0,732.0,1,6,0.0,1,11,At-Risk High Value
+CUST-3409,Flux Studio 14,Pro,Monthly,Organic Search,61.0,732.0,2,2,-60.0,0,13,At-Risk High Value
+CUST-2104,Orbit Analytics 67,Pro,Monthly,Product-Led Viral,61.0,732.0,13,5,-44.4,0,13,At-Risk High Value
+CUST-3091,Echo Analytics 84,Pro,Monthly,Partner Referral,61.0,732.0,4,6,-45.5,0,13,At-Risk High Value
+CUST-2603,Ion Commerce 81,Pro,Monthly,Paid Social,61.0,732.0,8,6,-33.3,1,13,At-Risk High Value
+CUST-1923,Quanta Ventures 80,Pro,Monthly,Paid Social,61.0,732.0,14,7,0.0,1,27,At-Risk High Value
+CUST-3259,Vector Interactive 58,Pro,Monthly,Paid Social,61.0,732.0,3,8,-33.3,0,27,At-Risk High Value
+CUST-3564,Spark Studio 72,Pro,Monthly,Organic Search,61.0,732.0,1,9,0.0,1,33,At-Risk High Value
+CUST-2052,Bloom Studio 15,Pro,Monthly,Organic Search,61.0,732.0,13,9,-30.8,0,35,At-Risk High Value
+CUST-2018,Kite Digital 78,Pro,Monthly,Paid Search,61.0,732.0,13,10,25.0,2,35,At-Risk High Value
+CUST-3573,Strata Studio 81,Pro,Monthly,Paid Social,61.0,732.0,1,4,0.0,0,37,At-Risk High Value
+CUST-3555,Lumen Solutions 63,Pro,Monthly,Paid Search,61.0,732.0,1,4,0.0,0,37,At-Risk High Value
+CUST-3576,Echo HQ 84,Pro,Monthly,Paid Social,61.0,732.0,1,5,0.0,0,37,At-Risk High Value
+CUST-2446,Forge HQ 21,Pro,Monthly,Organic Search,61.0,732.0,9,7,-22.2,0,37,At-Risk High Value
+CUST-2478,Crest Studio 53,Pro,Monthly,Paid Search,61.0,732.0,9,10,-33.3,1,37,At-Risk High Value
+CUST-3157,Quanta Ventures 53,Pro,Monthly,Paid Social,61.0,732.0,4,9,12.5,0,43,At-Risk High Value
+CUST-2964,Cloud Interactive 54,Pro,Monthly,Paid Search,61.0,732.0,5,9,200.0,0,43,At-Risk High Value
+CUST-3673,Strata Co 84,Pro,Monthly,Organic Search,61.0,732.0,1,6,0.0,0,45,At-Risk High Value
+CUST-1882,Ripple Ventures 39,Pro,Annual,Organic Search,58.86,706.32,14,3,-57.1,0,21,At-Risk High Value
+CUST-3208,Metric Technologies 7,Pro,Annual,Organic Search,57.65,691.8,4,1,-83.3,1,3,At-Risk High Value
+CUST-2619,Craft Commerce 0,Pro,Annual,Organic Search,57.65,691.8,8,7,40.0,1,19,At-Risk High Value
+CUST-2780,Strata Ventures 64,Pro,Annual,Paid Social,57.65,691.8,7,2,-66.7,0,21,At-Risk High Value
+CUST-2678,Quanta Commerce 59,Pro,Annual,Organic Search,57.65,691.8,8,3,-40.0,0,21,At-Risk High Value
+CUST-2114,Tempo Commerce 77,Pro,Annual,Organic Search,57.65,691.8,12,3,-66.7,0,21,At-Risk High Value
+CUST-2637,Quanta Ventures 18,Pro,Annual,Paid Social,57.65,691.8,8,7,-50.0,0,21,At-Risk High Value
+CUST-1313,Pulse Systems 52,Pro,Annual,Paid Social,57.65,691.8,20,8,0.0,2,23,At-Risk High Value
+CUST-1959,Zenith Solutions 19,Pro,Annual,Paid Search,57.65,691.8,14,5,400.0,1,27,At-Risk High Value
+CUST-2652,Wave Systems 33,Pro,Annual,Organic Search,57.65,691.8,8,4,-63.6,0,29,At-Risk High Value
+CUST-2254,Craft Solutions 23,Pro,Annual,Paid Search,57.65,691.8,11,7,-30.0,0,29,At-Risk High Value
+CUST-1809,Spark Works 63,Pro,Annual,Paid Search,57.65,691.8,15,7,133.3,0,37,At-Risk High Value
+CUST-2267,Strata HQ 36,Pro,Annual,Organic Search,57.65,691.8,11,7,-30.0,0,37,At-Risk High Value
+CUST-2511,Tempo HQ 86,Pro,Annual,Partner Referral,57.65,691.8,9,6,-14.3,0,45,At-Risk High Value
+CUST-3196,Wave Co 92,Pro,Annual,Paid Social,57.65,691.8,4,6,-25.0,0,45,At-Risk High Value
+CUST-1723,Lumen Collective 74,Pro,Annual,Paid Social,57.65,691.8,16,7,-22.2,0,45,At-Risk High Value
+CUST-2296,Lumen Media 65,Pro,Annual,Organic Search,57.65,691.8,11,15,-42.3,2,45,At-Risk High Value
+CUST-3519,Delta Studio 27,Pro,Monthly,Organic Search,57.0,684.0,2,4,-50.0,1,0,At-Risk High Value
+CUST-2746,Unity Labs 30,Pro,Monthly,Paid Social,57.0,684.0,7,6,200.0,1,11,At-Risk High Value
+CUST-2000,Echo Media 60,Pro,Monthly,Partner Referral,57.0,684.0,13,4,-33.3,0,13,At-Risk High Value
+CUST-2234,Halo Analytics 3,Pro,Monthly,Paid Search,57.0,684.0,11,3,-62.5,0,21,At-Risk High Value
+CUST-3046,Kite Solutions 39,Pro,Monthly,Paid Search,57.0,684.0,5,3,-57.1,0,21,At-Risk High Value
+CUST-2961,Flux HQ 51,Pro,Monthly,Paid Search,57.0,684.0,5,5,-16.7,0,29,At-Risk High Value
+CUST-2189,Halo Group 55,Pro,Monthly,Organic Search,57.0,684.0,12,6,-14.3,0,29,At-Risk High Value
+CUST-2322,Crest Solutions 91,Pro,Monthly,Paid Social,57.0,684.0,11,7,-36.4,0,29,At-Risk High Value
+CUST-3064,Flux Group 57,Pro,Monthly,Organic Search,57.0,684.0,5,7,0.0,0,37,At-Risk High Value
+CUST-3356,Zenith Technologies 58,Pro,Monthly,Product-Led Viral,57.0,684.0,3,8,0.0,1,41,At-Risk High Value
+CUST-1025,Cloud Analytics 55,Pro,Monthly,Product-Led Viral,57.0,684.0,24,8,-38.5,0,43,At-Risk High Value
+CUST-3470,Strata Partners 75,Pro,Monthly,Paid Social,57.0,684.0,2,9,28.6,0,43,At-Risk High Value
+CUST-2369,Bright Media 41,Pro,Monthly,Paid Search,57.0,684.0,10,13,-7.1,1,43,At-Risk High Value
+CUST-1793,Nexus Group 47,Pro,Monthly,Paid Search,57.0,684.0,15,14,-33.3,1,45,At-Risk High Value
+CUST-1022,Ripple Technologies 52,Pro,Monthly,Organic Search,56.39,676.68,24,7,-22.2,0,45,At-Risk High Value
+CUST-3086,Halo Ventures 79,Pro,Monthly,Organic Search,54.58,654.96,4,8,0.0,0,43,At-Risk High Value
+CUST-3294,Orbit Co 93,Pro,Annual,Paid Search,53.65,643.8,3,2,-66.7,2,0,At-Risk High Value
+CUST-3027,Unity Works 20,Pro,Annual,Paid Social,53.65,643.8,5,2,-50.0,1,3,At-Risk High Value
+CUST-2479,Velo Ops 54,Pro,Annual,Product-Led Viral,53.65,643.8,9,5,-54.5,1,3,At-Risk High Value
+CUST-3309,Bright Studio 11,Pro,Annual,Organic Search,53.65,643.8,3,4,33.3,1,19,At-Risk High Value
+CUST-1787,Cloud Commerce 41,Pro,Annual,Product-Led Viral,53.65,643.8,15,2,-71.4,0,21,At-Risk High Value
+CUST-1889,Vector Media 46,Pro,Annual,Paid Search,53.65,643.8,14,7,-30.0,0,21,At-Risk High Value
+CUST-3323,Ion Analytics 25,Pro,Annual,Partner Referral,53.65,643.8,3,5,-37.5,0,29,At-Risk High Value
+CUST-2833,Spark Systems 20,Pro,Annual,Organic Search,53.65,643.8,6,6,-60.0,0,29,At-Risk High Value
+CUST-3622,Grid HQ 33,Pro,Annual,Paid Social,53.65,643.8,1,6,0.0,0,37,At-Risk High Value
+CUST-1816,Vector Commerce 70,Pro,Annual,Organic Search,53.65,643.8,15,8,-33.3,0,43,At-Risk High Value
+CUST-3569,Craft Partners 77,Pro,Annual,Organic Search,53.65,643.8,1,5,0.0,0,45,At-Risk High Value
+CUST-3496,Grid Works 4,Pro,Annual,Product-Led Viral,53.65,643.8,2,7,-12.5,0,45,At-Risk High Value
+CUST-1264,Unity Digital 3,Pro,Annual,Organic Search,53.65,643.8,21,7,-12.5,0,45,At-Risk High Value
+CUST-2238,Zenith Technologies 7,Pro,Monthly,Partner Referral,53.0,636.0,11,4,-60.0,1,3,At-Risk High Value
+CUST-2266,Vector Media 35,Pro,Monthly,Paid Search,53.0,636.0,11,9,80.0,1,25,At-Risk High Value
+CUST-2866,Craft Analytics 53,Pro,Monthly,Paid Social,53.0,636.0,6,6,-50.0,0,29,At-Risk High Value
+CUST-1592,Forge Digital 40,Pro,Monthly,Product-Led Viral,53.0,636.0,17,9,-10.0,0,43,At-Risk High Value
+CUST-1522,Vector Ops 67,Pro,Monthly,Organic Search,53.0,636.0,18,3,0.0,0,45,At-Risk High Value
+CUST-1572,Grid Solutions 20,Pro,Monthly,Paid Search,53.0,636.0,18,9,-35.7,0,45,At-Risk High Value
+CUST-2556,Orbit Solutions 34,Pro,Monthly,Paid Search,51.75,621.0,9,6,-57.1,0,21,At-Risk High Value
+CUST-2212,Halo Technologies 78,Pro,Monthly,Paid Search,51.75,621.0,12,9,12.5,1,33,At-Risk High Value
+CUST-1614,Nexus Partners 62,Pro,Annual,Partner Referral,49.65,595.8,17,3,-50.0,1,3,At-Risk High Value
+CUST-3173,Lumen Media 69,Pro,Annual,Partner Referral,49.65,595.8,4,2,-77.8,1,11,At-Risk High Value
+CUST-2945,Velo HQ 35,Pro,Annual,Partner Referral,49.65,595.8,6,2,-77.8,1,11,At-Risk High Value
+CUST-2539,Strata Group 17,Pro,Annual,Paid Social,49.65,595.8,9,2,-75.0,1,19,At-Risk High Value
+CUST-3165,Scale Solutions 61,Pro,Annual,Paid Search,49.65,595.8,4,4,0.0,1,19,At-Risk High Value
+CUST-1489,Pulse Digital 34,Pro,Annual,Organic Search,49.65,595.8,18,6,200.0,1,19,At-Risk High Value
+CUST-2810,Crest Partners 94,Pro,Annual,Partner Referral,49.65,595.8,7,6,-14.3,1,19,At-Risk High Value
+CUST-2002,Unity Collective 62,Pro,Annual,Paid Search,49.65,595.8,13,2,-80.0,0,29,At-Risk High Value
+CUST-2248,Zenith Co 17,Pro,Annual,Paid Search,49.65,595.8,11,8,14.3,1,33,At-Risk High Value
+CUST-3635,Bright Technologies 46,Pro,Annual,Paid Search,49.65,595.8,1,6,0.0,0,37,At-Risk High Value
+CUST-3227,Bright Collective 26,Pro,Annual,Paid Search,49.65,595.8,3,7,133.3,0,37,At-Risk High Value
+CUST-2738,Vector Collective 22,Pro,Annual,Paid Search,49.65,595.8,7,9,-18.2,1,41,At-Risk High Value
+CUST-3624,Apex Collective 35,Pro,Annual,Product-Led Viral,49.65,595.8,1,5,0.0,0,45,At-Risk High Value
+CUST-1492,Metric Analytics 37,Pro,Annual,Paid Search,49.65,595.8,18,6,200.0,0,45,At-Risk High Value
+CUST-1934,Halo Interactive 91,Pro,Annual,Paid Social,49.65,595.8,14,7,0.0,0,45,At-Risk High Value
+CUST-1792,Spark HQ 46,Pro,Annual,Paid Search,49.23,590.76,15,2,-71.4,0,29,At-Risk High Value
+CUST-1030,Ripple Group 60,Starter,Monthly,Paid Search,49.0,588.0,24,24,26.3,2,47,At-Risk High Value
+CUST-1231,Echo Solutions 67,Business,Monthly,Organic Search,321.0,3852.0,21,15,-21.1,0,97,Champions
+CUST-1481,Forge Systems 26,Business,Monthly,Organic Search,309.0,3708.0,18,19,-9.5,0,100,Champions
+CUST-1852,Vector Co 9,Business,Annual,Organic Search,277.65,3331.8,15,18,-14.3,0,100,Champions
+CUST-1890,Delta Digital 47,Business,Annual,Paid Search,277.65,3331.8,14,22,10.0,0,100,Champions
+CUST-2202,Bright Systems 68,Business,Monthly,Partner Referral,273.0,3276.0,12,17,30.8,0,97,Champions
+CUST-1404,Bright Technologies 46,Business,Annual,Organic Search,271.65,3259.8,19,15,-11.8,0,100,Champions
+CUST-2271,Ripple Group 40,Business,Monthly,Product-Led Viral,267.0,3204.0,11,13,8.3,1,69,Healthy Loyal
+CUST-1975,Orbit Works 35,Business,Monthly,Paid Search,267.0,3204.0,14,16,60.0,0,97,Champions
+CUST-2054,Shift Ventures 17,Business,Monthly,Partner Referral,267.0,3204.0,13,16,-15.8,0,97,Champions
+CUST-1261,Pulse Labs 0,Business,Monthly,Paid Search,267.0,3204.0,21,20,66.7,0,100,Champions
+CUST-2154,Apex Commerce 20,Business,Annual,Paid Social,265.65,3187.8,12,19,26.7,0,100,Champions
+CUST-2070,Crest Group 33,Business,Monthly,Product-Led Viral,261.0,3132.0,13,12,-29.4,0,87,Champions
+CUST-1932,Delta Labs 89,Business,Monthly,Organic Search,261.0,3132.0,14,24,9.1,0,100,Champions
+CUST-2164,Spark Works 30,Business,Monthly,Partner Referral,261.0,3132.0,12,25,-7.4,0,100,Champions
+CUST-1584,Halo Analytics 32,Business,Monthly,Partner Referral,261.0,3132.0,17,28,21.7,0,100,Champions
+CUST-2406,Craft Labs 78,Business,Monthly,Paid Social,255.0,3060.0,10,15,-31.8,0,81,Champions
+CUST-2111,Cloud Digital 74,Business,Monthly,Partner Referral,255.0,3060.0,12,19,0.0,0,100,Champions
+CUST-2083,Pivot Group 46,Business,Monthly,Partner Referral,255.0,3060.0,13,25,-16.7,0,100,Champions
+CUST-1122,Scale Labs 55,Business,Annual,Organic Search,253.65,3043.8,23,13,62.5,1,77,Healthy Loyal
+CUST-1625,Wave Ops 73,Business,Annual,Product-Led Viral,253.65,3043.8,17,18,-21.7,0,100,Champions
+CUST-1045,Cloud Works 75,Business,Annual,Partner Referral,253.65,3043.8,24,25,8.7,0,100,Champions
+CUST-1632,Orbit Technologies 80,Business,Monthly,Paid Search,249.0,2988.0,17,17,0.0,0,97,Champions
+CUST-1218,Ridge Technologies 54,Business,Monthly,Partner Referral,249.0,2988.0,22,19,0.0,0,100,Champions
+CUST-1790,Pivot Labs 44,Business,Monthly,Organic Search,249.0,2988.0,15,19,26.7,0,100,Champions
+CUST-1051,Grid Solutions 81,Business,Annual,Organic Search,247.65,2971.8,24,15,-11.8,0,100,Champions
+CUST-1442,Apex Works 84,Business,Annual,Partner Referral,247.65,2971.8,19,21,40.0,0,100,Champions
+CUST-1017,Pulse Collective 47,Business,Monthly,Product-Led Viral,243.0,2916.0,24,16,0.0,1,71,Healthy Loyal
+CUST-2274,Velo Works 43,Business,Monthly,Partner Referral,243.0,2916.0,11,12,-14.3,0,87,Champions
+CUST-2085,Ion Works 48,Business,Monthly,Partner Referral,243.0,2916.0,13,14,-17.6,0,97,Champions
+CUST-1909,Echo Analytics 66,Business,Monthly,Partner Referral,243.0,2916.0,14,19,5.6,0,100,Champions
+CUST-1633,Delta Partners 81,Business,Monthly,Organic Search,243.0,2916.0,17,20,11.1,0,100,Champions
+CUST-1567,Craft Co 15,Business,Annual,Organic Search,237.35,2848.2,18,16,-11.1,0,100,Champions
+CUST-3023,Nexus Media 16,Business,Monthly,Paid Search,237.0,2844.0,5,16,-30.4,1,63,Needs Attention
+CUST-1307,Orbit Works 46,Business,Monthly,Paid Search,237.0,2844.0,20,16,6.7,0,89,Champions
+CUST-1085,Crest Ventures 18,Business,Monthly,Product-Led Viral,237.0,2844.0,23,15,-11.8,0,97,Champions
+CUST-3153,Orbit Group 49,Business,Monthly,Organic Search,237.0,2844.0,4,18,5.9,0,97,Champions
+CUST-1834,Zenith Labs 88,Business,Monthly,Organic Search,237.0,2844.0,15,19,46.2,0,100,Champions
+CUST-2227,Kite Partners 93,Business,Monthly,Product-Led Viral,237.0,2844.0,11,19,5.6,0,100,Champions
+CUST-1556,Kite Co 4,Business,Monthly,Product-Led Viral,237.0,2844.0,18,30,42.9,0,100,Champions
+CUST-1589,Flux Digital 37,Business,Annual,Organic Search,235.65,2827.8,17,16,14.3,2,61,Needs Attention
+CUST-1883,Orbit Studio 40,Business,Annual,Partner Referral,235.65,2827.8,14,18,20.0,1,87,Champions
+CUST-2932,Nexus Solutions 22,Business,Annual,Organic Search,235.65,2827.8,6,21,5.0,0,100,Champions
+CUST-2442,Kite Labs 17,Business,Monthly,Product-Led Viral,231.0,2772.0,9,8,-11.1,0,59,Needs Attention
+CUST-2685,Shift Partners 66,Business,Monthly,Paid Social,231.0,2772.0,7,8,0.0,0,59,Needs Attention
+CUST-3338,Wave Co 40,Business,Monthly,Product-Led Viral,231.0,2772.0,3,15,-21.1,2,61,Needs Attention
+CUST-2996,Halo Analytics 86,Business,Monthly,Paid Search,231.0,2772.0,5,9,28.6,0,67,Healthy Loyal
+CUST-3142,Echo Collective 38,Business,Monthly,Partner Referral,231.0,2772.0,4,11,120.0,0,69,Healthy Loyal
+CUST-2870,Apex Group 57,Business,Monthly,Product-Led Viral,231.0,2772.0,6,12,-40.0,0,71,Healthy Loyal
+CUST-1475,Velo Co 20,Business,Monthly,Paid Search,231.0,2772.0,19,16,60.0,0,87,Champions
+CUST-2633,Pivot Labs 14,Business,Monthly,Organic Search,231.0,2772.0,8,14,-12.5,0,97,Champions
+CUST-2646,Metric Works 27,Business,Monthly,Partner Referral,231.0,2772.0,8,17,-19.0,0,97,Champions
+CUST-1770,Unity Works 24,Business,Monthly,Paid Search,231.0,2772.0,16,17,6.3,0,97,Champions
+CUST-2772,Grid Collective 56,Business,Monthly,Paid Search,231.0,2772.0,7,19,26.7,0,100,Champions
+CUST-3670,Crest HQ 81,Business,Monthly,Paid Search,231.0,2772.0,1,21,0.0,0,100,Champions
+CUST-2155,Apex Systems 21,Business,Monthly,Paid Social,231.0,2772.0,12,23,-8.0,0,100,Champions
+CUST-3049,Bloom Studio 42,Business,Monthly,Product-Led Viral,231.0,2772.0,5,26,23.8,0,100,Champions
+CUST-1706,Strata Media 57,Business,Monthly,Organic Search,230.71,2768.52,16,11,-8.3,1,69,Healthy Loyal
+CUST-1436,Forge HQ 78,Business,Annual,Organic Search,229.65,2755.8,19,14,-33.3,1,71,Healthy Loyal
+CUST-2491,Spark Collective 66,Business,Annual,Organic Search,229.65,2755.8,9,19,-34.5,0,99,Champions
+CUST-1624,Pulse Solutions 72,Business,Annual,Partner Referral,229.65,2755.8,17,17,-26.1,0,100,Champions
+CUST-1720,Ripple Interactive 71,Business,Annual,Partner Referral,229.65,2755.8,16,18,20.0,0,100,Champions
+CUST-3218,Spark Systems 17,Business,Monthly,Organic Search,225.0,2700.0,4,10,42.9,1,51,Needs Attention
+CUST-1860,Vector Systems 17,Business,Monthly,Organic Search,225.0,2700.0,15,8,-11.1,0,59,Needs Attention
+CUST-1922,Pivot Group 79,Business,Monthly,Organic Search,225.0,2700.0,14,10,11.1,0,69,Healthy Loyal
+CUST-2700,Ridge Interactive 81,Business,Monthly,Partner Referral,225.0,2700.0,7,10,11.1,0,77,Healthy Loyal
+CUST-2503,Spark Partners 78,Business,Monthly,Product-Led Viral,225.0,2700.0,9,14,40.0,0,97,Champions
+CUST-1499,Pivot Interactive 44,Business,Monthly,Organic Search,225.0,2700.0,18,16,-15.8,0,97,Champions
+CUST-3400,Pulse Ventures 5,Business,Monthly,Paid Search,225.0,2700.0,2,17,-5.6,0,97,Champions
+CUST-1407,Crest HQ 49,Business,Monthly,Organic Search,225.0,2700.0,19,17,6.3,0,97,Champions
+CUST-2949,Strata Group 39,Business,Monthly,Paid Search,225.0,2700.0,5,19,72.7,0,100,Champions
+CUST-1843,Craft Partners 0,Business,Monthly,Organic Search,225.0,2700.0,15,20,33.3,0,100,Champions
+CUST-3518,Pulse Ventures 26,Business,Monthly,Partner Referral,225.0,2700.0,2,20,5.3,0,100,Champions
+CUST-2318,Kite Technologies 87,Business,Monthly,Product-Led Viral,225.0,2700.0,11,22,15.8,0,100,Champions
+CUST-1798,Forge Ops 52,Business,Monthly,Organic Search,225.0,2700.0,15,22,15.8,0,100,Champions
+CUST-3075,Bloom Solutions 68,Business,Monthly,Paid Search,225.0,2700.0,5,23,-4.2,0,100,Champions
+CUST-1213,Quanta Commerce 49,Business,Annual,Organic Search,223.65,2683.8,22,8,-33.3,1,51,Needs Attention
+CUST-1134,Pulse Analytics 67,Business,Annual,Organic Search,223.65,2683.8,23,10,-9.1,1,51,Needs Attention
+CUST-1646,Crest Commerce 94,Business,Annual,Partner Referral,223.65,2683.8,17,12,20.0,1,59,Needs Attention
+CUST-1297,Strata Solutions 36,Business,Annual,Organic Search,223.65,2683.8,21,8,-20.0,0,67,Healthy Loyal
+CUST-1203,Metric HQ 39,Business,Annual,Organic Search,223.65,2683.8,22,12,-20.0,1,77,Healthy Loyal
+CUST-2347,Crest Collective 19,Business,Annual,Partner Referral,223.65,2683.8,10,16,-23.8,0,100,Champions
+CUST-1201,Delta Analytics 37,Business,Annual,Partner Referral,223.65,2683.8,22,17,54.5,0,100,Champions
+CUST-3028,Grid Ventures 21,Business,Monthly,Organic Search,219.0,2628.0,5,12,200.0,0,69,Healthy Loyal
+CUST-3022,Flux Systems 15,Business,Monthly,Partner Referral,219.0,2628.0,5,19,72.7,1,79,Champions
+CUST-3257,Bright Group 56,Business,Monthly,Partner Referral,219.0,2628.0,3,11,-8.3,0,87,Champions
+CUST-1943,Pulse Systems 3,Business,Monthly,Partner Referral,219.0,2628.0,14,12,20.0,0,87,Champions
+CUST-1636,Nexus Ventures 84,Business,Monthly,Paid Search,219.0,2628.0,17,13,62.5,0,87,Champions
+CUST-2726,Wave Co 10,Business,Monthly,Product-Led Viral,219.0,2628.0,7,15,0.0,0,87,Champions
+CUST-1105,Pulse Analytics 38,Business,Monthly,Paid Search,219.0,2628.0,23,16,0.0,0,97,Champions
+CUST-1033,Tempo Systems 63,Business,Monthly,Organic Search,219.0,2628.0,24,20,-13.0,0,97,Champions
+CUST-2343,Grid Partners 15,Business,Monthly,Product-Led Viral,219.0,2628.0,10,19,5.6,0,100,Champions
+CUST-1603,Forge Ops 51,Business,Monthly,Paid Social,219.0,2628.0,17,20,-13.0,0,100,Champions
+CUST-3128,Unity Media 24,Business,Monthly,Partner Referral,219.0,2628.0,4,21,50.0,0,100,Champions
+CUST-2834,Echo Solutions 21,Business,Monthly,Partner Referral,219.0,2628.0,6,22,0.0,0,100,Champions
+CUST-3388,Craft Studio 90,Business,Monthly,Paid Social,219.0,2628.0,2,23,9.5,0,100,Champions
+CUST-1244,Wave Media 80,Business,Monthly,Paid Search,219.0,2628.0,21,25,4.2,0,100,Champions
+CUST-1265,Velo Works 4,Business,Annual,Product-Led Viral,217.65,2611.8,21,4,0.0,0,53,Needs Attention
+CUST-1166,Bloom Co 2,Business,Annual,Organic Search,217.65,2611.8,22,8,-27.3,0,59,Needs Attention
+CUST-2896,Nexus Group 83,Business,Annual,Product-Led Viral,217.65,2611.8,6,14,-33.3,1,71,Healthy Loyal
+CUST-2691,Nexus Group 72,Business,Annual,Product-Led Viral,217.65,2611.8,7,14,7.7,1,87,Champions
+CUST-2141,Pulse Group 7,Business,Annual,Partner Referral,217.65,2611.8,12,18,-5.3,0,100,Champions
+CUST-2851,Metric Partners 38,Business,Annual,Paid Search,217.65,2611.8,6,18,-5.3,0,100,Champions
+CUST-1509,Ripple Interactive 54,Business,Annual,Organic Search,217.65,2611.8,18,19,35.7,0,100,Champions
+CUST-2161,Lumen Co 27,Business,Annual,Paid Search,217.65,2611.8,12,19,18.8,0,100,Champions
+CUST-3162,Shift Solutions 58,Business,Annual,Organic Search,217.65,2611.8,4,19,58.3,0,100,Champions
+CUST-1631,Ripple HQ 79,Business,Annual,Organic Search,217.65,2611.8,17,23,64.3,0,100,Champions
+CUST-2228,Kite Labs 94,Business,Annual,Organic Search,217.65,2611.8,11,23,-4.2,0,100,Champions
+CUST-2681,Nexus Analytics 62,Business,Annual,Partner Referral,217.65,2611.8,8,23,0.0,0,100,Champions
+CUST-1188,Shift HQ 24,Business,Annual,Product-Led Viral,217.65,2611.8,22,25,-3.8,0,100,Champions
+CUST-3305,Shift HQ 7,Business,Monthly,Organic Search,213.0,2556.0,3,15,7.1,2,53,Needs Attention
+CUST-3444,Metric Media 49,Business,Monthly,Partner Referral,213.0,2556.0,2,9,200.0,0,59,Needs Attention
+CUST-3101,Ripple Commerce 94,Business,Monthly,Paid Search,213.0,2556.0,4,9,-25.0,0,59,Needs Attention
+CUST-3551,Tempo Ventures 59,Business,Monthly,Paid Social,213.0,2556.0,1,13,0.0,1,59,Needs Attention
+CUST-3547,Wave Interactive 55,Business,Monthly,Paid Social,213.0,2556.0,1,15,0.0,1,61,Needs Attention
+CUST-3044,Ripple Partners 37,Business,Monthly,Product-Led Viral,213.0,2556.0,5,12,-14.3,0,77,Healthy Loyal
+CUST-2632,Echo Technologies 13,Business,Monthly,Organic Search,213.0,2556.0,8,14,-30.0,0,81,Champions
+CUST-1697,Ion Works 48,Business,Monthly,Product-Led Viral,213.0,2556.0,16,18,38.5,0,89,Champions
+CUST-1368,Grid Analytics 10,Business,Monthly,Paid Search,213.0,2556.0,20,19,5.6,1,89,Champions
+CUST-1080,Apex Solutions 13,Business,Monthly,Organic Search,213.0,2556.0,23,14,0.0,0,97,Champions
+CUST-3010,Craft Solutions 3,Business,Monthly,Organic Search,213.0,2556.0,5,16,0.0,0,97,Champions
+CUST-2208,Ion Interactive 74,Business,Monthly,Organic Search,213.0,2556.0,12,18,-5.3,0,100,Champions
+CUST-2749,Tempo Digital 33,Business,Monthly,Paid Social,213.0,2556.0,7,19,18.8,0,100,Champions
+CUST-2892,Delta Interactive 79,Business,Monthly,Paid Social,213.0,2556.0,6,19,-5.0,0,100,Champions
+CUST-1275,Kite Technologies 14,Business,Monthly,Organic Search,213.0,2556.0,21,24,20.0,0,100,Champions
+CUST-3242,Bright Digital 41,Business,Monthly,Paid Social,213.0,2556.0,3,25,4.2,0,100,Champions
+CUST-3369,Vector Co 71,Business,Annual,Organic Search,211.65,2539.8,3,12,-14.3,2,51,Needs Attention
+CUST-3065,Orbit Ops 58,Business,Annual,Paid Search,211.65,2539.8,5,7,16.7,0,53,Needs Attention
+CUST-2019,Ridge Works 79,Business,Annual,Paid Search,211.65,2539.8,13,8,166.7,0,59,Needs Attention
+CUST-3414,Pulse Partners 19,Business,Annual,Product-Led Viral,211.65,2539.8,2,9,28.6,0,67,Healthy Loyal
+CUST-2872,Vector Solutions 59,Business,Annual,Paid Social,211.65,2539.8,6,10,25.0,0,69,Healthy Loyal
+CUST-1087,Ripple Group 20,Business,Annual,Partner Referral,211.65,2539.8,23,10,100.0,0,77,Healthy Loyal
+CUST-3533,Wave Ops 41,Business,Annual,Paid Search,211.65,2539.8,1,13,0.0,0,85,Champions
+CUST-3311,Pulse Co 13,Business,Annual,Organic Search,211.65,2539.8,3,13,0.0,0,95,Champions
+CUST-3619,Nexus Partners 30,Business,Annual,Paid Social,211.65,2539.8,1,14,0.0,0,95,Champions
+CUST-1443,Metric Systems 85,Business,Annual,Partner Referral,211.65,2539.8,19,15,-11.8,0,100,Champions
+CUST-2546,Vector Works 24,Business,Annual,Organic Search,211.65,2539.8,9,15,0.0,0,100,Champions
+CUST-3426,Bright Partners 31,Business,Annual,Product-Led Viral,211.65,2539.8,2,17,30.8,0,100,Champions
+CUST-1293,Grid Systems 32,Business,Annual,Organic Search,211.65,2539.8,21,17,-26.1,0,100,Champions
+CUST-2861,Pulse Analytics 48,Business,Annual,Organic Search,211.65,2539.8,6,19,-5.0,0,100,Champions
+CUST-1037,Scale Digital 67,Business,Annual,Paid Search,211.65,2539.8,24,19,0.0,0,100,Champions
+CUST-2677,Cloud Solutions 58,Business,Annual,Organic Search,211.65,2539.8,8,22,15.8,0,100,Champions
+CUST-2821,Pulse Labs 8,Business,Annual,Paid Search,211.65,2539.8,6,22,15.8,0,100,Champions
+CUST-1928,Grid Commerce 85,Business,Annual,Partner Referral,211.65,2539.8,14,25,13.6,0,100,Champions
+CUST-2372,Bright Technologies 44,Business,Annual,Organic Search,211.65,2539.8,10,26,0.0,0,100,Champions
+CUST-2283,Wave Analytics 52,Business,Annual,Organic Search,208.48,2501.76,11,9,800.0,1,49,Needs Attention
+CUST-3170,Velo Systems 66,Business,Monthly,Organic Search,207.0,2484.0,4,9,12.5,0,51,Needs Attention
+CUST-3185,Vector Ventures 81,Business,Monthly,Organic Search,207.0,2484.0,4,10,233.3,0,61,Needs Attention
+CUST-1557,Ridge Technologies 5,Business,Monthly,Paid Social,207.0,2484.0,18,11,0.0,1,61,Needs Attention
+CUST-3478,Cloud Ops 83,Business,Monthly,Paid Search,207.0,2484.0,2,13,-7.1,0,69,Healthy Loyal
+CUST-3261,Forge Studio 60,Business,Monthly,Partner Referral,207.0,2484.0,3,16,-23.8,1,79,Champions
+CUST-3505,Forge Co 13,Business,Monthly,Organic Search,207.0,2484.0,2,16,-15.8,1,79,Champions
+CUST-3640,Nexus Commerce 51,Business,Monthly,Product-Led Viral,207.0,2484.0,1,12,0.0,0,87,Champions
+CUST-2869,Lumen Studio 56,Business,Monthly,Paid Social,207.0,2484.0,6,13,-27.8,0,87,Champions
+CUST-1749,Vector Group 3,Business,Monthly,Partner Referral,207.0,2484.0,16,15,-6.3,0,87,Champions
+CUST-1520,Cloud Co 65,Business,Monthly,Paid Social,207.0,2484.0,18,14,0.0,0,97,Champions
+CUST-3653,Grid Systems 64,Business,Monthly,Paid Social,207.0,2484.0,1,17,0.0,0,97,Champions
+CUST-1106,Ridge Commerce 39,Business,Monthly,Product-Led Viral,207.0,2484.0,23,17,6.3,0,97,Champions
+CUST-1421,Crest Technologies 63,Business,Monthly,Organic Search,207.0,2484.0,19,17,0.0,0,97,Champions
+CUST-3544,Metric Group 52,Business,Monthly,Organic Search,207.0,2484.0,1,18,0.0,0,97,Champions
+CUST-2223,Flux Collective 89,Business,Monthly,Paid Search,207.0,2484.0,11,18,20.0,0,97,Champions
+CUST-3057,Apex Interactive 50,Business,Monthly,Paid Search,207.0,2484.0,5,19,0.0,0,100,Champions
+CUST-2497,Wave Studio 72,Business,Monthly,Organic Search,207.0,2484.0,9,19,11.8,0,100,Champions
+CUST-1823,Orbit Ops 77,Business,Monthly,Partner Referral,207.0,2484.0,15,19,35.7,0,100,Champions
+CUST-2778,Quanta Technologies 62,Business,Monthly,Product-Led Viral,207.0,2484.0,7,21,31.3,0,100,Champions
+CUST-2863,Apex Commerce 50,Business,Monthly,Organic Search,207.0,2484.0,6,21,-4.5,0,100,Champions
+CUST-2459,Pulse Group 34,Business,Monthly,Organic Search,207.0,2484.0,9,21,-8.7,0,100,Champions
+CUST-3012,Metric Labs 5,Business,Monthly,Paid Search,207.0,2484.0,5,22,15.8,0,100,Champions
+CUST-2435,Strata Studio 10,Business,Monthly,Paid Search,207.0,2484.0,10,23,15.0,0,100,Champions
+CUST-3133,Wave Studio 29,Business,Annual,Paid Search,205.65,2467.8,4,9,50.0,1,49,Needs Attention
+CUST-1893,Apex Systems 50,Business,Annual,Partner Referral,205.65,2467.8,14,8,-11.1,0,59,Needs Attention
+CUST-3513,Spark Works 21,Business,Annual,Paid Social,205.65,2467.8,2,11,-26.7,1,59,Needs Attention
+CUST-1695,Echo Studio 46,Business,Annual,Organic Search,205.65,2467.8,16,9,-18.2,0,75,Healthy Loyal
+CUST-3263,Halo Labs 62,Business,Annual,Product-Led Viral,205.65,2467.8,3,10,0.0,0,77,Healthy Loyal
+CUST-2829,Forge Collective 16,Business,Annual,Paid Search,205.65,2467.8,6,11,-15.4,0,85,Champions
+CUST-1995,Nexus Collective 55,Business,Annual,Organic Search,205.65,2467.8,13,13,62.5,0,85,Champions
+CUST-1600,Bloom Media 48,Business,Annual,Organic Search,205.65,2467.8,17,16,45.5,0,97,Champions
+CUST-1711,Craft Partners 62,Business,Annual,Organic Search,205.65,2467.8,16,14,-12.5,0,100,Champions
+CUST-2150,Echo Digital 16,Business,Annual,Paid Search,205.65,2467.8,12,15,-11.8,0,100,Champions
+CUST-2940,Tempo Solutions 30,Business,Annual,Organic Search,205.65,2467.8,6,16,23.1,0,100,Champions
+CUST-3550,Pulse HQ 58,Business,Annual,Organic Search,205.65,2467.8,1,18,0.0,0,100,Champions
+CUST-2925,Quanta Technologies 15,Business,Annual,Paid Search,205.65,2467.8,6,18,-5.3,0,100,Champions
+CUST-1094,Nexus Co 27,Business,Annual,Partner Referral,205.65,2467.8,23,20,66.7,0,100,Champions
+CUST-2393,Bright Media 65,Business,Annual,Paid Search,205.65,2467.8,10,20,-13.0,0,100,Champions
+CUST-3268,Velo Solutions 67,Business,Annual,Paid Search,205.65,2467.8,3,21,23.5,0,100,Champions
+CUST-2237,Apex Commerce 6,Business,Annual,Product-Led Viral,205.65,2467.8,11,22,4.8,0,100,Champions
+CUST-3438,Ridge Media 43,Business,Annual,Organic Search,205.65,2467.8,2,23,15.0,0,100,Champions
+CUST-2255,Nexus HQ 24,Business,Monthly,Paid Search,202.5,2430.0,11,22,15.8,0,100,Champions
+CUST-2622,Ripple Studio 3,Business,Monthly,Organic Search,201.0,2412.0,8,13,-50.0,1,53,Needs Attention
+CUST-1678,Crest Technologies 29,Business,Monthly,Paid Search,201.0,2412.0,16,16,-11.1,1,79,Champions
+CUST-2951,Velo Digital 41,Business,Monthly,Product-Led Viral,201.0,2412.0,5,18,5.9,1,79,Champions
+CUST-3609,Bloom Co 20,Business,Monthly,Paid Search,201.0,2412.0,1,10,0.0,0,87,Champions
+CUST-3548,Flux Studio 56,Business,Monthly,Product-Led Viral,201.0,2412.0,1,16,0.0,0,87,Champions
+CUST-2729,Velo Works 13,Business,Monthly,Paid Search,201.0,2412.0,7,15,15.4,0,97,Champions
+CUST-1791,Pulse Ops 45,Business,Monthly,Product-Led Viral,201.0,2412.0,15,17,-19.0,0,97,Champions
+CUST-2434,Ion Media 9,Business,Monthly,Partner Referral,201.0,2412.0,10,18,5.9,0,97,Champions
+CUST-1796,Lumen Systems 50,Business,Monthly,Paid Social,201.0,2412.0,15,22,15.8,0,100,Champions
+CUST-3172,Tempo Media 68,Business,Annual,Organic Search,199.65,2395.8,4,8,-11.1,1,67,Healthy Loyal
+CUST-1456,Zenith Collective 1,Business,Annual,Paid Search,199.65,2395.8,19,13,-31.6,0,79,Champions
+CUST-2683,Craft Collective 64,Business,Annual,Organic Search,199.65,2395.8,8,16,-23.8,1,87,Champions
+CUST-1802,Crest Ventures 56,Business,Annual,Partner Referral,199.65,2395.8,15,17,0.0,1,87,Champions
+CUST-2523,Lumen Collective 1,Business,Annual,Partner Referral,199.65,2395.8,9,12,20.0,0,95,Champions
+CUST-2005,Craft Digital 65,Business,Annual,Paid Social,199.65,2395.8,13,15,36.4,0,95,Champions
+CUST-2910,Vector Ops 0,Business,Annual,Paid Social,199.65,2395.8,6,16,-5.9,0,95,Champions
+CUST-1842,Quanta Partners 96,Business,Annual,Paid Social,199.65,2395.8,15,15,-6.3,0,100,Champions
+CUST-3328,Pulse Partners 30,Business,Annual,Paid Search,199.65,2395.8,3,17,13.3,0,100,Champions
+CUST-3487,Vector Systems 92,Business,Annual,Organic Search,199.65,2395.8,2,17,0.0,0,100,Champions
+CUST-2291,Pivot Ventures 60,Business,Annual,Paid Social,199.65,2395.8,11,18,0.0,0,100,Champions
+CUST-2244,Nexus Solutions 13,Business,Annual,Organic Search,199.65,2395.8,11,19,111.1,0,100,Champions
+CUST-3053,Metric Labs 46,Business,Annual,Paid Search,199.65,2395.8,5,19,-13.6,0,100,Champions
+CUST-2630,Craft HQ 11,Business,Annual,Partner Referral,199.65,2395.8,8,23,4.5,0,100,Champions
+CUST-3073,Grid Commerce 66,Business,Annual,Product-Led Viral,199.65,2395.8,5,24,0.0,0,100,Champions
+CUST-3636,Crest Works 47,Business,Annual,Organic Search,199.65,2395.8,1,24,0.0,0,100,Champions
+CUST-1752,Halo HQ 6,Business,Annual,Paid Social,199.65,2395.8,16,25,25.0,0,100,Champions
+CUST-2284,Velo Analytics 53,Business,Annual,Organic Search,196.73,2360.76,11,18,5.9,1,87,Champions
+CUST-2609,Craft Commerce 87,Business,Monthly,Paid Social,195.0,2340.0,8,9,-30.8,0,51,Needs Attention
+CUST-3211,Velo Works 10,Business,Monthly,Paid Search,195.0,2340.0,4,10,100.0,0,61,Needs Attention
+CUST-2844,Metric Labs 31,Business,Monthly,Organic Search,195.0,2340.0,6,10,0.0,0,69,Healthy Loyal
+CUST-1003,Crest Systems 33,Business,Monthly,Paid Social,195.0,2340.0,24,12,0.0,1,69,Healthy Loyal
+CUST-1514,Shift Partners 59,Business,Monthly,Organic Search,195.0,2340.0,18,14,-12.5,0,79,Champions
+CUST-3321,Cloud Works 23,Business,Monthly,Partner Referral,195.0,2340.0,3,16,0.0,0,97,Champions
+CUST-3459,Shift Labs 64,Business,Monthly,Paid Social,195.0,2340.0,2,17,-10.5,0,97,Champions
+CUST-2856,Crest Analytics 43,Business,Monthly,Organic Search,195.0,2340.0,6,21,10.5,0,100,Champions
+CUST-3607,Ion Studio 18,Business,Monthly,Organic Search,195.0,2340.0,1,22,0.0,0,100,Champions
+CUST-1908,Spark Partners 65,Business,Annual,Organic Search,193.65,2323.8,14,9,50.0,1,49,Needs Attention
+CUST-3568,Bloom Interactive 76,Business,Annual,Partner Referral,193.65,2323.8,1,5,0.0,0,53,Needs Attention
+CUST-3402,Crest Co 7,Business,Annual,Organic Search,193.65,2323.8,2,7,40.0,0,53,Needs Attention
+CUST-2854,Lumen Studio 41,Business,Annual,Paid Social,193.65,2323.8,6,8,-27.3,0,67,Healthy Loyal
+CUST-1971,Pulse Systems 31,Business,Annual,Organic Search,193.65,2323.8,14,9,50.0,0,67,Healthy Loyal
+CUST-1744,Wave HQ 95,Business,Annual,Organic Search,193.65,2323.8,16,9,80.0,0,67,Healthy Loyal
+CUST-1837,Ridge HQ 91,Business,Annual,Organic Search,193.65,2323.8,15,9,-25.0,0,77,Healthy Loyal
+CUST-2786,Forge Ventures 70,Business,Annual,Paid Social,193.65,2323.8,7,12,-7.7,0,77,Healthy Loyal
+CUST-2306,Strata Ops 75,Business,Annual,Organic Search,193.65,2323.8,11,13,-18.8,0,95,Champions
+CUST-1137,Tempo Interactive 70,Business,Annual,Product-Led Viral,193.65,2323.8,23,13,-7.1,0,95,Champions
+CUST-1228,Apex Collective 64,Business,Annual,Paid Social,193.65,2323.8,21,14,0.0,0,95,Champions
+CUST-2651,Scale Labs 32,Business,Annual,Organic Search,193.65,2323.8,8,14,16.7,0,100,Champions
+CUST-3511,Ripple Media 19,Business,Annual,Organic Search,193.65,2323.8,2,16,-20.0,0,100,Champions
+CUST-1839,Tempo Analytics 93,Business,Annual,Paid Social,193.65,2323.8,15,18,20.0,0,100,Champions
+CUST-2401,Scale Ops 73,Business,Annual,Paid Social,193.65,2323.8,10,18,28.6,0,100,Champions
+CUST-2716,Nexus Solutions 0,Business,Annual,Product-Led Viral,193.65,2323.8,7,21,10.5,0,100,Champions
+CUST-3462,Tempo Labs 67,Business,Annual,Paid Search,193.65,2323.8,2,21,0.0,0,100,Champions
+CUST-1205,Halo Co 41,Business,Annual,Paid Social,193.65,2323.8,22,22,0.0,0,100,Champions
+CUST-1423,Halo Studio 65,Business,Annual,Organic Search,193.65,2323.8,19,27,92.9,0,100,Champions
+CUST-2590,Crest Ventures 68,Business,Annual,Paid Search,191.72,2300.64,8,15,25.0,0,95,Champions
+CUST-1642,Nexus Collective 90,Business,Monthly,Partner Referral,191.54,2298.48,17,19,-17.4,0,100,Champions
+CUST-2876,Pulse Commerce 63,Business,Monthly,Paid Social,189.0,2268.0,6,11,-8.3,1,69,Healthy Loyal
+CUST-3199,Ripple Labs 95,Business,Monthly,Organic Search,189.0,2268.0,4,10,-16.7,0,77,Healthy Loyal
+CUST-2752,Bright Systems 36,Business,Monthly,Partner Referral,189.0,2268.0,7,12,0.0,0,79,Champions
+CUST-1063,Echo Works 93,Business,Monthly,Paid Search,189.0,2268.0,24,16,0.0,1,79,Champions
+CUST-1415,Strata Analytics 57,Business,Monthly,Paid Search,189.0,2268.0,19,15,66.7,0,97,Champions
+CUST-2823,Tempo Solutions 10,Business,Monthly,Product-Led Viral,189.0,2268.0,6,17,-15.0,0,97,Champions
+CUST-3009,Bloom Commerce 2,Business,Monthly,Paid Search,189.0,2268.0,5,21,23.5,0,97,Champions
+CUST-3534,Unity Co 42,Business,Monthly,Product-Led Viral,189.0,2268.0,1,18,0.0,0,100,Champions
+CUST-3041,Cloud Group 34,Business,Monthly,Paid Search,189.0,2268.0,5,18,-10.0,0,100,Champions
+CUST-2206,Spark Partners 72,Business,Monthly,Paid Search,189.0,2268.0,12,19,0.0,0,100,Champions
+CUST-3355,Lumen Works 57,Business,Monthly,Partner Referral,189.0,2268.0,3,19,0.0,0,100,Champions
+CUST-1242,Pivot Collective 78,Business,Monthly,Paid Social,189.0,2268.0,21,19,5.6,0,100,Champions
+CUST-1330,Wave Ops 69,Business,Monthly,Paid Search,189.0,2268.0,20,19,-24.0,0,100,Champions
+CUST-3283,Wave Co 82,Business,Monthly,Organic Search,189.0,2268.0,3,22,0.0,0,100,Champions
+CUST-1309,Orbit Group 48,Business,Monthly,Product-Led Viral,189.0,2268.0,20,24,20.0,0,100,Champions
+CUST-3584,Tempo Ventures 92,Business,Annual,Partner Referral,187.65,2251.8,1,8,0.0,0,59,Needs Attention
+CUST-2305,Spark Digital 74,Business,Annual,Partner Referral,187.65,2251.8,11,9,80.0,0,67,Healthy Loyal
+CUST-3527,Apex Interactive 35,Business,Annual,Paid Social,187.65,2251.8,1,10,0.0,0,77,Healthy Loyal
+CUST-3630,Grid Digital 41,Business,Annual,Paid Search,187.65,2251.8,1,11,0.0,1,77,Healthy Loyal
+CUST-2846,Flux Commerce 33,Business,Annual,Paid Social,187.65,2251.8,6,14,16.7,0,77,Healthy Loyal
+CUST-1687,Delta Solutions 38,Business,Annual,Paid Search,187.65,2251.8,16,12,-7.7,0,87,Champions
+CUST-1694,Zenith Ops 45,Business,Annual,Paid Search,187.65,2251.8,16,15,25.0,0,100,Champions
+CUST-1916,Pivot Technologies 73,Business,Annual,Organic Search,187.65,2251.8,14,17,13.3,0,100,Champions
+CUST-1409,Flux HQ 51,Business,Annual,Partner Referral,187.65,2251.8,19,17,-15.0,0,100,Champions
+CUST-1969,Tempo Solutions 29,Business,Annual,Paid Search,187.65,2251.8,14,20,42.9,0,100,Champions
+CUST-2157,Orbit Co 23,Business,Annual,Paid Search,187.65,2251.8,12,20,-4.8,0,100,Champions
+CUST-3124,Grid Works 20,Business,Annual,Partner Referral,187.65,2251.8,4,21,110.0,0,100,Champions
+CUST-3215,Ripple Co 14,Business,Annual,Organic Search,187.65,2251.8,4,22,10.0,0,100,Champions
+CUST-2134,Ridge Ops 0,Business,Annual,Paid Search,187.65,2251.8,12,26,8.3,0,100,Champions
+CUST-1494,Lumen Ops 39,Business,Annual,Organic Search,184.04,2208.48,18,11,57.1,0,77,Healthy Loyal
+CUST-2796,Shift Partners 80,Business,Annual,Organic Search,183.96,2207.52,7,24,20.0,0,100,Champions
+CUST-3212,Vector Works 11,Business,Monthly,Paid Search,183.0,2196.0,4,14,-6.7,0,77,Healthy Loyal
+CUST-1252,Ripple HQ 88,Business,Monthly,Organic Search,183.0,2196.0,21,19,-5.0,1,89,Champions
+CUST-3085,Cloud Co 78,Business,Monthly,Paid Search,183.0,2196.0,4,15,-28.6,0,97,Champions
+CUST-1074,Bright Collective 7,Business,Monthly,Product-Led Viral,183.0,2196.0,23,16,0.0,0,97,Champions
+CUST-3330,Tempo Group 32,Business,Monthly,Organic Search,183.0,2196.0,3,17,-15.0,0,97,Champions
+CUST-1102,Bright Labs 35,Business,Monthly,Paid Search,183.0,2196.0,23,17,30.8,0,97,Champions
+CUST-3684,Flux Solutions 95,Business,Monthly,Organic Search,183.0,2196.0,1,17,0.0,0,97,Champions
+CUST-3255,Spark Media 54,Business,Monthly,Paid Social,183.0,2196.0,3,18,-5.3,0,100,Champions
+CUST-2662,Grid Media 43,Business,Monthly,Product-Led Viral,183.0,2196.0,8,18,-5.3,0,100,Champions
+CUST-3628,Forge Commerce 39,Business,Monthly,Partner Referral,183.0,2196.0,1,19,0.0,0,100,Champions
+CUST-2493,Craft Labs 68,Business,Monthly,Paid Search,183.0,2196.0,9,19,-17.4,0,100,Champions
+CUST-2766,Unity Media 50,Business,Monthly,Partner Referral,183.0,2196.0,7,20,5.3,0,100,Champions
+CUST-3016,Ion Studio 9,Business,Monthly,Partner Referral,183.0,2196.0,5,20,-9.1,0,100,Champions
+CUST-1518,Pivot Digital 63,Business,Monthly,Organic Search,183.0,2196.0,18,23,27.8,0,100,Champions
+CUST-2494,Crest Studio 69,Business,Monthly,Organic Search,183.0,2196.0,9,26,0.0,0,100,Champions
+CUST-1644,Craft Works 92,Business,Annual,Paid Search,181.65,2179.8,17,10,100.0,1,51,Needs Attention
+CUST-1939,Nexus Group 96,Business,Annual,Paid Search,181.65,2179.8,14,13,44.4,0,69,Healthy Loyal
+CUST-3669,Bloom Studio 80,Business,Annual,Product-Led Viral,181.65,2179.8,1,13,0.0,0,77,Healthy Loyal
+CUST-3601,Quanta Media 12,Business,Annual,Organic Search,181.65,2179.8,1,11,0.0,0,85,Champions
+CUST-3626,Ridge Technologies 37,Business,Annual,Paid Social,181.65,2179.8,1,13,0.0,0,85,Champions
+CUST-3536,Kite Collective 44,Business,Annual,Paid Search,181.65,2179.8,1,10,0.0,0,87,Champions
+CUST-2552,Ripple Collective 30,Business,Annual,Organic Search,181.65,2179.8,9,14,27.3,0,87,Champions
+CUST-2948,Wave Technologies 38,Business,Annual,Paid Social,181.65,2179.8,5,14,16.7,1,87,Champions
+CUST-2921,Cloud Partners 11,Business,Annual,Partner Referral,181.65,2179.8,6,14,-30.0,0,89,Champions
+CUST-1611,Grid Systems 59,Business,Annual,Partner Referral,181.65,2179.8,17,13,8.3,0,95,Champions
+CUST-3660,Pulse Partners 71,Business,Annual,Organic Search,181.65,2179.8,1,15,0.0,0,100,Champions
+CUST-3213,Metric Commerce 12,Business,Annual,Partner Referral,181.65,2179.8,4,21,61.5,0,100,Champions
+CUST-1831,Forge Interactive 85,Business,Annual,Partner Referral,181.65,2179.8,15,22,-15.4,0,100,Champions
+CUST-2881,Halo Technologies 68,Business,Monthly,Organic Search,180.79,2169.48,6,21,50.0,0,100,Champions
+CUST-2276,Nexus Interactive 45,Business,Annual,Organic Search,178.86,2146.32,11,22,0.0,0,100,Champions
+CUST-2818,Unity Commerce 5,Business,Annual,Partner Referral,177.54,2130.48,6,9,-30.8,0,51,Needs Attention
+CUST-2859,Halo Systems 46,Business,Monthly,Paid Search,177.0,2124.0,6,8,-11.1,0,59,Needs Attention
+CUST-3446,Shift Collective 51,Business,Monthly,Paid Social,177.0,2124.0,2,12,-14.3,0,69,Healthy Loyal
+CUST-1689,Tempo Ops 40,Business,Monthly,Organic Search,177.0,2124.0,16,11,0.0,0,77,Healthy Loyal
+CUST-1599,Metric Digital 47,Business,Monthly,Organic Search,177.0,2124.0,17,15,-40.0,0,81,Champions
+CUST-3458,Shift Analytics 63,Business,Monthly,Paid Social,177.0,2124.0,2,16,-5.9,0,87,Champions
+CUST-1474,Delta Works 19,Business,Monthly,Partner Referral,177.0,2124.0,19,17,-5.6,0,87,Champions
+CUST-2090,Metric Co 53,Business,Monthly,Partner Referral,177.0,2124.0,13,16,-20.0,0,97,Champions
+CUST-2750,Orbit Systems 34,Business,Monthly,Partner Referral,177.0,2124.0,7,17,-19.0,0,97,Champions
+CUST-1279,Ridge Analytics 18,Business,Monthly,Organic Search,177.0,2124.0,21,20,-13.0,0,100,Champions
+CUST-2826,Vector Analytics 13,Business,Monthly,Paid Search,177.0,2124.0,6,22,29.4,0,100,Champions
+CUST-3045,Unity Systems 38,Business,Monthly,Product-Led Viral,177.0,2124.0,5,24,14.3,0,100,Champions
+CUST-1412,Quanta Commerce 54,Business,Monthly,Paid Social,177.0,2124.0,19,25,25.0,0,100,Champions
+CUST-3004,Halo Collective 94,Business,Annual,Paid Search,175.65,2107.8,5,12,20.0,1,59,Needs Attention
+CUST-2764,Nexus Partners 48,Business,Annual,Organic Search,175.65,2107.8,7,10,0.0,0,77,Healthy Loyal
+CUST-3563,Quanta Studio 71,Business,Annual,Paid Search,175.65,2107.8,1,12,0.0,0,77,Healthy Loyal
+CUST-2270,Kite Studio 39,Business,Annual,Organic Search,175.65,2107.8,11,13,8.3,0,85,Champions
+CUST-2263,Forge Analytics 32,Business,Annual,Organic Search,175.65,2107.8,11,17,-32.0,0,89,Champions
+CUST-1864,Ridge Group 21,Business,Annual,Paid Social,175.65,2107.8,15,14,-6.7,0,95,Champions
+CUST-2684,Ridge Analytics 65,Business,Annual,Partner Referral,175.65,2107.8,8,15,87.5,0,95,Champions
+CUST-3501,Halo Solutions 9,Business,Annual,Organic Search,175.65,2107.8,2,14,-17.6,0,100,Champions
+CUST-2696,Orbit Solutions 77,Business,Annual,Partner Referral,175.65,2107.8,7,15,-28.6,0,100,Champions
+CUST-2884,Grid Media 71,Business,Annual,Organic Search,175.65,2107.8,6,16,-11.1,0,100,Champions
+CUST-2210,Delta Works 76,Business,Annual,Paid Social,175.65,2107.8,12,17,13.3,0,100,Champions
+CUST-1300,Halo Digital 39,Business,Annual,Partner Referral,175.65,2107.8,21,17,-19.0,0,100,Champions
+CUST-3274,Unity Media 73,Business,Annual,Paid Search,175.65,2107.8,3,19,26.7,0,100,Champions
+CUST-2334,Bloom Systems 6,Business,Annual,Organic Search,175.65,2107.8,10,19,11.8,0,100,Champions
+CUST-3528,Craft Partners 36,Business,Annual,Paid Search,175.65,2107.8,1,19,0.0,0,100,Champions
+CUST-2919,Halo Co 9,Business,Annual,Organic Search,175.65,2107.8,6,21,5.0,0,100,Champions
+CUST-3383,Craft Labs 85,Business,Annual,Paid Search,175.65,2107.8,2,24,4.3,0,100,Champions
+CUST-2909,Strata Digital 96,Business,Annual,Product-Led Viral,175.65,2107.8,6,26,73.3,0,100,Champions
+CUST-1081,Velo Analytics 14,Business,Annual,Organic Search,174.61,2095.32,23,17,21.4,0,100,Champions
+CUST-1472,Cloud Collective 17,Business,Annual,Paid Social,173.87,2086.44,19,11,37.5,0,69,Healthy Loyal
+CUST-2451,Ridge Solutions 26,Business,Monthly,Product-Led Viral,171.0,2052.0,9,9,-47.1,0,51,Needs Attention
+CUST-1978,Metric HQ 38,Business,Monthly,Organic Search,171.0,2052.0,14,13,-43.5,1,53,Needs Attention
+CUST-3399,Strata Group 4,Business,Monthly,Paid Social,171.0,2052.0,2,10,66.7,0,69,Healthy Loyal
+CUST-3192,Strata Studio 88,Business,Monthly,Product-Led Viral,171.0,2052.0,4,11,-21.4,1,69,Healthy Loyal
+CUST-2378,Orbit Ventures 50,Business,Monthly,Product-Led Viral,171.0,2052.0,10,17,6.3,1,79,Champions
+CUST-2476,Nexus Technologies 51,Business,Monthly,Paid Search,171.0,2052.0,9,14,-6.7,0,97,Champions
+CUST-2674,Ridge Partners 55,Business,Monthly,Organic Search,171.0,2052.0,8,17,-22.7,0,97,Champions
+CUST-1230,Wave Partners 66,Business,Monthly,Product-Led Viral,171.0,2052.0,21,18,28.6,0,97,Champions
+CUST-3503,Vector Commerce 11,Business,Monthly,Paid Search,171.0,2052.0,2,18,0.0,0,97,Champions
+CUST-1336,Grid Works 75,Business,Monthly,Organic Search,171.0,2052.0,20,18,38.5,0,100,Champions
+CUST-1262,Halo Digital 1,Business,Monthly,Organic Search,171.0,2052.0,21,18,5.9,0,100,Champions
+CUST-2877,Quanta Partners 64,Business,Monthly,Paid Social,171.0,2052.0,6,19,35.7,0,100,Champions
+CUST-1047,Zenith Labs 77,Business,Monthly,Product-Led Viral,171.0,2052.0,24,19,46.2,0,100,Champions
+CUST-2400,Velo Commerce 72,Business,Monthly,Paid Social,171.0,2052.0,10,19,-13.6,0,100,Champions
+CUST-1280,Grid Analytics 19,Business,Monthly,Partner Referral,171.0,2052.0,21,20,25.0,0,100,Champions
+CUST-1879,Crest Labs 36,Business,Monthly,Product-Led Viral,171.0,2052.0,15,20,0.0,0,100,Champions
+CUST-3401,Bloom Works 6,Business,Monthly,Partner Referral,171.0,2052.0,2,23,-8.0,0,100,Champions
+CUST-2376,Wave Systems 48,Business,Monthly,Organic Search,171.0,2052.0,10,23,4.5,0,100,Champions
+CUST-2991,Pivot Studio 81,Business,Annual,Organic Search,169.65,2035.8,5,11,-15.4,2,51,Needs Attention
+CUST-3019,Ridge Labs 12,Business,Annual,Partner Referral,169.65,2035.8,5,9,0.0,0,67,Healthy Loyal
+CUST-3615,Wave Analytics 26,Business,Annual,Partner Referral,169.65,2035.8,1,8,0.0,0,75,Healthy Loyal
+CUST-2690,Vector Digital 71,Business,Annual,Partner Referral,169.65,2035.8,7,9,-18.2,0,75,Healthy Loyal
+CUST-3471,Apex Technologies 76,Business,Annual,Organic Search,169.65,2035.8,2,11,-8.3,0,77,Healthy Loyal
+CUST-1789,Spark Ops 43,Business,Annual,Organic Search,169.65,2035.8,15,11,-26.7,0,85,Champions
+CUST-2725,Unity Interactive 9,Business,Annual,Paid Social,169.65,2035.8,7,13,8.3,0,85,Champions
+CUST-1491,Orbit Interactive 36,Business,Annual,Organic Search,169.65,2035.8,18,16,-11.1,0,100,Champions
+CUST-3118,Delta Co 14,Business,Annual,Product-Led Viral,169.65,2035.8,4,25,0.0,0,100,Champions
+CUST-1896,Pulse Solutions 53,Business,Annual,Organic Search,166.96,2003.52,14,20,53.8,0,100,Champions
+CUST-1021,Delta Media 51,Business,Monthly,Product-Led Viral,165.5,1986.0,24,10,0.0,1,69,Healthy Loyal
+CUST-1767,Velo Technologies 21,Business,Monthly,Paid Search,165.0,1980.0,16,10,25.0,0,77,Healthy Loyal
+CUST-2039,Metric Partners 2,Business,Monthly,Organic Search,165.0,1980.0,13,10,-28.6,0,87,Champions
+CUST-2219,Orbit Systems 85,Business,Monthly,Organic Search,165.0,1980.0,11,15,-21.1,0,97,Champions
+CUST-2708,Ion Labs 89,Business,Monthly,Organic Search,165.0,1980.0,7,18,-14.3,0,97,Champions
+CUST-2541,Zenith Interactive 19,Business,Monthly,Paid Social,165.0,1980.0,9,18,-10.0,0,97,Champions
+CUST-1459,Spark Digital 4,Business,Monthly,Product-Led Viral,165.0,1980.0,19,18,5.9,0,100,Champions
+CUST-2642,Vector Labs 23,Business,Monthly,Paid Search,165.0,1980.0,8,19,5.6,0,100,Champions
+CUST-2345,Wave Technologies 17,Business,Monthly,Paid Social,165.0,1980.0,10,21,-4.5,0,100,Champions
+CUST-1008,Ion Systems 38,Business,Monthly,Partner Referral,165.0,1980.0,24,23,4.5,0,100,Champions
+CUST-2883,Metric Partners 70,Business,Monthly,Organic Search,165.0,1980.0,6,26,4.0,0,100,Champions
+CUST-1618,Bright Analytics 66,Business,Annual,Paid Search,163.65,1963.8,17,11,57.1,0,77,Healthy Loyal
+CUST-2424,Echo Analytics 96,Business,Annual,Partner Referral,163.65,1963.8,10,12,-25.0,1,77,Healthy Loyal
+CUST-1966,Metric Co 26,Business,Annual,Partner Referral,163.65,1963.8,14,10,150.0,0,85,Champions
+CUST-2874,Lumen HQ 61,Business,Annual,Paid Search,163.65,1963.8,6,12,-20.0,0,85,Champions
+CUST-1401,Quanta Works 43,Business,Annual,Partner Referral,163.65,1963.8,19,13,-23.5,0,85,Champions
+CUST-3452,Echo Ops 57,Business,Annual,Paid Social,163.65,1963.8,2,13,-7.1,0,95,Champions
+CUST-2439,Scale Systems 14,Business,Annual,Paid Social,163.65,1963.8,10,14,-12.5,0,95,Champions
+CUST-2009,Spark Partners 69,Business,Annual,Organic Search,163.65,1963.8,13,18,28.6,1,97,Champions
+CUST-1989,Crest Digital 49,Business,Annual,Paid Search,163.65,1963.8,14,18,12.5,0,100,Champions
+CUST-3122,Ripple Studio 18,Business,Annual,Organic Search,163.65,1963.8,4,18,5.9,0,100,Champions
+CUST-2860,Spark Analytics 47,Business,Annual,Organic Search,163.65,1963.8,6,19,26.7,0,100,Champions
+CUST-1274,Strata Labs 13,Business,Annual,Organic Search,163.65,1963.8,21,19,-13.6,0,100,Champions
+CUST-3549,Ridge Works 57,Business,Annual,Organic Search,163.65,1963.8,1,20,0.0,0,100,Champions
+CUST-3571,Craft Solutions 79,Business,Annual,Paid Social,163.65,1963.8,1,20,0.0,0,100,Champions
+CUST-2934,Wave Group 24,Business,Annual,Partner Referral,163.65,1963.8,6,20,25.0,0,100,Champions
+CUST-1452,Strata Ventures 94,Business,Annual,Product-Led Viral,163.65,1963.8,19,22,15.8,0,100,Champions
+CUST-1579,Unity Ventures 27,Business,Annual,Partner Referral,160.35,1924.2,17,14,133.3,1,69,Healthy Loyal
+CUST-1159,Orbit HQ 92,Business,Annual,Paid Search,159.73,1916.76,22,17,-10.5,0,95,Champions
+CUST-1160,Lumen Solutions 93,Business,Annual,Paid Social,159.66,1915.92,22,16,6.7,0,100,Champions
+CUST-2110,Shift Commerce 73,Business,Monthly,Organic Search,159.0,1908.0,12,8,300.0,0,51,Needs Attention
+CUST-1691,Ripple Analytics 42,Business,Monthly,Partner Referral,159.0,1908.0,16,10,42.9,0,69,Healthy Loyal
+CUST-1846,Bright Ops 3,Business,Monthly,Organic Search,159.0,1908.0,15,11,10.0,0,69,Healthy Loyal
+CUST-2185,Scale Works 51,Business,Monthly,Product-Led Viral,159.0,1908.0,12,16,6.7,0,97,Champions
+CUST-1111,Apex Co 44,Business,Monthly,Organic Search,159.0,1908.0,23,17,-5.6,0,97,Champions
+CUST-1158,Strata Commerce 91,Business,Monthly,Paid Social,159.0,1908.0,22,19,-13.6,0,100,Champions
+CUST-2548,Lumen Works 26,Business,Monthly,Paid Search,159.0,1908.0,9,21,-4.5,0,100,Champions
+CUST-1498,Strata Solutions 43,Business,Monthly,Partner Referral,159.0,1908.0,18,21,-12.5,0,100,Champions
+CUST-2259,Strata Labs 28,Business,Monthly,Organic Search,159.0,1908.0,11,22,0.0,0,100,Champions
+CUST-1036,Zenith Digital 66,Business,Monthly,Partner Referral,159.0,1908.0,24,27,8.0,0,100,Champions
+CUST-2328,Craft HQ 0,Business,Annual,Paid Search,158.49,1901.88,10,9,-47.1,1,51,Needs Attention
+CUST-3058,Ion Systems 51,Business,Annual,Paid Search,157.65,1891.8,5,12,71.4,1,69,Healthy Loyal
+CUST-3580,Ion Solutions 88,Business,Annual,Paid Social,157.65,1891.8,1,10,0.0,0,85,Champions
+CUST-2290,Wave Ventures 59,Business,Annual,Organic Search,157.65,1891.8,11,15,-31.8,0,89,Champions
+CUST-2809,Nexus Co 93,Business,Annual,Organic Search,157.65,1891.8,7,17,13.3,0,100,Champions
+CUST-3324,Ion Media 26,Business,Annual,Product-Led Viral,157.65,1891.8,3,18,-14.3,0,100,Champions
+CUST-3616,Lumen Analytics 27,Business,Annual,Organic Search,157.65,1891.8,1,18,0.0,0,100,Champions
+CUST-3664,Bright Partners 75,Business,Annual,Product-Led Viral,157.65,1891.8,1,21,0.0,0,100,Champions
+CUST-2405,Ion Group 77,Business,Annual,Product-Led Viral,157.65,1891.8,10,23,-4.2,0,100,Champions
+CUST-2679,Tempo Partners 60,Business,Annual,Paid Search,157.65,1891.8,8,24,41.2,0,100,Champions
+CUST-2324,Unity Interactive 93,Business,Annual,Partner Referral,157.65,1891.8,11,24,-4.0,0,100,Champions
+CUST-2117,Zenith Media 80,Business,Annual,Partner Referral,157.65,1891.8,12,25,13.6,0,100,Champions
+CUST-1999,Orbit Collective 59,Business,Monthly,Paid Search,153.0,1836.0,13,15,-11.8,1,71,Healthy Loyal
+CUST-2751,Nexus Digital 35,Business,Monthly,Paid Social,153.0,1836.0,7,12,33.3,0,77,Healthy Loyal
+CUST-1994,Vector Analytics 54,Business,Monthly,Paid Social,153.0,1836.0,13,13,18.2,0,77,Healthy Loyal
+CUST-2160,Echo Ops 26,Business,Monthly,Paid Search,153.0,1836.0,12,12,-14.3,0,87,Champions
+CUST-2243,Shift Commerce 12,Business,Monthly,Product-Led Viral,153.0,1836.0,11,14,-12.5,0,97,Champions
+CUST-1918,Velo Systems 75,Business,Monthly,Paid Search,153.0,1836.0,14,15,50.0,0,97,Champions
+CUST-1559,Bloom Co 7,Business,Monthly,Paid Social,153.0,1836.0,18,17,-22.7,0,97,Champions
+CUST-1288,Nexus Ops 27,Business,Monthly,Paid Search,153.0,1836.0,21,19,-5.0,0,100,Champions
+CUST-1426,Kite Works 68,Business,Monthly,Product-Led Viral,153.0,1836.0,19,20,0.0,0,100,Champions
+CUST-1411,Metric Ops 53,Business,Annual,Paid Search,152.52,1830.24,19,23,9.5,0,100,Champions
+CUST-1430,Nexus Group 72,Business,Annual,Paid Social,152.2,1826.4,19,21,5.0,0,100,Champions
+CUST-2216,Velo Technologies 82,Business,Annual,Product-Led Viral,151.65,1819.8,11,10,-33.3,1,61,Needs Attention
+CUST-1851,Ripple Interactive 8,Business,Annual,Organic Search,151.65,1819.8,15,9,12.5,0,67,Healthy Loyal
+CUST-2472,Wave Ventures 47,Business,Annual,Organic Search,151.65,1819.8,9,13,8.3,1,69,Healthy Loyal
+CUST-3374,Velo Labs 76,Business,Annual,Organic Search,151.65,1819.8,3,16,-38.5,1,71,Healthy Loyal
+CUST-2148,Quanta Commerce 14,Business,Annual,Paid Social,151.65,1819.8,12,13,44.4,0,77,Healthy Loyal
+CUST-2745,Forge Partners 29,Business,Annual,Paid Social,151.65,1819.8,7,11,22.2,0,85,Champions
+CUST-2933,Quanta Analytics 23,Business,Annual,Paid Social,151.65,1819.8,6,15,15.4,0,95,Champions
+CUST-3523,Bright Co 31,Business,Annual,Paid Social,151.65,1819.8,2,18,5.9,0,95,Champions
+CUST-2257,Unity Systems 26,Business,Annual,Organic Search,151.65,1819.8,11,15,25.0,0,100,Champions
+CUST-1940,Vector Systems 0,Business,Annual,Partner Referral,151.65,1819.8,14,16,-15.8,0,100,Champions
+CUST-1746,Echo Collective 0,Business,Annual,Paid Social,151.65,1819.8,16,16,23.1,0,100,Champions
+CUST-3486,Shift Digital 91,Business,Annual,Product-Led Viral,151.65,1819.8,2,19,11.8,0,100,Champions
+CUST-2626,Bloom Partners 7,Business,Annual,Organic Search,151.65,1819.8,8,20,0.0,0,100,Champions
+CUST-2977,Apex Interactive 67,Business,Annual,Partner Referral,151.65,1819.8,5,20,-9.1,0,100,Champions
+CUST-3280,Tempo Systems 79,Business,Annual,Paid Social,151.65,1819.8,3,24,20.0,0,100,Champions
+CUST-3301,Tempo Works 3,Business,Monthly,Organic Search,147.0,1764.0,3,12,9.1,2,51,Needs Attention
+CUST-1284,Apex Digital 23,Business,Monthly,Paid Social,147.0,1764.0,21,13,-18.8,1,69,Healthy Loyal
+CUST-1345,Vector Studio 84,Business,Monthly,Paid Search,147.0,1764.0,20,10,11.1,0,77,Healthy Loyal
+CUST-2697,Bloom Studio 78,Business,Monthly,Product-Led Viral,147.0,1764.0,7,20,33.3,0,100,Champions
+CUST-1601,Pivot Analytics 49,Business,Annual,Partner Referral,145.65,1747.8,17,10,11.1,0,77,Healthy Loyal
+CUST-2329,Ridge Digital 1,Business,Annual,Partner Referral,145.65,1747.8,10,14,-26.3,1,87,Champions
+CUST-2096,Bright Solutions 59,Business,Annual,Paid Social,145.65,1747.8,13,14,100.0,0,100,Champions
+CUST-1445,Scale Ventures 87,Business,Annual,Organic Search,145.65,1747.8,19,19,11.8,0,100,Champions
+CUST-1915,Ridge Digital 72,Business,Annual,Paid Search,140.03,1680.36,14,23,0.0,0,100,Champions
+CUST-1267,Spark Studio 6,Business,Annual,Partner Referral,139.65,1675.8,21,13,-31.6,1,61,Needs Attention
+CUST-2129,Strata HQ 92,Business,Annual,Paid Social,139.65,1675.8,12,9,-47.1,0,69,Healthy Loyal
+CUST-1526,Flux Technologies 71,Business,Annual,Product-Led Viral,139.65,1675.8,18,10,-9.1,1,69,Healthy Loyal
+CUST-2761,Unity Studio 45,Business,Annual,Organic Search,139.65,1675.8,7,19,-9.5,0,100,Champions
+CUST-2321,Grid Media 90,Business,Annual,Product-Led Viral,139.65,1675.8,11,21,-4.5,0,100,Champions
+CUST-1956,Wave Analytics 16,Business,Annual,Organic Search,133.65,1603.8,14,13,-27.8,0,85,Champions
+CUST-1765,Bright Collective 19,Business,Annual,Paid Social,133.65,1603.8,16,18,-5.3,0,100,Champions
+CUST-2607,Tempo Studio 85,Business,Annual,Organic Search,129.5,1554.0,8,7,-41.7,0,55,Needs Attention
+CUST-1232,Scale Technologies 68,Business,Annual,Organic Search,127.65,1531.8,21,8,-42.9,0,59,Needs Attention
+CUST-1224,Bright Solutions 60,Business,Annual,Organic Search,127.65,1531.8,21,15,-28.6,0,95,Champions
+CUST-1035,Quanta HQ 65,Pro,Monthly,Organic Search,101.0,1212.0,24,20,-4.8,0,83,Champions
+CUST-1117,Flux Ventures 50,Pro,Monthly,Paid Search,97.0,1164.0,23,22,0.0,0,99,Champions
+CUST-1399,Crest Works 41,Pro,Monthly,Paid Search,97.0,1164.0,19,27,42.1,0,99,Champions
+CUST-2103,Metric Solutions 66,Pro,Annual,Partner Referral,93.65,1123.8,13,19,11.8,0,100,Champions
+CUST-1344,Apex Works 83,Pro,Annual,Organic Search,93.65,1123.8,20,20,-4.8,0,100,Champions
+CUST-1089,Flux Interactive 22,Pro,Annual,Organic Search,89.65,1075.8,23,21,-4.5,0,100,Champions
+CUST-1282,Craft HQ 21,Pro,Monthly,Paid Search,89.0,1068.0,21,14,0.0,1,61,Needs Attention
+CUST-2767,Kite Labs 51,Pro,Monthly,Partner Referral,89.0,1068.0,7,17,-10.5,0,89,Champions
+CUST-1653,Bright Collective 4,Pro,Annual,Partner Referral,85.65,1027.8,17,14,-17.6,0,87,Champions
+CUST-2041,Echo Studio 4,Pro,Monthly,Paid Search,85.0,1020.0,13,13,18.2,0,53,Needs Attention
+CUST-1779,Quanta Group 33,Pro,Monthly,Product-Led Viral,85.0,1020.0,15,11,-8.3,0,61,Needs Attention
+CUST-2152,Crest Systems 18,Pro,Monthly,Partner Referral,85.0,1020.0,12,14,-12.5,0,79,Champions
+CUST-2709,Grid Works 90,Pro,Monthly,Paid Search,85.0,1020.0,7,21,-8.7,0,99,Champions
+CUST-1358,Metric Works 0,Pro,Monthly,Paid Search,85.0,1020.0,20,26,30.0,0,99,Champions
+CUST-1092,Ion Solutions 25,Pro,Annual,Product-Led Viral,81.65,979.8,23,11,120.0,0,77,Healthy Loyal
+CUST-1876,Pivot Collective 33,Pro,Annual,Organic Search,81.65,979.8,15,18,5.9,0,97,Champions
+CUST-2720,Tempo Commerce 4,Pro,Annual,Organic Search,81.65,979.8,7,21,50.0,0,100,Champions
+CUST-1235,Scale Collective 71,Pro,Annual,Organic Search,81.65,979.8,21,23,-8.0,0,100,Champions
+CUST-2968,Bright Labs 58,Pro,Monthly,Organic Search,81.0,972.0,5,12,71.4,1,53,Needs Attention
+CUST-1484,Delta Interactive 29,Pro,Monthly,Product-Led Viral,81.0,972.0,18,12,-29.4,1,61,Needs Attention
+CUST-2647,Lumen Ops 28,Pro,Monthly,Paid Search,81.0,972.0,8,9,-18.2,0,69,Healthy Loyal
+CUST-2391,Strata Labs 63,Pro,Monthly,Product-Led Viral,81.0,972.0,10,13,62.5,0,71,Healthy Loyal
+CUST-2768,Bright Solutions 52,Pro,Monthly,Organic Search,81.0,972.0,7,14,40.0,0,71,Healthy Loyal
+CUST-3232,Tempo Digital 31,Pro,Monthly,Paid Social,81.0,972.0,3,16,-23.8,1,71,Healthy Loyal
+CUST-1150,Wave Works 83,Pro,Monthly,Paid Search,81.0,972.0,22,10,-16.7,0,79,Champions
+CUST-1911,Quanta Interactive 68,Pro,Monthly,Product-Led Viral,81.0,972.0,14,13,-23.5,0,79,Champions
+CUST-2388,Nexus Labs 60,Pro,Monthly,Paid Search,81.0,972.0,10,13,-13.3,0,79,Champions
+CUST-1163,Flux Partners 96,Pro,Monthly,Organic Search,81.0,972.0,22,14,-22.2,0,79,Champions
+CUST-1136,Cloud Studio 69,Pro,Monthly,Product-Led Viral,81.0,972.0,23,15,-28.6,0,89,Champions
+CUST-1285,Velo HQ 24,Pro,Monthly,Product-Led Viral,81.0,972.0,21,15,-11.8,0,89,Champions
+CUST-2894,Lumen Group 81,Pro,Monthly,Organic Search,81.0,972.0,6,17,0.0,0,89,Champions
+CUST-2723,Ridge Collective 7,Pro,Monthly,Organic Search,81.0,972.0,7,19,0.0,0,99,Champions
+CUST-1503,Wave Ops 48,Pro,Monthly,Product-Led Viral,81.0,972.0,18,22,57.1,0,99,Champions
+CUST-1372,Forge Labs 14,Pro,Annual,Organic Search,77.65,931.8,20,19,18.8,0,100,Champions
+CUST-2747,Quanta HQ 31,Pro,Monthly,Organic Search,77.0,924.0,7,18,20.0,0,81,Champions
+CUST-2825,Apex Solutions 12,Pro,Monthly,Paid Social,77.0,924.0,6,20,5.3,0,99,Champions
+CUST-2077,Ion Interactive 40,Pro,Monthly,Partner Referral,77.0,924.0,13,20,5.3,0,99,Champions
+CUST-2078,Ion Ops 41,Pro,Monthly,Organic Search,77.0,924.0,13,22,29.4,0,99,Champions
+CUST-2457,Zenith Group 32,Pro,Monthly,Partner Referral,77.0,924.0,9,24,26.3,0,99,Champions
+CUST-3225,Ripple Solutions 24,Pro,Monthly,Partner Referral,77.0,924.0,4,19,26.7,0,100,Champions
+CUST-1840,Bloom Ventures 94,Pro,Monthly,Organic Search,77.0,924.0,15,19,-9.5,0,100,Champions
+CUST-1007,Ridge Ventures 37,Pro,Monthly,Organic Search,74.82,897.84,24,12,-29.4,0,79,Champions
+CUST-1519,Craft Interactive 64,Pro,Annual,Organic Search,73.65,883.8,18,9,-10.0,0,51,Needs Attention
+CUST-3077,Craft HQ 70,Pro,Annual,Paid Social,73.65,883.8,5,10,11.1,0,77,Healthy Loyal
+CUST-1257,Ridge Commerce 93,Pro,Annual,Partner Referral,73.65,883.8,21,16,6.7,0,97,Champions
+CUST-1353,Pulse Studio 92,Pro,Annual,Partner Referral,73.65,883.8,20,15,-25.0,0,100,Champions
+CUST-2710,Tempo Partners 91,Pro,Annual,Paid Search,73.65,883.8,7,22,57.1,0,100,Champions
+CUST-1944,Bloom Group 4,Pro,Monthly,Partner Referral,73.0,876.0,14,11,83.3,0,61,Needs Attention
+CUST-1019,Halo Technologies 49,Pro,Monthly,Product-Led Viral,73.0,876.0,24,15,0.0,0,73,Healthy Loyal
+CUST-3055,Unity Partners 48,Pro,Monthly,Paid Social,73.0,876.0,5,14,-12.5,0,79,Champions
+CUST-2218,Flux Media 84,Pro,Monthly,Organic Search,73.0,876.0,11,16,33.3,1,79,Champions
+CUST-1095,Halo Co 28,Pro,Monthly,Paid Social,73.0,876.0,23,15,0.0,0,81,Champions
+CUST-2348,Lumen Solutions 20,Pro,Monthly,Partner Referral,73.0,876.0,10,15,0.0,0,81,Champions
+CUST-2455,Ridge Group 30,Pro,Monthly,Paid Search,73.0,876.0,9,16,6.7,0,81,Champions
+CUST-2488,Strata Partners 63,Pro,Monthly,Organic Search,73.0,876.0,9,19,0.0,0,99,Champions
+CUST-2187,Spark Interactive 53,Pro,Monthly,Partner Referral,72.75,873.0,12,18,20.0,0,89,Champions
+CUST-1857,Ripple Digital 14,Pro,Monthly,Partner Referral,72.75,873.0,15,21,-4.5,0,100,Champions
+CUST-1268,Wave Analytics 7,Pro,Annual,Partner Referral,72.55,870.6,21,17,13.3,0,89,Champions
+CUST-1799,Nexus Technologies 53,Pro,Monthly,Paid Search,72.22,866.64,15,22,0.0,0,100,Champions
+CUST-2116,Flux Systems 79,Pro,Monthly,Paid Social,69.75,837.0,12,13,-23.5,0,71,Healthy Loyal
+CUST-1541,Scale Analytics 86,Pro,Annual,Partner Referral,69.65,835.8,18,9,200.0,0,51,Needs Attention
+CUST-3315,Ridge Commerce 17,Pro,Annual,Organic Search,69.65,835.8,3,8,-55.6,0,61,Needs Attention
+CUST-2481,Unity Group 56,Pro,Annual,Partner Referral,69.65,835.8,9,12,9.1,0,61,Needs Attention
+CUST-1866,Shift Media 23,Pro,Annual,Product-Led Viral,69.65,835.8,15,16,6.7,0,79,Champions
+CUST-2121,Ripple Digital 84,Pro,Annual,Paid Social,69.65,835.8,12,16,6.7,0,89,Champions
+CUST-1727,Zenith Labs 78,Pro,Annual,Partner Referral,69.65,835.8,16,16,0.0,0,97,Champions
+CUST-1516,Nexus Digital 61,Pro,Annual,Organic Search,69.65,835.8,18,23,0.0,0,100,Champions
+CUST-3588,Zenith Solutions 96,Pro,Monthly,Partner Referral,69.0,828.0,1,8,0.0,0,51,Needs Attention
+CUST-2236,Ripple Group 5,Pro,Monthly,Paid Social,69.0,828.0,11,8,-27.3,0,51,Needs Attention
+CUST-3683,Strata Interactive 94,Pro,Monthly,Product-Led Viral,69.0,828.0,1,9,0.0,0,51,Needs Attention
+CUST-3627,Orbit Ventures 38,Pro,Monthly,Partner Referral,69.0,828.0,1,9,0.0,0,51,Needs Attention
+CUST-3517,Shift Collective 25,Pro,Monthly,Organic Search,69.0,828.0,2,8,-38.5,0,53,Needs Attention
+CUST-3039,Bloom Commerce 32,Pro,Monthly,Partner Referral,69.0,828.0,5,13,8.3,0,53,Needs Attention
+CUST-3050,Echo Labs 43,Pro,Monthly,Organic Search,69.0,828.0,5,12,-33.3,0,55,Needs Attention
+CUST-3603,Unity Works 14,Pro,Monthly,Paid Search,69.0,828.0,1,8,0.0,0,59,Needs Attention
+CUST-3115,Metric Systems 11,Pro,Monthly,Paid Social,69.0,828.0,4,10,42.9,0,61,Needs Attention
+CUST-2788,Nexus Group 72,Pro,Monthly,Paid Search,69.0,828.0,7,11,175.0,0,61,Needs Attention
+CUST-2904,Grid Commerce 91,Pro,Monthly,Paid Search,69.0,828.0,6,13,116.7,0,61,Needs Attention
+CUST-2706,Kite Solutions 87,Pro,Monthly,Organic Search,69.0,828.0,7,17,112.5,0,63,Needs Attention
+CUST-2944,Cloud Interactive 34,Pro,Monthly,Paid Search,69.0,828.0,6,15,-40.0,0,65,Healthy Loyal
+CUST-2333,Apex Partners 5,Pro,Monthly,Paid Search,69.0,828.0,10,11,-21.4,0,69,Healthy Loyal
+CUST-3329,Bloom Interactive 31,Pro,Monthly,Organic Search,69.0,828.0,3,11,37.5,0,69,Healthy Loyal
+CUST-3221,Apex Systems 20,Pro,Monthly,Paid Search,69.0,828.0,4,12,-7.7,0,69,Healthy Loyal
+CUST-3183,Ripple Interactive 79,Pro,Monthly,Paid Social,69.0,828.0,4,13,160.0,0,69,Healthy Loyal
+CUST-2407,Lumen HQ 79,Pro,Monthly,Paid Search,69.0,828.0,10,14,16.7,0,69,Healthy Loyal
+CUST-1568,Strata Systems 16,Pro,Monthly,Product-Led Viral,69.0,828.0,18,14,55.6,0,71,Healthy Loyal
+CUST-2330,Metric Technologies 2,Pro,Monthly,Product-Led Viral,69.0,828.0,10,15,36.4,0,71,Healthy Loyal
+CUST-2122,Crest Media 85,Pro,Monthly,Organic Search,69.0,828.0,12,15,50.0,0,71,Healthy Loyal
+CUST-3220,Zenith Collective 19,Pro,Monthly,Organic Search,69.0,828.0,4,15,-11.8,0,71,Healthy Loyal
+CUST-3316,Wave Analytics 18,Pro,Monthly,Paid Search,69.0,828.0,3,16,6.7,1,71,Healthy Loyal
+CUST-3337,Tempo Systems 39,Pro,Monthly,Paid Social,69.0,828.0,3,17,0.0,0,71,Healthy Loyal
+CUST-3159,Quanta Media 55,Pro,Monthly,Organic Search,69.0,828.0,4,18,28.6,1,71,Healthy Loyal
+CUST-3264,Craft Analytics 63,Pro,Monthly,Paid Search,69.0,828.0,3,16,-30.4,0,73,Healthy Loyal
+CUST-2338,Scale Studio 10,Pro,Monthly,Paid Search,69.0,828.0,10,11,-21.4,0,79,Champions
+CUST-2299,Metric Systems 68,Pro,Monthly,Organic Search,69.0,828.0,11,13,0.0,0,79,Champions
+CUST-3376,Forge Works 78,Pro,Monthly,Organic Search,69.0,828.0,2,14,-6.7,0,79,Champions
+CUST-2473,Wave Works 48,Pro,Monthly,Organic Search,69.0,828.0,9,15,25.0,0,79,Champions
+CUST-2995,Pivot Interactive 85,Pro,Monthly,Product-Led Viral,69.0,828.0,5,16,-11.1,0,81,Champions
+CUST-2801,Wave Group 85,Pro,Monthly,Partner Referral,69.0,828.0,7,16,-5.9,0,81,Champions
+CUST-2412,Kite Commerce 84,Pro,Monthly,Organic Search,69.0,828.0,10,16,77.8,0,81,Champions
+CUST-1100,Bloom Group 33,Pro,Monthly,Paid Social,69.0,828.0,23,16,23.1,0,81,Champions
+CUST-2498,Grid Ventures 73,Pro,Monthly,Organic Search,69.0,828.0,9,17,0.0,0,81,Champions
+CUST-3063,Metric Digital 56,Pro,Monthly,Product-Led Viral,69.0,828.0,5,18,12.5,0,81,Champions
+CUST-3084,Unity Co 77,Pro,Monthly,Paid Search,69.0,828.0,5,16,14.3,0,89,Champions
+CUST-2180,Zenith Analytics 46,Pro,Monthly,Partner Referral,69.0,828.0,12,16,14.3,0,89,Champions
+CUST-1561,Cloud Ventures 9,Pro,Monthly,Product-Led Viral,69.0,828.0,18,16,-15.8,0,89,Champions
+CUST-2404,Pivot Group 76,Pro,Monthly,Organic Search,69.0,828.0,10,18,12.5,0,89,Champions
+CUST-2604,Strata Technologies 82,Pro,Monthly,Organic Search,69.0,828.0,8,18,-10.0,0,89,Champions
+CUST-3360,Apex HQ 62,Pro,Monthly,Product-Led Viral,69.0,828.0,3,18,28.6,0,89,Champions
+CUST-3248,Apex Digital 47,Pro,Monthly,Partner Referral,69.0,828.0,3,21,5.0,0,91,Champions
+CUST-3362,Lumen Digital 64,Pro,Monthly,Paid Social,69.0,828.0,3,24,20.0,0,91,Champions
+CUST-3117,Flux Ventures 13,Pro,Monthly,Partner Referral,69.0,828.0,4,19,0.0,0,99,Champions
+CUST-3390,Ripple Collective 92,Pro,Monthly,Organic Search,69.0,828.0,2,19,18.8,0,99,Champions
+CUST-3341,Nexus Media 43,Pro,Monthly,Paid Search,69.0,828.0,3,19,-13.6,0,99,Champions
+CUST-1731,Scale Digital 82,Pro,Monthly,Organic Search,69.0,828.0,16,19,5.6,0,99,Champions
+CUST-2793,Pivot Collective 77,Pro,Monthly,Product-Led Viral,69.0,828.0,7,19,-20.8,0,99,Champions
+CUST-2065,Kite Analytics 28,Pro,Monthly,Organic Search,69.0,828.0,13,19,-20.8,0,99,Champions
+CUST-3297,Delta Ops 96,Pro,Monthly,Organic Search,69.0,828.0,3,20,0.0,0,99,Champions
+CUST-2453,Tempo Ops 28,Pro,Monthly,Paid Social,69.0,828.0,9,20,11.1,0,99,Champions
+CUST-3567,Crest Collective 75,Pro,Monthly,Partner Referral,69.0,828.0,1,21,0.0,0,99,Champions
+CUST-1314,Echo Systems 53,Pro,Monthly,Paid Search,69.0,828.0,20,22,15.8,0,99,Champions
+CUST-2279,Velo Ops 48,Pro,Monthly,Product-Led Viral,69.0,828.0,11,22,0.0,0,99,Champions
+CUST-2182,Echo Analytics 48,Pro,Monthly,Partner Referral,69.0,828.0,12,23,21.1,0,99,Champions
+CUST-2370,Lumen HQ 42,Pro,Monthly,Product-Led Viral,69.0,828.0,10,23,35.3,0,99,Champions
+CUST-3605,Craft Works 16,Pro,Monthly,Organic Search,69.0,828.0,1,24,0.0,0,99,Champions
+CUST-3060,Bloom Ventures 53,Pro,Monthly,Organic Search,69.0,828.0,5,24,20.0,0,99,Champions
+CUST-2084,Ridge Media 47,Pro,Monthly,Paid Search,69.0,828.0,13,26,23.8,0,99,Champions
+CUST-3096,Strata Group 89,Pro,Monthly,Paid Social,69.0,828.0,4,22,-4.3,0,100,Champions
+CUST-2293,Apex HQ 62,Pro,Monthly,Organic Search,69.0,828.0,11,23,4.5,0,100,Champions
+CUST-1588,Unity Commerce 36,Pro,Monthly,Partner Referral,65.75,789.0,17,17,0.0,0,89,Champions
+CUST-1810,Flux Digital 64,Pro,Annual,Product-Led Viral,65.65,787.8,15,12,-14.3,1,61,Needs Attention
+CUST-1076,Lumen Studio 9,Pro,Annual,Organic Search,65.65,787.8,23,19,35.7,1,63,Needs Attention
+CUST-1377,Forge Labs 19,Pro,Annual,Organic Search,65.65,787.8,20,11,10.0,0,69,Healthy Loyal
+CUST-1804,Halo Commerce 58,Pro,Annual,Organic Search,65.65,787.8,15,17,-5.6,0,89,Champions
+CUST-1212,Bloom Commerce 48,Pro,Annual,Paid Search,65.65,787.8,22,15,-21.1,0,97,Champions
+CUST-1493,Spark Partners 38,Pro,Annual,Product-Led Viral,65.65,787.8,18,17,0.0,0,97,Champions
+CUST-1775,Pulse Systems 29,Pro,Annual,Paid Search,65.65,787.8,15,25,31.6,0,99,Champions
+CUST-2538,Nexus Media 16,Pro,Annual,Partner Referral,65.65,787.8,9,20,5.3,0,100,Champions
+CUST-2627,Strata Digital 8,Pro,Annual,Paid Search,65.65,787.8,8,22,-21.4,0,100,Champions
+CUST-2676,Bloom Group 57,Pro,Annual,Organic Search,65.65,787.8,8,23,-11.5,0,100,Champions
+CUST-3382,Echo Co 84,Pro,Monthly,Paid Search,65.0,780.0,2,8,-42.9,0,51,Needs Attention
+CUST-2061,Unity Commerce 24,Pro,Monthly,Organic Search,65.0,780.0,13,9,-25.0,0,51,Needs Attention
+CUST-2803,Bloom Partners 87,Pro,Monthly,Paid Search,65.0,780.0,7,9,50.0,0,51,Needs Attention
+CUST-2608,Cloud HQ 86,Pro,Monthly,Partner Referral,65.0,780.0,8,10,-41.2,0,53,Needs Attention
+CUST-3524,Pulse Commerce 32,Pro,Monthly,Organic Search,65.0,780.0,2,12,33.3,0,53,Needs Attention
+CUST-1349,Cloud Interactive 88,Pro,Monthly,Product-Led Viral,65.0,780.0,20,13,-31.6,0,53,Needs Attention
+CUST-3464,Wave Media 69,Pro,Monthly,Organic Search,65.0,780.0,2,14,-6.7,1,53,Needs Attention
+CUST-3325,Ion Technologies 27,Pro,Monthly,Organic Search,65.0,780.0,3,15,50.0,1,53,Needs Attention
+CUST-3595,Velo Works 6,Pro,Monthly,Organic Search,65.0,780.0,1,16,0.0,1,53,Needs Attention
+CUST-3577,Cloud Commerce 85,Pro,Monthly,Paid Search,65.0,780.0,1,10,0.0,0,61,Needs Attention
+CUST-3677,Zenith Media 88,Pro,Monthly,Organic Search,65.0,780.0,1,11,0.0,0,61,Needs Attention
+CUST-2817,Crest Technologies 4,Pro,Monthly,Partner Referral,65.0,780.0,6,11,83.3,0,61,Needs Attention
+CUST-3532,Halo Digital 40,Pro,Monthly,Organic Search,65.0,780.0,1,12,0.0,0,61,Needs Attention
+CUST-2264,Ripple Ops 33,Pro,Monthly,Organic Search,65.0,780.0,11,12,20.0,0,61,Needs Attention
+CUST-1043,Forge Ventures 73,Pro,Monthly,Paid Search,65.0,780.0,24,13,62.5,0,61,Needs Attention
+CUST-2542,Quanta Interactive 20,Pro,Monthly,Partner Referral,65.0,780.0,9,10,-33.3,0,63,Needs Attention
+CUST-1221,Delta Systems 57,Pro,Monthly,Organic Search,65.0,780.0,22,12,-7.7,0,63,Needs Attention
+CUST-3652,Pivot Ventures 63,Pro,Monthly,Paid Social,65.0,780.0,1,15,0.0,0,63,Needs Attention
+CUST-3650,Shift Ventures 61,Pro,Monthly,Paid Social,65.0,780.0,1,16,0.0,0,63,Needs Attention
+CUST-3143,Ridge Collective 39,Pro,Monthly,Paid Search,65.0,780.0,4,12,9.1,0,69,Healthy Loyal
+CUST-3219,Zenith Systems 18,Pro,Monthly,Product-Led Viral,65.0,780.0,4,12,0.0,0,69,Healthy Loyal
+CUST-3618,Vector HQ 29,Pro,Monthly,Product-Led Viral,65.0,780.0,1,13,0.0,0,69,Healthy Loyal
+CUST-1364,Ridge Commerce 6,Pro,Monthly,Organic Search,65.0,780.0,20,13,0.0,0,69,Healthy Loyal
+CUST-3623,Halo Studio 34,Pro,Monthly,Paid Search,65.0,780.0,1,14,0.0,0,69,Healthy Loyal
+CUST-2260,Velo Works 29,Pro,Monthly,Paid Social,65.0,780.0,11,14,27.3,0,69,Healthy Loyal
+CUST-1913,Forge Interactive 70,Pro,Monthly,Paid Social,65.0,780.0,14,14,-6.7,0,69,Healthy Loyal
+CUST-3036,Ripple Digital 29,Pro,Monthly,Product-Led Viral,65.0,780.0,5,14,-12.5,0,71,Healthy Loyal
+CUST-3047,Velo Technologies 40,Pro,Monthly,Product-Led Viral,65.0,780.0,5,14,0.0,0,71,Healthy Loyal
+CUST-2972,Orbit Media 62,Pro,Monthly,Paid Search,65.0,780.0,5,14,7.7,0,71,Healthy Loyal
+CUST-2368,Vector HQ 40,Pro,Monthly,Paid Social,65.0,780.0,10,17,13.3,0,71,Healthy Loyal
+CUST-3326,Pulse Ops 28,Pro,Monthly,Paid Search,65.0,780.0,3,15,25.0,0,73,Healthy Loyal
+CUST-3243,Cloud HQ 42,Pro,Monthly,Paid Social,65.0,780.0,3,15,-31.8,0,73,Healthy Loyal
+CUST-1447,Orbit Systems 89,Pro,Monthly,Paid Search,65.0,780.0,19,10,11.1,0,79,Champions
+CUST-1319,Tempo Group 58,Pro,Monthly,Organic Search,65.0,780.0,20,12,-7.7,0,79,Champions
+CUST-3083,Ridge Analytics 76,Pro,Monthly,Partner Referral,65.0,780.0,5,12,-7.7,0,79,Champions
+CUST-1627,Metric Labs 75,Pro,Monthly,Partner Referral,65.0,780.0,17,15,-11.8,0,79,Champions
+CUST-3648,Pulse Co 59,Pro,Monthly,Paid Social,65.0,780.0,1,17,0.0,0,79,Champions
+CUST-3270,Flux Ventures 69,Pro,Monthly,Partner Referral,65.0,780.0,3,16,-15.8,0,81,Champions
+CUST-2059,Grid Studio 22,Pro,Monthly,Paid Social,65.0,780.0,13,16,-30.4,0,81,Champions
+CUST-3466,Crest Partners 71,Pro,Monthly,Organic Search,65.0,780.0,2,17,-37.0,0,81,Champions
+CUST-2900,Forge Works 87,Pro,Monthly,Organic Search,65.0,780.0,6,18,0.0,0,81,Champions
+CUST-2653,Spark Digital 34,Pro,Monthly,Organic Search,65.0,780.0,8,20,5.3,1,81,Champions
+CUST-3483,Pivot Co 88,Pro,Monthly,Product-Led Viral,65.0,780.0,2,15,15.4,0,89,Champions
+CUST-2980,Metric Co 70,Pro,Monthly,Paid Search,65.0,780.0,5,15,15.4,0,89,Champions
+CUST-1398,Ion Technologies 40,Pro,Monthly,Organic Search,65.0,780.0,19,15,-11.8,0,89,Champions
+CUST-3347,Crest Studio 49,Pro,Monthly,Organic Search,65.0,780.0,3,16,0.0,0,89,Champions
+CUST-3617,Halo Ventures 28,Pro,Monthly,Paid Social,65.0,780.0,1,18,0.0,0,89,Champions
+CUST-3166,Ion Interactive 62,Pro,Monthly,Organic Search,65.0,780.0,4,18,-21.7,0,89,Champions
+CUST-3674,Crest Solutions 85,Pro,Monthly,Product-Led Viral,65.0,780.0,1,21,0.0,0,97,Champions
+CUST-2942,Halo Co 32,Pro,Monthly,Partner Referral,65.0,780.0,6,19,72.7,0,99,Champions
+CUST-2958,Ion Group 48,Pro,Monthly,Product-Led Viral,65.0,780.0,5,19,11.8,0,99,Champions
+CUST-3416,Metric Solutions 21,Pro,Monthly,Organic Search,65.0,780.0,2,20,-4.8,0,99,Champions
+CUST-2779,Delta Commerce 63,Pro,Monthly,Organic Search,65.0,780.0,7,20,-4.8,0,99,Champions
+CUST-1992,Cloud Co 52,Pro,Monthly,Paid Search,65.0,780.0,13,20,-9.1,0,99,Champions
+CUST-2380,Forge Interactive 52,Pro,Monthly,Partner Referral,65.0,780.0,10,20,81.8,0,99,Champions
+CUST-2999,Forge Systems 89,Pro,Monthly,Organic Search,65.0,780.0,5,21,23.5,0,99,Champions
+CUST-3500,Shift Systems 8,Pro,Monthly,Paid Social,65.0,780.0,2,21,10.5,0,99,Champions
+CUST-2625,Ripple Technologies 6,Pro,Monthly,Organic Search,65.0,780.0,8,21,16.7,0,99,Champions
+CUST-3541,Echo Technologies 49,Pro,Monthly,Paid Search,65.0,780.0,1,22,0.0,0,99,Champions
+CUST-2256,Pulse Analytics 25,Pro,Monthly,Organic Search,65.0,780.0,11,22,4.8,0,99,Champions
+CUST-3222,Crest Media 21,Pro,Monthly,Paid Social,65.0,780.0,4,24,41.2,0,99,Champions
+CUST-3349,Unity HQ 51,Pro,Monthly,Paid Social,65.0,780.0,3,24,33.3,0,99,Champions
+CUST-3006,Shift Interactive 96,Pro,Monthly,Paid Search,65.0,780.0,5,19,-13.6,0,100,Champions
+CUST-1878,Zenith Commerce 35,Pro,Monthly,Partner Referral,65.0,780.0,15,20,-13.0,0,100,Champions
+CUST-1090,Spark Ventures 23,Pro,Monthly,Paid Social,65.0,780.0,23,22,22.2,0,100,Champions
+CUST-3100,Apex Analytics 93,Pro,Monthly,Organic Search,65.0,780.0,4,25,47.1,0,100,Champions
+CUST-3317,Halo Systems 19,Pro,Monthly,Paid Search,65.0,780.0,3,27,17.4,0,100,Champions
+CUST-3530,Vector Co 38,Pro,Monthly,Paid Search,65.0,780.0,1,30,0.0,0,100,Champions
+CUST-1958,Scale HQ 18,Pro,Annual,Paid Search,62.48,749.76,14,11,-15.4,0,69,Healthy Loyal
+CUST-1140,Craft Works 73,Pro,Monthly,Partner Referral,61.9,742.8,23,17,-10.5,0,97,Champions
+CUST-1027,Delta Solutions 57,Pro,Annual,Paid Social,61.65,739.8,24,8,-42.9,0,51,Needs Attention
+CUST-3238,Lumen Analytics 37,Pro,Annual,Organic Search,61.65,739.8,3,10,-23.1,1,51,Needs Attention
+CUST-2959,Strata Labs 49,Pro,Annual,Organic Search,61.65,739.8,5,11,-35.3,1,53,Needs Attention
+CUST-3204,Velo Media 3,Pro,Annual,Product-Led Viral,61.65,739.8,4,8,-11.1,0,59,Needs Attention
+CUST-2463,Ion Co 38,Pro,Annual,Paid Search,61.65,739.8,9,8,-20.0,0,59,Needs Attention
+CUST-2468,Cloud Works 43,Pro,Annual,Organic Search,61.65,739.8,9,10,-16.7,1,61,Needs Attention
+CUST-1886,Quanta Collective 43,Pro,Annual,Organic Search,61.65,739.8,14,12,33.3,0,61,Needs Attention
+CUST-3575,Unity Labs 83,Pro,Annual,Paid Search,61.65,739.8,1,12,0.0,0,61,Needs Attention
+CUST-3445,Kite HQ 50,Pro,Annual,Paid Social,61.65,739.8,2,9,-18.2,0,67,Healthy Loyal
+CUST-2774,Ion Ventures 58,Pro,Annual,Paid Social,61.65,739.8,7,10,-28.6,0,69,Healthy Loyal
+CUST-1294,Craft HQ 33,Pro,Annual,Paid Search,61.65,739.8,21,10,42.9,0,69,Healthy Loyal
+CUST-2118,Craft Partners 81,Pro,Annual,Partner Referral,61.65,739.8,12,11,-26.7,0,69,Healthy Loyal
+CUST-1142,Pivot Analytics 75,Pro,Annual,Partner Referral,61.65,739.8,23,12,33.3,0,69,Healthy Loyal
+CUST-1110,Spark Group 43,Pro,Annual,Partner Referral,61.65,739.8,23,13,85.7,0,69,Healthy Loyal
+CUST-1277,Apex Solutions 16,Pro,Annual,Product-Led Viral,61.65,739.8,21,13,-23.5,0,69,Healthy Loyal
+CUST-1850,Shift Digital 7,Pro,Annual,Organic Search,61.65,739.8,15,16,77.8,1,71,Healthy Loyal
+CUST-3608,Crest Ops 19,Pro,Annual,Paid Search,61.65,739.8,1,10,0.0,0,77,Healthy Loyal
+CUST-1308,Forge Solutions 47,Pro,Annual,Partner Referral,61.65,739.8,20,11,-8.3,0,77,Healthy Loyal
+CUST-2358,Quanta Commerce 30,Pro,Annual,Partner Referral,61.65,739.8,10,12,20.0,0,77,Healthy Loyal
+CUST-3237,Grid Solutions 36,Pro,Annual,Paid Social,61.65,739.8,3,14,0.0,0,85,Champions
+CUST-1732,Tempo Ventures 83,Pro,Annual,Partner Referral,61.65,739.8,16,15,25.0,0,87,Champions
+CUST-1233,Cloud Analytics 69,Pro,Annual,Partner Referral,61.65,739.8,21,17,-15.0,0,87,Champions
+CUST-2098,Tempo Technologies 61,Pro,Annual,Organic Search,61.65,739.8,13,15,-28.6,0,89,Champions
+CUST-3666,Tempo Technologies 77,Pro,Annual,Partner Referral,61.65,739.8,1,15,0.0,0,89,Champions
+CUST-3435,Crest Group 40,Pro,Annual,Product-Led Viral,61.65,739.8,2,18,-33.3,0,89,Champions
+CUST-3410,Bright Commerce 15,Pro,Annual,Organic Search,61.65,739.8,2,16,-11.1,0,97,Champions
+CUST-1671,Zenith Ops 22,Pro,Annual,Partner Referral,61.65,739.8,17,16,23.1,0,97,Champions
+CUST-3412,Echo Solutions 17,Pro,Annual,Partner Referral,61.65,739.8,2,17,21.4,0,97,Champions
+CUST-2601,Ripple Solutions 79,Pro,Annual,Organic Search,61.65,739.8,8,17,-19.0,0,97,Champions
+CUST-1414,Strata Co 56,Pro,Annual,Partner Referral,61.65,739.8,19,18,-18.2,0,97,Champions
+CUST-2600,Kite Commerce 78,Pro,Annual,Organic Search,61.65,739.8,8,18,0.0,0,97,Champions
+CUST-3504,Crest Digital 12,Pro,Annual,Product-Led Viral,61.65,739.8,2,20,66.7,0,99,Champions
+CUST-2930,Crest Commerce 20,Pro,Annual,Partner Referral,61.65,739.8,6,21,16.7,0,99,Champions
+CUST-1064,Metric Ops 94,Pro,Annual,Partner Referral,61.65,739.8,24,23,15.0,0,99,Champions
+CUST-2026,Bloom Labs 86,Pro,Annual,Paid Search,61.65,739.8,13,17,41.7,0,100,Champions
+CUST-2431,Echo Technologies 6,Pro,Annual,Organic Search,61.65,739.8,10,18,-28.0,0,100,Champions
+CUST-2638,Ripple Partners 19,Pro,Annual,Organic Search,61.65,739.8,8,19,0.0,0,100,Champions
+CUST-2151,Bloom Media 17,Pro,Annual,Product-Led Viral,61.65,739.8,12,22,22.2,0,100,Champions
+CUST-1990,Zenith Analytics 50,Pro,Annual,Partner Referral,61.65,739.8,14,22,4.8,0,100,Champions
+CUST-3181,Spark Digital 77,Pro,Annual,Organic Search,61.65,739.8,4,22,-4.3,0,100,Champions
+CUST-3210,Shift Technologies 9,Pro,Annual,Product-Led Viral,61.65,739.8,4,24,33.3,0,100,Champions
+CUST-1580,Pulse Labs 28,Pro,Annual,Paid Search,61.29,735.48,17,17,-15.0,0,97,Champions
+CUST-2188,Craft Group 54,Pro,Monthly,Partner Referral,61.0,732.0,12,11,-15.4,0,53,Needs Attention
+CUST-1298,Tempo Solutions 37,Pro,Monthly,Organic Search,61.0,732.0,21,10,-41.2,0,55,Needs Attention
+CUST-2515,Cloud Technologies 90,Pro,Monthly,Organic Search,61.0,732.0,9,8,-20.0,0,59,Needs Attention
+CUST-3663,Ion Solutions 74,Pro,Monthly,Paid Search,61.0,732.0,1,9,0.0,0,59,Needs Attention
+CUST-2670,Shift Digital 51,Pro,Monthly,Organic Search,61.0,732.0,8,10,66.7,0,61,Needs Attention
+CUST-3474,Echo Media 79,Pro,Monthly,Paid Social,61.0,732.0,2,11,22.2,0,61,Needs Attention
+CUST-3043,Delta Ops 36,Pro,Monthly,Paid Search,61.0,732.0,5,11,37.5,0,61,Needs Attention
+CUST-2581,Bloom Works 59,Pro,Monthly,Organic Search,61.0,732.0,8,11,83.3,0,61,Needs Attention
+CUST-3562,Strata HQ 70,Pro,Monthly,Product-Led Viral,61.0,732.0,1,12,0.0,0,61,Needs Attention
+CUST-2621,Halo Collective 2,Pro,Monthly,Organic Search,61.0,732.0,8,12,50.0,0,61,Needs Attention
+CUST-1742,Velo Group 93,Pro,Monthly,Product-Led Viral,61.0,732.0,16,12,-29.4,1,61,Needs Attention
+CUST-2897,Unity Technologies 84,Pro,Monthly,Product-Led Viral,61.0,732.0,6,13,550.0,0,61,Needs Attention
+CUST-3279,Delta Digital 78,Pro,Monthly,Partner Referral,61.0,732.0,3,14,27.3,0,61,Needs Attention
+CUST-2536,Craft Co 14,Pro,Monthly,Product-Led Viral,61.0,732.0,9,10,11.1,0,69,Healthy Loyal
+CUST-3525,Spark Digital 33,Pro,Monthly,Paid Social,61.0,732.0,2,14,-12.5,0,69,Healthy Loyal
+CUST-3602,Pivot Ventures 13,Pro,Monthly,Organic Search,61.0,732.0,1,12,0.0,0,71,Healthy Loyal
+CUST-3668,Strata Systems 79,Pro,Monthly,Product-Led Viral,61.0,732.0,1,13,0.0,0,71,Healthy Loyal
+CUST-2175,Ion Collective 41,Pro,Monthly,Product-Led Viral,61.0,732.0,12,14,100.0,0,71,Healthy Loyal
+CUST-3106,Velo Ventures 2,Pro,Monthly,Organic Search,61.0,732.0,4,15,15.4,0,71,Healthy Loyal
+CUST-1668,Echo Commerce 19,Pro,Monthly,Organic Search,61.0,732.0,17,15,15.4,0,71,Healthy Loyal
+CUST-3235,Grid Co 34,Pro,Monthly,Organic Search,61.0,732.0,3,16,60.0,0,71,Healthy Loyal
+CUST-2906,Bloom Systems 93,Pro,Monthly,Paid Social,61.0,732.0,6,14,-17.6,0,79,Champions
+CUST-2573,Zenith Works 51,Pro,Monthly,Organic Search,61.0,732.0,8,15,-6.3,0,79,Champions
+CUST-1303,Metric Commerce 42,Pro,Monthly,Partner Referral,61.0,732.0,21,16,33.3,0,79,Healthy Loyal
+CUST-3288,Lumen Labs 87,Pro,Monthly,Organic Search,61.0,732.0,3,17,30.8,0,79,Champions
+CUST-2427,Quanta Co 2,Pro,Monthly,Product-Led Viral,61.0,732.0,10,16,-11.1,0,81,Healthy Loyal
+CUST-3441,Bright Co 46,Pro,Monthly,Organic Search,61.0,732.0,2,16,6.7,0,81,Champions
+CUST-2718,Forge Interactive 2,Pro,Monthly,Paid Search,61.0,732.0,7,18,38.5,0,81,Champions
+CUST-2516,Craft Analytics 91,Pro,Monthly,Organic Search,61.0,732.0,9,20,25.0,1,81,Healthy Loyal
+CUST-2943,Vector Solutions 33,Pro,Monthly,Organic Search,61.0,732.0,6,15,15.4,0,89,Champions
+CUST-2540,Bloom Partners 18,Pro,Monthly,Organic Search,61.0,732.0,9,15,0.0,0,89,Healthy Loyal
+CUST-3377,Kite Partners 79,Pro,Monthly,Organic Search,61.0,732.0,2,15,50.0,0,89,Champions
+CUST-1596,Pulse Works 44,Pro,Monthly,Paid Search,61.0,732.0,17,15,-11.8,0,89,Healthy Loyal
+CUST-3214,Nexus Digital 13,Pro,Monthly,Partner Referral,61.0,732.0,4,16,23.1,0,89,Champions
+CUST-3451,Flux Systems 56,Pro,Monthly,Paid Search,61.0,732.0,2,17,-19.0,0,89,Champions
+CUST-2222,Metric Partners 88,Pro,Monthly,Product-Led Viral,61.0,732.0,11,18,12.5,0,89,Healthy Loyal
+CUST-2483,Zenith Works 58,Pro,Monthly,Partner Referral,61.0,732.0,9,18,5.9,0,89,Healthy Loyal
+CUST-2379,Cloud Systems 51,Pro,Monthly,Partner Referral,61.0,732.0,10,18,38.5,0,89,Healthy Loyal
+CUST-3054,Zenith Analytics 47,Pro,Monthly,Product-Led Viral,61.0,732.0,5,21,133.3,1,89,Champions
+CUST-2312,Forge Collective 81,Pro,Monthly,Partner Referral,61.0,732.0,11,19,46.2,0,91,Healthy Loyal
+CUST-3514,Metric Labs 22,Pro,Monthly,Organic Search,61.0,732.0,2,19,0.0,0,99,Champions
+CUST-1983,Lumen Interactive 43,Pro,Monthly,Paid Search,61.0,732.0,14,20,-9.1,0,99,Healthy Loyal
+CUST-2268,Vector Systems 37,Pro,Monthly,Product-Led Viral,61.0,732.0,11,21,23.5,0,99,Healthy Loyal
+CUST-3271,Grid Solutions 70,Pro,Monthly,Paid Search,61.0,732.0,3,21,31.3,0,99,Champions
+CUST-3322,Halo Group 24,Pro,Monthly,Partner Referral,61.0,732.0,3,22,-12.0,0,99,Champions
+CUST-3228,Strata Digital 27,Pro,Monthly,Organic Search,61.0,732.0,3,24,41.2,0,99,Champions
+CUST-3408,Zenith HQ 13,Pro,Monthly,Organic Search,61.0,732.0,2,26,13.0,0,99,Champions
+CUST-3612,Pulse Solutions 23,Pro,Monthly,Product-Led Viral,61.0,732.0,1,19,0.0,0,100,Champions
+CUST-3477,Quanta Digital 82,Pro,Monthly,Organic Search,61.0,732.0,2,22,4.8,0,100,Champions
+CUST-1311,Orbit Studio 50,Pro,Monthly,Paid Search,61.0,732.0,20,23,15.0,0,100,Healthy Loyal
+CUST-1755,Pivot Labs 9,Pro,Monthly,Product-Led Viral,61.0,732.0,16,27,12.5,0,100,Healthy Loyal
+CUST-1135,Quanta Group 68,Pro,Monthly,Organic Search,60.75,729.0,23,18,5.9,0,89,Healthy Loyal
+CUST-1871,Quanta Co 28,Pro,Annual,Partner Referral,57.65,691.8,15,8,60.0,0,51,Needs Attention
+CUST-2733,Orbit Ventures 17,Pro,Annual,Paid Social,57.65,691.8,7,9,-10.0,0,51,Needs Attention
+CUST-3201,Halo Interactive 0,Pro,Annual,Partner Referral,57.65,691.8,4,9,-18.2,0,51,Needs Attention
+CUST-3281,Pivot Systems 80,Pro,Annual,Paid Search,57.65,691.8,3,9,28.6,0,51,Needs Attention
+CUST-2230,Velo Systems 96,Pro,Annual,Paid Social,57.65,691.8,11,10,66.7,0,51,Needs Attention
+CUST-2352,Wave Works 24,Pro,Annual,Organic Search,57.65,691.8,10,8,14.3,0,59,Needs Attention
+CUST-2477,Crest Systems 52,Pro,Annual,Paid Search,57.65,691.8,9,8,-11.1,0,59,Needs Attention
+CUST-2204,Halo Labs 70,Pro,Annual,Paid Search,57.65,691.8,12,9,50.0,0,59,Needs Attention
+CUST-1126,Quanta Group 59,Pro,Annual,Paid Search,57.65,691.8,23,10,-41.2,0,61,Needs Attention
+CUST-2645,Metric Ventures 26,Pro,Annual,Product-Led Viral,57.65,691.8,8,13,550.0,0,61,Needs Attention
+CUST-2420,Spark Group 92,Pro,Annual,Paid Social,57.65,691.8,10,13,-13.3,0,61,Needs Attention
+CUST-2741,Ripple Ops 25,Pro,Annual,Organic Search,57.65,691.8,7,13,18.2,0,61,Needs Attention
+CUST-2693,Pulse HQ 74,Pro,Annual,Organic Search,57.65,691.8,7,13,44.4,0,61,Needs Attention
+CUST-1322,Spark Solutions 61,Pro,Annual,Partner Referral,57.65,691.8,20,10,25.0,0,69,Healthy Loyal
+CUST-1393,Crest Media 35,Pro,Annual,Product-Led Viral,57.65,691.8,19,11,37.5,0,69,Healthy Loyal
+CUST-2756,Orbit Ops 40,Pro,Annual,Organic Search,57.65,691.8,7,12,0.0,0,69,Healthy Loyal
+CUST-2087,Grid Technologies 50,Pro,Annual,Paid Search,57.65,691.8,13,14,-12.5,0,69,Healthy Loyal
+CUST-1788,Grid Collective 42,Pro,Annual,Product-Led Viral,57.65,691.8,15,12,-36.8,0,71,Healthy Loyal
+CUST-2984,Velo Systems 74,Pro,Annual,Organic Search,57.65,691.8,5,12,-33.3,0,71,Healthy Loyal
+CUST-1665,Orbit Ventures 16,Pro,Annual,Paid Social,57.65,691.8,17,16,60.0,0,71,Healthy Loyal
+CUST-2265,Wave Studio 34,Pro,Annual,Paid Search,57.65,691.8,11,12,-14.3,0,77,Healthy Loyal
+CUST-3161,Apex Studio 57,Pro,Annual,Organic Search,57.65,691.8,4,14,27.3,0,79,Healthy Loyal
+CUST-3432,Metric Works 37,Pro,Annual,Paid Social,57.65,691.8,2,15,7.1,0,79,Healthy Loyal
+CUST-2875,Halo Collective 62,Pro,Annual,Organic Search,57.65,691.8,6,16,6.7,0,79,Healthy Loyal
+CUST-3642,Ion Studio 53,Pro,Annual,Paid Search,57.65,691.8,1,16,0.0,0,79,Healthy Loyal
+CUST-3296,Pivot Media 95,Pro,Annual,Product-Led Viral,57.65,691.8,3,14,16.7,0,87,Healthy Loyal
+CUST-1685,Orbit Interactive 36,Pro,Annual,Partner Referral,57.65,691.8,16,15,-11.8,0,87,Healthy Loyal
+CUST-2177,Craft Digital 43,Pro,Annual,Paid Social,57.65,691.8,12,15,36.4,0,87,Healthy Loyal
+CUST-3581,Ridge Works 89,Pro,Annual,Product-Led Viral,57.65,691.8,1,17,0.0,0,87,Healthy Loyal
+CUST-1881,Pulse Studio 38,Pro,Annual,Partner Referral,57.65,691.8,14,16,45.5,0,89,Healthy Loyal
+CUST-3253,Wave Studio 52,Pro,Annual,Paid Search,57.65,691.8,3,16,-11.1,0,89,Healthy Loyal
+CUST-3351,Metric Collective 53,Pro,Annual,Paid Search,57.65,691.8,3,16,-23.8,0,97,Healthy Loyal
+CUST-2816,Quanta Works 3,Pro,Annual,Partner Referral,57.65,691.8,6,17,-19.0,0,97,Healthy Loyal
+CUST-3352,Cloud Systems 54,Pro,Annual,Paid Social,57.65,691.8,3,18,20.0,0,97,Healthy Loyal
+CUST-2862,Shift Analytics 49,Pro,Annual,Paid Search,57.65,691.8,6,19,0.0,0,99,Healthy Loyal
+CUST-2979,Ion Ventures 69,Pro,Annual,Partner Referral,57.65,691.8,5,20,0.0,0,99,Healthy Loyal
+CUST-2108,Quanta Group 71,Pro,Annual,Organic Search,57.65,691.8,12,19,-9.5,0,100,Healthy Loyal
+CUST-3069,Crest Digital 62,Pro,Annual,Organic Search,57.65,691.8,5,20,-4.8,0,100,Healthy Loyal
+CUST-3599,Scale Interactive 10,Pro,Annual,Partner Referral,57.65,691.8,1,20,0.0,0,100,Healthy Loyal
+CUST-1176,Nexus Digital 12,Pro,Annual,Partner Referral,57.65,691.8,22,21,10.5,0,100,Healthy Loyal
+CUST-2736,Ion Media 20,Pro,Annual,Partner Referral,57.65,691.8,7,21,61.5,0,100,Healthy Loyal
+CUST-3429,Bright Solutions 34,Pro,Annual,Paid Search,57.65,691.8,2,21,0.0,0,100,Healthy Loyal
+CUST-3131,Nexus Labs 27,Pro,Annual,Organic Search,57.65,691.8,4,22,29.4,0,100,Healthy Loyal
+CUST-2205,Unity Digital 71,Pro,Annual,Paid Search,57.65,691.8,12,24,-4.0,0,100,Healthy Loyal
+CUST-2911,Velo Technologies 1,Pro,Annual,Partner Referral,57.65,691.8,6,25,0.0,0,100,Healthy Loyal
+CUST-2269,Echo Technologies 38,Pro,Annual,Paid Search,57.65,691.8,11,26,18.2,0,100,Healthy Loyal
+CUST-2987,Vector Labs 77,Pro,Annual,Organic Search,57.65,691.8,5,29,26.1,0,100,Healthy Loyal
+CUST-1375,Vector Ventures 17,Pro,Annual,Product-Led Viral,57.21,686.52,20,17,-5.6,0,97,Healthy Loyal
+CUST-2023,Kite Ops 83,Pro,Monthly,Organic Search,57.0,684.0,13,8,14.3,0,51,Needs Attention
+CUST-3457,Strata Systems 62,Pro,Monthly,Paid Social,57.0,684.0,2,11,37.5,1,51,Needs Attention
+CUST-2456,Halo Labs 31,Pro,Monthly,Organic Search,57.0,684.0,9,8,-61.9,0,53,Needs Attention
+CUST-2107,Shift Partners 70,Pro,Monthly,Paid Social,57.0,684.0,12,11,-15.4,0,53,Needs Attention
+CUST-2149,Vector Partners 15,Pro,Monthly,Organic Search,57.0,684.0,12,11,-15.4,0,53,Needs Attention
+CUST-2418,Bloom Ventures 90,Pro,Monthly,Product-Led Viral,57.0,684.0,10,11,-8.3,1,53,Needs Attention
+CUST-1848,Quanta Ventures 5,Pro,Monthly,Organic Search,57.0,684.0,15,13,-7.1,0,53,Needs Attention
+CUST-3139,Craft Ops 35,Pro,Monthly,Organic Search,57.0,684.0,4,13,0.0,0,53,Needs Attention
+CUST-1318,Echo Media 57,Pro,Monthly,Organic Search,57.0,684.0,20,10,0.0,0,61,Needs Attention
+CUST-3344,Lumen Labs 46,Pro,Monthly,Organic Search,57.0,684.0,3,11,-8.3,0,61,Needs Attention
+CUST-1622,Craft HQ 70,Pro,Monthly,Product-Led Viral,57.0,684.0,17,11,-15.4,0,61,Needs Attention
+CUST-2629,Bright Solutions 10,Pro,Monthly,Product-Led Viral,57.0,684.0,8,11,10.0,0,61,Needs Attention
+CUST-3520,Delta Works 28,Pro,Monthly,Paid Social,57.0,684.0,2,12,100.0,0,61,Needs Attention
+CUST-3033,Orbit Ops 26,Pro,Monthly,Product-Led Viral,57.0,684.0,5,13,18.2,0,61,Needs Attention
+CUST-3439,Strata Interactive 44,Pro,Monthly,Organic Search,57.0,684.0,2,14,16.7,0,61,Needs Attention
+CUST-2429,Spark Commerce 4,Pro,Monthly,Organic Search,57.0,684.0,10,12,-45.5,0,63,Needs Attention
+CUST-1949,Vector Works 9,Pro,Monthly,Partner Referral,57.0,684.0,14,17,240.0,0,63,Needs Attention
+CUST-1935,Tempo Studio 92,Pro,Monthly,Partner Referral,57.0,684.0,14,17,6.3,0,63,Needs Attention
+CUST-3071,Lumen Analytics 64,Pro,Monthly,Paid Social,57.0,684.0,5,10,-23.1,0,69,Healthy Loyal
+CUST-3392,Crest Interactive 94,Pro,Monthly,Paid Search,57.0,684.0,2,11,-26.7,0,69,Healthy Loyal
+CUST-2907,Pivot Systems 94,Pro,Monthly,Paid Search,57.0,684.0,6,11,0.0,0,69,Healthy Loyal
+CUST-2714,Quanta Interactive 95,Pro,Monthly,Partner Referral,57.0,684.0,7,12,0.0,0,69,Healthy Loyal
+CUST-1979,Flux Interactive 39,Pro,Monthly,Paid Social,57.0,684.0,14,11,22.2,0,71,Healthy Loyal
+CUST-2737,Unity Systems 21,Pro,Monthly,Paid Social,57.0,684.0,7,16,100.0,0,71,Healthy Loyal
+CUST-3606,Tempo Co 17,Pro,Monthly,Paid Social,57.0,684.0,1,16,0.0,0,71,Healthy Loyal
+CUST-3526,Ridge Partners 34,Pro,Monthly,Paid Search,57.0,684.0,2,16,6.7,0,71,Healthy Loyal
+CUST-1960,Echo Commerce 20,Pro,Monthly,Partner Referral,57.0,684.0,14,18,0.0,1,71,Healthy Loyal
+CUST-3048,Crest Group 41,Pro,Monthly,Paid Social,57.0,684.0,5,15,0.0,0,79,Healthy Loyal
+CUST-3614,Grid Collective 25,Pro,Monthly,Paid Search,57.0,684.0,1,15,0.0,0,79,Healthy Loyal
+CUST-3375,Zenith Technologies 77,Pro,Monthly,Organic Search,57.0,684.0,2,15,25.0,0,79,Healthy Loyal
+CUST-2692,Wave Labs 73,Pro,Monthly,Paid Social,57.0,684.0,7,16,6.7,0,79,Healthy Loyal
+CUST-3590,Pivot Labs 1,Pro,Monthly,Paid Search,57.0,684.0,1,16,0.0,0,79,Healthy Loyal
+CUST-2395,Velo Analytics 67,Pro,Monthly,Paid Social,57.0,684.0,10,15,-11.8,0,81,Healthy Loyal
+CUST-2992,Halo Analytics 82,Pro,Monthly,Organic Search,57.0,684.0,5,17,6.3,0,81,Healthy Loyal
+CUST-2421,Flux Ops 93,Pro,Monthly,Paid Search,57.0,684.0,10,14,-6.7,0,87,Healthy Loyal
+CUST-2563,Ion Group 41,Pro,Monthly,Paid Social,57.0,684.0,8,15,-11.8,0,89,Healthy Loyal
+CUST-3332,Crest Systems 34,Pro,Monthly,Organic Search,57.0,684.0,3,16,-5.9,0,89,Healthy Loyal
+CUST-1395,Zenith Group 37,Pro,Monthly,Organic Search,57.0,684.0,19,16,0.0,0,89,Healthy Loyal
+CUST-1171,Kite Group 7,Pro,Monthly,Partner Referral,57.0,684.0,22,17,30.8,0,89,Healthy Loyal
+CUST-2905,Spark Commerce 92,Pro,Monthly,Product-Led Viral,57.0,684.0,6,18,50.0,0,89,Healthy Loyal
+CUST-3098,Forge Ventures 91,Pro,Monthly,Paid Search,57.0,684.0,4,21,10.5,0,91,Healthy Loyal
+CUST-3312,Spark Studio 14,Pro,Monthly,Paid Social,57.0,684.0,3,17,-5.6,0,97,Healthy Loyal
+CUST-3570,Echo Interactive 78,Pro,Monthly,Paid Search,57.0,684.0,1,19,0.0,0,99,Healthy Loyal
+CUST-3090,Strata Partners 83,Pro,Monthly,Organic Search,57.0,684.0,4,20,-4.8,0,99,Healthy Loyal
+CUST-1225,Grid Partners 61,Pro,Monthly,Paid Search,57.0,684.0,21,20,42.9,0,99,Healthy Loyal
+CUST-3403,Strata Ventures 8,Pro,Monthly,Partner Referral,57.0,684.0,2,21,10.5,0,99,Healthy Loyal
+CUST-2172,Metric Commerce 38,Pro,Monthly,Partner Referral,57.0,684.0,12,21,0.0,0,99,Healthy Loyal
+CUST-3610,Unity Co 21,Pro,Monthly,Paid Search,57.0,684.0,1,21,0.0,0,99,Healthy Loyal
+CUST-1425,Halo Studio 67,Pro,Monthly,Paid Social,57.0,684.0,19,21,75.0,0,99,Healthy Loyal
+CUST-2852,Vector Media 39,Pro,Monthly,Organic Search,57.0,684.0,6,22,29.4,0,99,Healthy Loyal
+CUST-3386,Cloud Ops 88,Pro,Monthly,Paid Social,57.0,684.0,2,22,10.0,0,99,Healthy Loyal
+CUST-2711,Ripple Systems 92,Pro,Monthly,Organic Search,57.0,684.0,7,22,4.8,0,99,Healthy Loyal
+CUST-2656,Bright Labs 37,Pro,Monthly,Product-Led Viral,57.0,684.0,8,23,35.3,0,99,Healthy Loyal
+CUST-3510,Zenith Works 18,Pro,Monthly,Paid Search,57.0,684.0,2,25,19.0,0,99,Healthy Loyal
+CUST-1385,Grid Group 27,Pro,Monthly,Product-Led Viral,57.0,684.0,20,26,52.9,0,99,Healthy Loyal
+CUST-2027,Cloud Studio 87,Pro,Monthly,Paid Social,57.0,684.0,13,30,42.9,0,99,Healthy Loyal
+CUST-1607,Bloom Partners 55,Starter,Annual,Organic Search,56.15,673.8,17,21,16.7,0,100,Healthy Loyal
+CUST-1486,Zenith Ops 31,Pro,Monthly,Paid Social,55.75,669.0,18,16,-5.9,0,81,Healthy Loyal
+CUST-1997,Wave Analytics 57,Pro,Monthly,Organic Search,55.3,663.6,13,14,-6.7,1,53,Needs Attention
+CUST-2617,Metric Media 95,Starter,Monthly,Paid Search,54.0,648.0,8,16,-5.9,0,81,Healthy Loyal
+CUST-2201,Craft Collective 67,Pro,Annual,Organic Search,53.65,643.8,12,8,14.3,0,51,Needs Attention
+CUST-3600,Flux Group 11,Pro,Annual,Partner Referral,53.65,643.8,1,7,0.0,0,53,Needs Attention
+CUST-1862,Vector Commerce 19,Pro,Annual,Organic Search,53.65,643.8,15,10,-47.4,1,53,Needs Attention
+CUST-2620,Strata Technologies 1,Pro,Annual,Organic Search,53.65,643.8,8,10,-37.5,1,53,Needs Attention
+CUST-1651,Bright HQ 2,Pro,Annual,Partner Referral,53.65,643.8,17,11,-8.3,0,61,Needs Attention
+CUST-1782,Shift Technologies 36,Pro,Annual,Paid Search,53.65,643.8,15,8,14.3,0,67,Healthy Loyal
+CUST-3287,Nexus Studio 86,Pro,Annual,Organic Search,53.65,643.8,3,9,-18.2,0,67,Healthy Loyal
+CUST-1762,Pulse Ops 16,Pro,Annual,Paid Search,53.65,643.8,16,11,22.2,0,69,Healthy Loyal
+CUST-1391,Orbit Technologies 33,Pro,Annual,Organic Search,53.65,643.8,19,12,-14.3,0,69,Healthy Loyal
+CUST-1635,Vector Studio 83,Pro,Annual,Organic Search,53.65,643.8,17,12,140.0,0,69,Healthy Loyal
+CUST-2763,Scale HQ 47,Pro,Annual,Paid Search,53.65,643.8,7,14,40.0,0,69,Healthy Loyal
+CUST-2712,Flux Systems 93,Pro,Annual,Organic Search,53.65,643.8,7,13,-35.0,0,71,Healthy Loyal
+CUST-3454,Orbit Partners 59,Pro,Annual,Organic Search,53.65,643.8,2,9,-10.0,0,77,Healthy Loyal
+CUST-3216,Flux Analytics 15,Pro,Annual,Paid Search,53.65,643.8,4,11,0.0,0,77,Healthy Loyal
+CUST-1899,Wave Analytics 56,Pro,Annual,Partner Referral,53.65,643.8,14,11,-26.7,0,79,Healthy Loyal
+CUST-3480,Ridge Ops 85,Pro,Annual,Partner Referral,53.65,643.8,2,15,-34.8,0,81,Healthy Loyal
+CUST-1754,Bloom Ops 8,Pro,Annual,Paid Search,53.65,643.8,16,12,0.0,0,87,Healthy Loyal
+CUST-2314,Vector Partners 83,Pro,Annual,Paid Search,53.65,643.8,11,16,23.1,0,87,Healthy Loyal
+CUST-3340,Ridge Co 42,Pro,Annual,Product-Led Viral,53.65,643.8,3,15,66.7,0,97,Healthy Loyal
+CUST-2783,Metric Collective 67,Pro,Annual,Organic Search,53.65,643.8,7,16,6.7,0,97,Healthy Loyal
+CUST-2506,Vector Systems 81,Pro,Annual,Partner Referral,53.65,643.8,9,17,-29.2,0,97,Healthy Loyal
+CUST-2474,Ion Collective 49,Pro,Annual,Partner Referral,53.65,643.8,9,18,38.5,0,97,Healthy Loyal
+CUST-1756,Ripple Co 10,Pro,Annual,Organic Search,53.65,643.8,16,19,18.8,0,100,Healthy Loyal
+CUST-1152,Vector Media 85,Pro,Annual,Paid Search,53.65,643.8,22,20,-4.8,0,100,Healthy Loyal
+CUST-3076,Lumen HQ 69,Pro,Annual,Product-Led Viral,53.65,643.8,5,20,11.1,0,100,Healthy Loyal
+CUST-3359,Flux Ops 61,Pro,Annual,Organic Search,53.65,643.8,3,25,31.6,0,100,Healthy Loyal
+CUST-3319,Zenith Works 21,Pro,Annual,Product-Led Viral,53.65,643.8,3,26,23.8,0,100,Healthy Loyal
+CUST-2359,Forge Ventures 31,Pro,Monthly,Paid Search,53.0,636.0,10,9,-18.2,0,51,Needs Attention
+CUST-2914,Metric Co 4,Pro,Monthly,Paid Search,53.0,636.0,6,14,-33.3,0,55,Needs Attention
+CUST-1688,Scale Collective 39,Pro,Monthly,Organic Search,53.0,636.0,16,12,33.3,1,61,Needs Attention
+CUST-3072,Strata Digital 65,Pro,Monthly,Organic Search,53.0,636.0,5,13,-13.3,1,61,Needs Attention
+CUST-1582,Pulse Group 30,Pro,Monthly,Organic Search,53.0,636.0,17,14,-39.1,0,63,Needs Attention
+CUST-1634,Pivot Collective 82,Pro,Monthly,Organic Search,53.0,636.0,17,21,61.5,1,65,Healthy Loyal
+CUST-2558,Lumen Labs 36,Pro,Monthly,Paid Social,53.0,636.0,9,14,40.0,0,69,Healthy Loyal
+CUST-2588,Pivot Technologies 66,Pro,Monthly,Organic Search,53.0,636.0,8,12,33.3,0,71,Healthy Loyal
+CUST-2060,Bright Studio 23,Pro,Monthly,Organic Search,53.0,636.0,13,16,-20.0,1,71,Healthy Loyal
+CUST-2730,Lumen Group 14,Pro,Monthly,Organic Search,53.0,636.0,7,13,-13.3,0,79,Healthy Loyal
+CUST-2399,Craft Collective 71,Pro,Monthly,Paid Social,53.0,636.0,10,15,7.1,0,89,Healthy Loyal
+CUST-3193,Tempo HQ 89,Pro,Monthly,Organic Search,53.0,636.0,4,17,0.0,0,89,Healthy Loyal
+CUST-3144,Apex Digital 40,Pro,Monthly,Paid Search,53.0,636.0,4,18,0.0,0,89,Healthy Loyal
+CUST-2672,Echo Ops 53,Pro,Monthly,Partner Referral,53.0,636.0,8,20,-16.7,0,89,Healthy Loyal
+CUST-2659,Tempo Ops 40,Pro,Monthly,Organic Search,53.0,636.0,8,19,5.6,0,99,Healthy Loyal
+CUST-2226,Ion Solutions 92,Pro,Monthly,Partner Referral,53.0,636.0,11,20,5.3,0,99,Healthy Loyal
+CUST-2937,Scale Media 27,Pro,Monthly,Product-Led Viral,53.0,636.0,6,21,-8.7,0,99,Healthy Loyal
+CUST-3150,Craft Collective 46,Pro,Monthly,Organic Search,53.0,636.0,4,21,0.0,0,99,Healthy Loyal
+CUST-2046,Grid Works 9,Pro,Monthly,Paid Search,53.0,636.0,13,22,22.2,0,99,Healthy Loyal
+CUST-2040,Strata Partners 3,Pro,Monthly,Paid Social,53.0,636.0,13,24,26.3,0,99,Healthy Loyal
+CUST-1535,Nexus Labs 80,Pro,Monthly,Paid Social,53.0,636.0,18,25,25.0,0,99,Healthy Loyal
+CUST-1901,Craft Co 58,Pro,Monthly,Paid Social,53.0,636.0,14,27,12.5,0,99,Healthy Loyal
+CUST-2315,Kite Systems 84,Pro,Monthly,Partner Referral,53.0,636.0,11,20,33.3,0,100,Healthy Loyal
+CUST-2159,Craft Studio 25,Pro,Monthly,Product-Led Viral,53.0,636.0,12,20,-16.7,0,100,Healthy Loyal
+CUST-1528,Apex Labs 73,Pro,Annual,Paid Search,52.24,626.88,18,16,0.0,0,97,Healthy Loyal
+CUST-1957,Orbit Works 17,Pro,Monthly,Paid Social,51.91,622.92,14,16,-15.8,1,71,Healthy Loyal
+CUST-2591,Tempo Ventures 69,Pro,Monthly,Paid Search,51.75,621.0,8,11,-8.3,0,53,Needs Attention
+CUST-2864,Cloud Commerce 51,Pro,Monthly,Paid Social,51.75,621.0,6,13,44.4,0,61,Needs Attention
+CUST-2433,Zenith Solutions 8,Pro,Monthly,Product-Led Viral,51.75,621.0,10,17,54.5,0,89,Healthy Loyal
+CUST-1515,Shift Systems 60,Pro,Monthly,Partner Referral,51.75,621.0,18,18,20.0,0,89,Healthy Loyal
+CUST-2331,Bloom Interactive 3,Pro,Monthly,Organic Search,51.75,621.0,10,21,5.0,0,99,Healthy Loyal
+CUST-2428,Craft Labs 3,Pro,Monthly,Paid Search,51.75,621.0,10,20,-28.6,0,100,Healthy Loyal
+CUST-1517,Ion Analytics 62,Pro,Monthly,Partner Referral,51.75,621.0,18,24,4.3,0,100,Healthy Loyal
+CUST-2339,Metric Interactive 11,Pro,Monthly,Paid Social,51.51,618.12,10,10,0.0,1,59,Needs Attention
+CUST-1295,Ripple Digital 34,Pro,Monthly,Partner Referral,51.5,618.0,21,19,26.7,0,99,Healthy Loyal
+CUST-2294,Grid Studio 63,Starter,Annual,Paid Social,51.15,613.8,11,24,0.0,0,99,Healthy Loyal
+CUST-1119,Cloud Systems 52,Pro,Annual,Organic Search,50.07,600.84,23,9,0.0,0,51,Needs Attention
+CUST-1271,Lumen Studio 10,Pro,Monthly,Organic Search,50.05,600.6,21,9,-18.2,0,59,Needs Attention
+CUST-3440,Kite Works 45,Pro,Annual,Paid Search,49.65,595.8,2,8,-20.0,0,51,Needs Attention
+CUST-1005,Cloud Media 35,Pro,Annual,Paid Search,49.65,595.8,24,9,-40.0,0,51,Needs Attention
+CUST-1143,Metric Partners 76,Pro,Annual,Organic Search,49.65,595.8,22,10,66.7,0,51,Needs Attention
+CUST-2871,Ridge Commerce 58,Pro,Annual,Paid Social,49.65,595.8,6,10,-37.5,0,53,Needs Attention
+CUST-1676,Pulse Interactive 27,Pro,Annual,Partner Referral,49.65,595.8,16,12,-40.0,1,53,Needs Attention
+CUST-2128,Spark Media 91,Pro,Annual,Organic Search,49.65,595.8,12,13,-40.9,1,53,Needs Attention
+CUST-2079,Kite Works 42,Pro,Annual,Partner Referral,49.65,595.8,13,9,-10.0,0,59,Needs Attention
+CUST-2113,Bright Digital 76,Pro,Annual,Organic Search,49.65,595.8,12,12,0.0,0,61,Needs Attention
+CUST-2775,Velo Systems 59,Pro,Annual,Organic Search,49.65,595.8,7,14,55.6,0,61,Needs Attention
+CUST-1194,Spark Ventures 30,Pro,Annual,Organic Search,49.65,595.8,22,8,0.0,0,67,Healthy Loyal
+CUST-1872,Quanta Interactive 29,Pro,Annual,Paid Social,49.65,595.8,15,9,12.5,0,67,Healthy Loyal
+CUST-2931,Halo Group 21,Pro,Annual,Organic Search,49.65,595.8,6,10,0.0,0,69,Healthy Loyal
+CUST-1801,Ridge Group 55,Pro,Annual,Product-Led Viral,49.65,595.8,15,11,0.0,0,69,Healthy Loyal
+CUST-1656,Quanta Co 7,Pro,Annual,Paid Social,49.65,595.8,17,12,-14.3,0,69,Healthy Loyal
+CUST-3482,Quanta Systems 87,Pro,Annual,Paid Search,49.65,595.8,2,12,-29.4,0,69,Healthy Loyal
+CUST-1681,Grid Collective 32,Pro,Annual,Paid Search,49.65,595.8,16,12,20.0,0,69,Healthy Loyal
+CUST-2994,Scale Solutions 84,Pro,Annual,Paid Social,49.65,595.8,5,12,140.0,0,69,Healthy Loyal
+CUST-1565,Crest Co 13,Pro,Annual,Paid Social,49.65,595.8,18,13,8.3,0,69,Healthy Loyal
+CUST-2654,Echo Ops 35,Pro,Annual,Paid Social,49.65,595.8,8,14,180.0,0,69,Healthy Loyal
+CUST-3256,Grid Digital 55,Pro,Annual,Organic Search,49.65,595.8,3,12,-33.3,0,71,Healthy Loyal
+CUST-1384,Nexus Technologies 26,Pro,Annual,Product-Led Viral,49.65,595.8,20,15,-11.8,1,71,Healthy Loyal
+CUST-3679,Metric Works 90,Pro,Annual,Product-Led Viral,49.65,595.8,1,12,0.0,0,77,Healthy Loyal
+CUST-2917,Apex Analytics 7,Pro,Annual,Paid Social,49.65,595.8,6,12,0.0,0,77,Healthy Loyal
+CUST-2025,Bloom Commerce 85,Pro,Annual,Paid Social,49.65,595.8,13,14,40.0,0,77,Healthy Loyal
+CUST-2611,Ridge Systems 89,Pro,Annual,Organic Search,49.65,595.8,8,15,-11.8,1,79,Healthy Loyal
+CUST-3671,Crest Collective 82,Pro,Annual,Organic Search,49.65,595.8,1,16,0.0,1,79,Healthy Loyal
+CUST-1381,Cloud Ventures 23,Pro,Annual,Organic Search,49.65,595.8,20,17,21.4,0,87,Healthy Loyal
+CUST-3430,Scale Commerce 35,Pro,Annual,Paid Search,49.65,595.8,2,14,-33.3,0,89,Healthy Loyal
+CUST-3092,Unity Technologies 85,Pro,Annual,Product-Led Viral,49.65,595.8,4,16,-20.0,0,97,Healthy Loyal
+CUST-2398,Apex Labs 70,Pro,Annual,Organic Search,49.65,595.8,10,16,-20.0,0,97,Healthy Loyal
+CUST-1639,Ion Collective 87,Pro,Annual,Partner Referral,49.65,595.8,17,17,41.7,0,97,Healthy Loyal
+CUST-2618,Wave Media 96,Pro,Annual,Organic Search,49.65,595.8,8,18,20.0,0,100,Healthy Loyal
+CUST-1807,Bloom Partners 61,Pro,Annual,Paid Search,49.65,595.8,15,23,4.5,0,100,Healthy Loyal
+CUST-1738,Delta Media 89,Pro,Annual,Organic Search,49.65,595.8,16,24,26.3,0,100,Healthy Loyal
+CUST-3460,Velo Commerce 65,Pro,Annual,Product-Led Viral,49.65,595.8,2,24,41.2,0,100,Healthy Loyal
+CUST-1768,Kite Ops 22,Pro,Monthly,Paid Search,48.75,585.0,16,7,-36.4,0,13,At-Risk Low Value
+CUST-2485,Crest Commerce 60,Pro,Monthly,Organic Search,48.75,585.0,9,8,-50.0,1,27,At-Risk Low Value
+CUST-2916,Zenith Studio 6,Pro,Monthly,Organic Search,48.75,585.0,6,14,-12.5,1,61,Needs Attention
+CUST-1463,Wave Digital 8,Pro,Monthly,Organic Search,48.75,585.0,19,21,16.7,0,99,Healthy Loyal
+CUST-1133,Craft Ops 66,Pro,Monthly,Paid Search,48.06,576.72,23,20,-16.7,0,100,Healthy Loyal
+CUST-1845,Shift Ops 2,Pro,Annual,Organic Search,46.68,560.16,15,16,-15.8,0,97,Healthy Loyal
+CUST-1420,Nexus Ventures 62,Pro,Annual,Organic Search,46.48,557.76,19,12,1100.0,0,69,Healthy Loyal
+CUST-1204,Ion Co 40,Starter,Annual,Product-Led Viral,46.15,553.8,22,16,-23.8,0,81,Healthy Loyal
+CUST-2845,Lumen Commerce 32,Pro,Monthly,Partner Referral,45.75,549.0,6,13,18.2,0,61,Needs Attention
+CUST-2835,Spark Labs 22,Pro,Monthly,Organic Search,45.75,549.0,6,12,-40.0,0,63,Needs Attention
+CUST-1316,Nexus Group 55,Pro,Monthly,Paid Social,45.75,549.0,20,16,-23.8,0,89,Healthy Loyal
+CUST-1737,Kite HQ 88,Pro,Annual,Paid Social,45.65,547.8,16,7,-12.5,0,45,At-Risk Low Value
+CUST-2689,Ridge Collective 70,Pro,Annual,Paid Search,45.65,547.8,7,11,-15.4,0,69,Healthy Loyal
+CUST-1263,Metric Ops 2,Pro,Annual,Organic Search,45.65,547.8,21,11,10.0,0,69,Healthy Loyal
+CUST-2470,Apex Partners 45,Pro,Annual,Partner Referral,45.65,547.8,9,12,-25.0,0,87,Healthy Loyal
+CUST-1981,Halo Media 41,Pro,Annual,Organic Search,45.65,547.8,14,14,-6.7,0,87,Healthy Loyal
+CUST-2233,Ridge Partners 2,Pro,Annual,Paid Social,45.65,547.8,11,15,0.0,0,87,Healthy Loyal
+CUST-1490,Scale Technologies 35,Pro,Annual,Product-Led Viral,45.65,547.8,18,19,11.8,0,97,Healthy Loyal
+CUST-2592,Metric Solutions 70,Pro,Annual,Partner Referral,45.65,547.8,8,20,11.1,0,100,Healthy Loyal
+CUST-2287,Echo Collective 56,Pro,Annual,Organic Search,45.65,547.8,11,21,5.0,0,100,Healthy Loyal
+CUST-1885,Bright Studio 42,Pro,Annual,Partner Referral,45.65,547.8,14,25,25.0,0,100,Healthy Loyal
+CUST-1701,Metric Co 52,Pro,Annual,Product-Led Viral,45.37,544.44,16,18,12.5,0,97,Healthy Loyal
+CUST-2392,Pulse Digital 64,Starter,Monthly,Organic Search,44.0,528.0,10,17,54.5,0,73,Healthy Loyal
+CUST-3035,Quanta Labs 28,Pro,Annual,Partner Referral,43.24,518.88,5,10,-44.4,0,53,Needs Attention
+CUST-2153,Ripple Works 19,Pro,Monthly,Paid Social,42.75,513.0,12,5,-54.5,0,21,At-Risk Low Value
+CUST-1386,Pivot Commerce 28,Pro,Monthly,Organic Search,42.75,513.0,20,9,-18.2,0,51,Needs Attention
+CUST-1832,Pivot Digital 86,Pro,Monthly,Partner Referral,42.75,513.0,15,12,9.1,0,61,Needs Attention
+CUST-1814,Ripple Systems 68,Pro,Monthly,Product-Led Viral,42.75,513.0,15,16,14.3,0,71,Healthy Loyal
+CUST-1396,Flux Systems 38,Pro,Monthly,Organic Search,42.75,513.0,19,17,-15.0,0,89,Healthy Loyal
+CUST-2777,Delta Digital 61,Pro,Monthly,Organic Search,42.75,513.0,7,23,35.3,0,99,Healthy Loyal
+CUST-1546,Craft Ventures 91,Pro,Monthly,Organic Search,42.75,513.0,18,23,-11.5,0,99,Healthy Loyal
+CUST-1211,Orbit Labs 47,Pro,Annual,Organic Search,41.28,495.36,22,8,-20.0,0,59,Needs Attention
+CUST-2170,Scale Digital 36,Pro,Annual,Paid Search,41.24,494.88,12,17,41.7,0,79,Healthy Loyal
+CUST-2522,Grid Ops 0,Pro,Annual,Paid Social,41.24,494.88,9,14,-26.3,0,87,Healthy Loyal
+CUST-1198,Apex Technologies 34,Starter,Annual,Organic Search,41.15,493.8,22,12,-25.0,0,71,Healthy Loyal
+CUST-1347,Tempo Solutions 86,Starter,Annual,Partner Referral,41.15,493.8,20,17,6.3,0,81,Healthy Loyal
+CUST-1020,Scale Group 50,Pro,Annual,Organic Search,40.73,488.76,24,4,-42.9,0,29,At-Risk Low Value
+CUST-1299,Cloud Systems 38,Pro,Annual,Paid Social,40.24,482.88,21,6,-25.0,0,37,At-Risk Low Value
+CUST-2384,Crest Systems 56,Pro,Annual,Paid Social,40.24,482.88,10,9,-18.2,0,59,Needs Attention
+CUST-1156,Pulse Group 89,Pro,Annual,Paid Search,40.24,482.88,22,13,44.4,0,69,Healthy Loyal
+CUST-1251,Bloom Collective 87,Pro,Monthly,Product-Led Viral,39.75,477.0,21,13,30.0,0,61,Needs Attention
+CUST-1970,Flux HQ 30,Starter,Monthly,Paid Social,39.0,468.0,14,9,-43.8,0,27,At-Risk Low Value
+CUST-2316,Nexus Analytics 85,Starter,Monthly,Paid Search,39.0,468.0,11,12,33.3,0,53,Needs Attention
+CUST-1356,Tempo HQ 95,Starter,Monthly,Partner Referral,39.0,468.0,20,12,-29.4,0,53,Needs Attention
+CUST-2815,Halo Systems 2,Starter,Monthly,Partner Referral,39.0,468.0,6,17,13.3,0,71,Healthy Loyal
+CUST-2660,Pulse Studio 41,Starter,Monthly,Partner Referral,39.0,468.0,8,17,-10.5,0,73,Healthy Loyal
+CUST-2760,Kite Media 44,Starter,Monthly,Paid Social,39.0,468.0,7,18,12.5,0,73,Healthy Loyal
+CUST-1859,Pulse Ops 16,Starter,Monthly,Partner Referral,39.0,468.0,15,15,87.5,0,81,Healthy Loyal
+CUST-2624,Apex Collective 5,Starter,Monthly,Organic Search,39.0,468.0,8,18,-10.0,0,81,Healthy Loyal
+CUST-1132,Zenith Interactive 65,Starter,Monthly,Organic Search,39.0,468.0,23,20,5.3,0,91,Healthy Loyal
+CUST-1079,Pivot Interactive 12,Starter,Monthly,Product-Led Viral,39.0,468.0,23,23,21.1,0,91,Healthy Loyal
+CUST-2242,Cloud Ventures 11,Starter,Monthly,Paid Search,39.0,468.0,11,24,4.3,0,91,Healthy Loyal
+CUST-1433,Vector Systems 75,Starter,Monthly,Organic Search,39.0,468.0,19,24,-7.7,0,91,Healthy Loyal
+CUST-1906,Bloom Commerce 63,Starter,Monthly,Paid Search,39.0,468.0,14,23,4.5,0,99,Healthy Loyal
+CUST-1637,Bright Works 85,Pro,Monthly,Organic Search,37.31,447.72,17,15,114.3,0,73,Healthy Loyal
+CUST-1666,Kite Studio 17,Pro,Annual,Partner Referral,37.24,446.88,17,9,80.0,0,59,Needs Attention
+CUST-1482,Lumen Digital 27,Pro,Annual,Organic Search,37.24,446.88,18,14,16.7,1,59,Needs Attention
+CUST-2461,Strata Commerce 36,Pro,Annual,Organic Search,37.24,446.88,9,11,-21.4,0,61,Needs Attention
+CUST-2056,Lumen Systems 19,Pro,Annual,Organic Search,37.24,446.88,13,17,13.3,0,97,Healthy Loyal
+CUST-1898,Strata Interactive 55,Starter,Annual,Paid Search,36.15,433.8,14,18,-10.0,0,81,Healthy Loyal
+CUST-1808,Metric Ops 62,Starter,Annual,Organic Search,36.15,433.8,15,26,18.2,0,100,Healthy Loyal
+CUST-1623,Pivot Works 71,Pro,Annual,Paid Search,34.68,416.16,17,19,58.3,0,89,Healthy Loyal
+CUST-2650,Pulse Solutions 31,Starter,Monthly,Organic Search,34.0,408.0,8,7,250.0,1,11,At-Risk Low Value
+CUST-2035,Wave Partners 95,Starter,Monthly,Organic Search,34.0,408.0,13,3,-40.0,0,13,At-Risk Low Value
+CUST-1310,Shift Commerce 49,Starter,Monthly,Partner Referral,34.0,408.0,20,13,0.0,0,53,Needs Attention
+CUST-2765,Shift Analytics 49,Starter,Monthly,Product-Led Viral,34.0,408.0,7,18,28.6,1,55,Needs Attention
+CUST-1470,Metric Ventures 15,Starter,Monthly,Organic Search,34.0,408.0,19,18,28.6,1,63,Needs Attention
+CUST-3278,Nexus Analytics 77,Starter,Monthly,Product-Led Viral,34.0,408.0,3,16,60.0,0,81,Healthy Loyal
+CUST-2641,Scale Studio 22,Starter,Monthly,Organic Search,34.0,408.0,8,18,0.0,0,81,Healthy Loyal
+CUST-2016,Quanta Interactive 76,Starter,Monthly,Partner Referral,34.0,408.0,13,21,-4.5,0,83,Healthy Loyal
+CUST-2452,Craft Group 27,Starter,Monthly,Paid Social,34.0,408.0,9,22,69.2,0,83,Healthy Loyal
+CUST-2828,Ripple Commerce 15,Starter,Monthly,Organic Search,34.0,408.0,6,22,0.0,0,83,Healthy Loyal
+CUST-2198,Strata Studio 64,Starter,Monthly,Paid Search,34.0,408.0,12,23,27.8,0,83,Healthy Loyal
+CUST-1947,Quanta Media 7,Starter,Monthly,Paid Search,34.0,408.0,14,20,33.3,0,91,Healthy Loyal
+CUST-2337,Pivot Systems 9,Starter,Monthly,Paid Social,34.0,408.0,10,22,0.0,0,91,Healthy Loyal
+CUST-2385,Shift Technologies 57,Starter,Monthly,Product-Led Viral,34.0,408.0,10,24,20.0,0,91,Healthy Loyal
+CUST-2289,Forge Technologies 58,Starter,Annual,Paid Social,31.15,373.8,11,12,-20.0,0,61,Needs Attention
+CUST-2364,Pulse Digital 36,Starter,Annual,Product-Led Viral,31.15,373.8,10,17,-22.7,0,89,Healthy Loyal
+CUST-2307,Craft Collective 76,Pro,Monthly,Paid Search,30.92,371.04,11,22,0.0,0,99,Healthy Loyal
+CUST-1346,Quanta HQ 85,Starter,Monthly,Product-Led Viral,29.25,351.0,20,15,-16.7,0,81,Healthy Loyal
+CUST-2649,Delta Partners 30,Starter,Monthly,Paid Search,29.0,348.0,8,1,-88.9,0,13,At-Risk Low Value
+CUST-2673,Pivot Systems 54,Starter,Monthly,Paid Social,29.0,348.0,8,4,-42.9,0,13,At-Risk Low Value
+CUST-1672,Lumen HQ 23,Starter,Monthly,Organic Search,29.0,348.0,17,12,50.0,1,45,At-Risk Low Value
+CUST-1875,Forge Co 32,Starter,Monthly,Paid Search,29.0,348.0,15,11,37.5,0,53,Needs Attention
+CUST-2332,Forge Solutions 4,Starter,Monthly,Organic Search,29.0,348.0,10,11,10.0,0,53,Needs Attention
+CUST-2015,Vector Digital 75,Starter,Monthly,Partner Referral,29.0,348.0,13,13,-23.5,0,71,Healthy Loyal
+CUST-1504,Nexus Group 49,Starter,Monthly,Paid Social,29.0,348.0,18,15,7.1,0,81,Healthy Loyal
+CUST-2510,Tempo Commerce 85,Starter,Monthly,Organic Search,29.0,348.0,9,16,14.3,0,81,Healthy Loyal
+CUST-2001,Apex Co 61,Starter,Monthly,Paid Social,29.0,348.0,13,17,21.4,0,81,Healthy Loyal
+CUST-2193,Ion Systems 59,Starter,Monthly,Paid Social,29.0,348.0,12,21,5.0,0,83,Healthy Loyal
+CUST-2365,Halo Commerce 37,Starter,Monthly,Paid Social,29.0,348.0,10,21,10.5,0,83,Healthy Loyal
+CUST-1146,Craft Ventures 79,Starter,Monthly,Paid Search,29.0,348.0,22,20,0.0,0,91,Healthy Loyal
+CUST-3015,Ripple Analytics 8,Starter,Monthly,Organic Search,29.0,348.0,5,20,-9.1,0,91,Healthy Loyal
+CUST-2686,Shift Digital 67,Starter,Monthly,Paid Search,29.0,348.0,7,21,-8.7,0,91,Healthy Loyal
+CUST-2277,Kite Group 46,Pro,Annual,Organic Search,27.93,335.16,11,13,0.0,1,69,Healthy Loyal
+CUST-1390,Quanta Ventures 32,Starter,Annual,Paid Search,26.15,313.8,19,7,40.0,0,37,At-Risk Low Value
+CUST-1273,Pivot Solutions 12,Starter,Annual,Paid Search,26.15,313.8,21,8,-33.3,0,43,At-Risk Low Value
+CUST-1891,Scale Ops 48,Starter,Annual,Partner Referral,26.15,313.8,14,12,9.1,0,61,Needs Attention
+CUST-1355,Bright Digital 94,Starter,Annual,Paid Search,26.15,313.8,20,24,20.0,0,91,Healthy Loyal
+CUST-1341,Craft Co 80,Starter,Monthly,Paid Social,24.0,288.0,20,13,8.3,0,53,Needs Attention
+CUST-2744,Pivot Studio 28,Starter,Monthly,Organic Search,24.0,288.0,7,13,-18.8,0,71,Healthy Loyal
+CUST-2403,Shift Systems 75,Starter,Monthly,Paid Search,24.0,288.0,10,16,-15.8,0,73,Healthy Loyal
+CUST-2192,Orbit Interactive 58,Starter,Monthly,Product-Led Viral,24.0,288.0,12,16,-23.8,0,73,Healthy Loyal
+CUST-1702,Quanta Digital 53,Starter,Monthly,Product-Led Viral,24.0,288.0,16,18,-18.2,0,73,Healthy Loyal
+CUST-1059,Grid Works 89,Starter,Monthly,Organic Search,24.0,288.0,24,18,50.0,0,73,Healthy Loyal
+CUST-2097,Unity Technologies 60,Starter,Monthly,Paid Social,24.0,288.0,13,18,-10.0,0,73,Healthy Loyal
+CUST-2529,Tempo Works 7,Starter,Monthly,Organic Search,24.0,288.0,9,20,17.6,0,83,Healthy Loyal
+CUST-2357,Tempo Media 29,Starter,Monthly,Paid Search,24.0,288.0,10,22,15.8,0,91,Healthy Loyal
+CUST-1387,Echo Analytics 29,Starter,Annual,Partner Referral,21.15,253.8,20,19,18.8,0,81,Healthy Loyal
+CUST-1477,Lumen Ventures 22,Starter,Annual,Organic Search,21.15,253.8,19,18,-18.2,0,89,Healthy Loyal
+CUST-1907,Wave Partners 64,Starter,Annual,Product-Led Viral,21.15,253.8,14,20,5.3,0,91,Healthy Loyal
+CUST-2908,Pivot Collective 95,Starter,Monthly,Organic Search,19.0,228.0,6,0,-100.0,1,0,At-Risk Low Value
+CUST-3191,Halo Digital 87,Starter,Monthly,Paid Social,19.0,228.0,4,2,-81.8,1,0,At-Risk Low Value
+CUST-3463,Forge Digital 68,Starter,Monthly,Organic Search,19.0,228.0,2,2,-71.4,1,0,At-Risk Low Value
+CUST-3111,Vector Partners 7,Starter,Monthly,Paid Social,19.0,228.0,4,2,-80.0,1,0,At-Risk Low Value
+CUST-3198,Craft Systems 94,Starter,Monthly,Product-Led Viral,19.0,228.0,4,2,-75.0,1,0,At-Risk Low Value
+CUST-2644,Ripple Analytics 25,Starter,Monthly,Organic Search,19.0,228.0,8,4,-50.0,1,0,At-Risk Low Value
+CUST-2024,Halo HQ 84,Starter,Monthly,Organic Search,19.0,228.0,13,6,-40.0,1,0,At-Risk Low Value
+CUST-3442,Flux Works 47,Starter,Monthly,Paid Social,19.0,228.0,2,6,-40.0,1,0,At-Risk Low Value
+CUST-1428,Halo Systems 70,Starter,Monthly,Organic Search,19.0,228.0,19,6,-33.3,1,0,At-Risk Low Value
+CUST-3405,Tempo Labs 10,Starter,Monthly,Organic Search,19.0,228.0,2,4,-63.6,1,3,At-Risk Low Value
+CUST-3479,Ripple Co 84,Starter,Monthly,Partner Referral,19.0,228.0,2,3,50.0,1,11,At-Risk Low Value
+CUST-3461,Bloom Co 66,Starter,Monthly,Paid Social,19.0,228.0,2,4,-20.0,1,11,At-Risk Low Value
+CUST-3659,Orbit Works 70,Starter,Monthly,Paid Social,19.0,228.0,1,6,0.0,1,11,At-Risk Low Value
+CUST-3665,Bright Systems 76,Starter,Monthly,Paid Social,19.0,228.0,1,6,0.0,1,11,At-Risk Low Value
+CUST-2273,Grid Solutions 42,Starter,Monthly,Organic Search,19.0,228.0,11,0,-100.0,0,13,At-Risk Low Value
+CUST-1326,Crest Partners 65,Starter,Monthly,Product-Led Viral,19.0,228.0,20,0,-100.0,0,13,At-Risk Low Value
+CUST-1826,Unity Collective 80,Starter,Monthly,Paid Social,19.0,228.0,15,1,-88.9,0,13,At-Risk Low Value
+CUST-2303,Zenith Technologies 72,Starter,Monthly,Partner Referral,19.0,228.0,11,2,-77.8,0,13,At-Risk Low Value
+CUST-2743,Flux Group 27,Starter,Monthly,Organic Search,19.0,228.0,7,2,-84.6,0,13,At-Risk Low Value
+CUST-3187,Flux Ops 83,Starter,Monthly,Product-Led Viral,19.0,228.0,4,2,-71.4,0,13,At-Risk Low Value
+CUST-2537,Velo Works 15,Starter,Monthly,Paid Social,19.0,228.0,9,4,-33.3,0,13,At-Risk Low Value
+CUST-2655,Echo Works 36,Starter,Monthly,Paid Social,19.0,228.0,8,4,-33.3,0,13,At-Risk Low Value
+CUST-3350,Unity Ventures 52,Starter,Monthly,Paid Social,19.0,228.0,3,4,-33.3,0,13,At-Risk Low Value
+CUST-3080,Flux Systems 73,Starter,Monthly,Paid Search,19.0,228.0,5,5,-37.5,0,13,At-Risk Low Value
+CUST-3265,Tempo Media 64,Starter,Monthly,Paid Search,19.0,228.0,3,5,-50.0,0,13,At-Risk Low Value
+CUST-2593,Forge Systems 71,Starter,Monthly,Paid Social,19.0,228.0,8,6,-45.5,0,13,At-Risk Low Value
+CUST-2311,Strata Collective 80,Starter,Monthly,Paid Social,19.0,228.0,11,6,-45.5,1,13,At-Risk Low Value
+CUST-3147,Pulse Digital 43,Starter,Monthly,Paid Search,19.0,228.0,4,7,-30.0,0,13,At-Risk Low Value
+CUST-3490,Lumen Solutions 95,Starter,Monthly,Organic Search,19.0,228.0,2,7,-36.4,0,13,At-Risk Low Value
+CUST-2411,Echo Analytics 83,Starter,Monthly,Paid Social,19.0,228.0,10,7,-41.7,0,13,At-Risk Low Value
+CUST-3145,Strata Media 41,Starter,Monthly,Paid Social,19.0,228.0,4,7,-41.7,0,13,At-Risk Low Value
+CUST-3502,Strata Co 10,Starter,Monthly,Organic Search,19.0,228.0,2,7,0.0,1,19,At-Risk Low Value
+CUST-2354,Tempo Partners 26,Starter,Monthly,Organic Search,19.0,228.0,10,8,-42.9,1,19,At-Risk Low Value
+CUST-2997,Lumen Ops 87,Starter,Monthly,Partner Referral,19.0,228.0,5,10,-33.3,2,19,At-Risk Low Value
+CUST-3292,Tempo Group 91,Starter,Monthly,Paid Social,19.0,228.0,3,1,-66.7,0,21,At-Risk Low Value
+CUST-1713,Ripple Labs 64,Starter,Monthly,Paid Search,19.0,228.0,16,3,-70.0,0,21,At-Risk Low Value
+CUST-1803,Velo Analytics 57,Starter,Monthly,Paid Search,19.0,228.0,15,4,-55.6,0,21,At-Risk Low Value
+CUST-2574,Metric Partners 52,Starter,Monthly,Paid Social,19.0,228.0,8,6,-45.5,0,21,At-Risk Low Value
+CUST-3067,Echo Studio 60,Starter,Monthly,Organic Search,19.0,228.0,5,7,-36.4,0,21,At-Risk Low Value
+CUST-3586,Pivot Systems 94,Starter,Monthly,Paid Social,19.0,228.0,1,8,0.0,1,25,At-Risk Low Value
+CUST-3641,Bloom HQ 52,Starter,Monthly,Organic Search,19.0,228.0,1,8,0.0,1,25,At-Risk Low Value
+CUST-3565,Velo Collective 73,Starter,Monthly,Paid Social,19.0,228.0,1,8,0.0,1,25,At-Risk Low Value
+CUST-2586,Wave Studio 64,Starter,Monthly,Paid Social,19.0,228.0,8,9,50.0,1,25,At-Risk Low Value
+CUST-2643,Spark Group 24,Starter,Monthly,Partner Referral,19.0,228.0,8,10,25.0,1,25,At-Risk Low Value
+CUST-1540,Delta Co 85,Starter,Monthly,Partner Referral,19.0,228.0,18,10,25.0,1,25,At-Risk Low Value
+CUST-2207,Pivot Digital 73,Starter,Monthly,Paid Social,19.0,228.0,12,10,-23.1,1,25,At-Risk Low Value
+CUST-3251,Velo Analytics 50,Starter,Monthly,Paid Search,19.0,228.0,3,10,0.0,1,25,At-Risk Low Value
+CUST-3102,Vector Co 95,Starter,Monthly,Organic Search,19.0,228.0,4,8,-52.9,0,27,At-Risk Low Value
+CUST-2007,Strata HQ 67,Starter,Monthly,Paid Social,19.0,228.0,13,9,-40.0,0,27,At-Risk Low Value
+CUST-2836,Tempo Media 23,Starter,Monthly,Paid Social,19.0,228.0,6,10,-33.3,0,27,At-Risk Low Value
+CUST-3585,Ripple Analytics 93,Starter,Monthly,Paid Social,19.0,228.0,1,0,0.0,0,29,At-Risk Low Value
+CUST-3611,Scale Media 22,Starter,Monthly,Partner Referral,19.0,228.0,1,1,0.0,0,29,At-Risk Low Value
+CUST-3583,Bloom Digital 91,Starter,Monthly,Paid Search,19.0,228.0,1,1,0.0,0,29,At-Risk Low Value
+CUST-3654,Halo Co 65,Starter,Monthly,Organic Search,19.0,228.0,1,2,0.0,0,29,At-Risk Low Value
+CUST-3184,Tempo Solutions 80,Starter,Monthly,Paid Search,19.0,228.0,4,3,0.0,0,29,At-Risk Low Value
+CUST-3582,Nexus Partners 90,Starter,Monthly,Partner Referral,19.0,228.0,1,4,0.0,0,29,At-Risk Low Value
+CUST-3134,Bloom Digital 30,Starter,Monthly,Product-Led Viral,19.0,228.0,4,4,-20.0,0,29,At-Risk Low Value
+CUST-3455,Pulse Technologies 60,Starter,Monthly,Paid Social,19.0,228.0,2,4,-20.0,0,29,At-Risk Low Value
+CUST-3176,Ion Ventures 72,Starter,Monthly,Partner Referral,19.0,228.0,4,5,-28.6,0,29,At-Risk Low Value
+CUST-2313,Orbit Digital 82,Starter,Monthly,Paid Social,19.0,228.0,11,5,-28.6,0,29,At-Risk Low Value
+CUST-3545,Forge Ventures 53,Starter,Monthly,Organic Search,19.0,228.0,1,5,0.0,0,29,At-Risk Low Value
+CUST-2848,Nexus Media 35,Starter,Monthly,Paid Social,19.0,228.0,6,5,-50.0,0,29,At-Risk Low Value
+CUST-3625,Forge Analytics 36,Starter,Monthly,Paid Search,19.0,228.0,1,6,0.0,0,29,At-Risk Low Value
+CUST-3346,Forge Ops 48,Starter,Monthly,Paid Social,19.0,228.0,3,7,-12.5,0,29,At-Risk Low Value
+CUST-3638,Halo Technologies 49,Starter,Monthly,Product-Led Viral,19.0,228.0,1,7,0.0,0,29,At-Risk Low Value
+CUST-3061,Craft Partners 54,Starter,Monthly,Organic Search,19.0,228.0,5,7,75.0,0,29,At-Risk Low Value
+CUST-1479,Nexus Interactive 24,Starter,Monthly,Paid Search,19.0,228.0,19,7,-22.2,0,29,At-Risk Low Value
+CUST-2555,Unity HQ 33,Starter,Monthly,Organic Search,19.0,228.0,9,12,-36.8,1,29,At-Risk Low Value
+CUST-3149,Delta Analytics 45,Starter,Monthly,Organic Search,19.0,228.0,4,13,-31.6,1,29,At-Risk Low Value
+CUST-3200,Echo Digital 96,Starter,Monthly,Product-Led Viral,19.0,228.0,4,13,-40.9,1,29,At-Risk Low Value
+CUST-3371,Quanta Media 73,Starter,Monthly,Paid Search,19.0,228.0,3,9,-18.2,1,35,At-Risk Low Value
+CUST-1861,Ridge Analytics 18,Starter,Monthly,Organic Search,19.0,228.0,15,9,-43.8,0,35,At-Risk Low Value
+CUST-3177,Orbit Ops 73,Starter,Monthly,Organic Search,19.0,228.0,4,10,-16.7,1,35,At-Risk Low Value
+CUST-3613,Forge Studio 24,Starter,Monthly,Paid Search,19.0,228.0,1,11,0.0,1,35,At-Risk Low Value
+CUST-2970,Forge Analytics 60,Starter,Monthly,Partner Referral,19.0,228.0,5,12,-7.7,1,35,At-Risk Low Value
+CUST-2349,Vector Ops 21,Starter,Monthly,Partner Referral,19.0,228.0,10,14,-26.3,1,35,At-Risk Low Value
+CUST-3558,Quanta Technologies 66,Starter,Monthly,Paid Social,19.0,228.0,1,4,0.0,0,37,At-Risk Low Value
+CUST-2924,Pulse Solutions 14,Starter,Monthly,Paid Search,19.0,228.0,6,10,-33.3,1,37,At-Risk Low Value
+CUST-2048,Pivot Studio 11,Starter,Monthly,Paid Social,19.0,228.0,13,17,-10.5,2,37,At-Risk Low Value
+CUST-1729,Shift Analytics 80,Starter,Monthly,Paid Social,19.0,228.0,16,5,-28.6,0,39,At-Risk Low Value
+CUST-3467,Wave Systems 72,Starter,Monthly,Organic Search,19.0,228.0,2,8,-27.3,1,41,At-Risk Low Value
+CUST-2262,Pivot Works 31,Starter,Monthly,Paid Search,19.0,228.0,11,8,-20.0,0,43,At-Risk Low Value
+CUST-2436,Wave Ventures 11,Starter,Monthly,Partner Referral,19.0,228.0,10,8,-20.0,0,43,At-Risk Low Value
+CUST-3007,Craft Solutions 0,Starter,Monthly,Paid Social,19.0,228.0,5,8,0.0,0,43,At-Risk Low Value
+CUST-3385,Bloom Studio 87,Starter,Monthly,Product-Led Viral,19.0,228.0,2,8,33.3,0,43,At-Risk Low Value
+CUST-1658,Zenith Ops 9,Starter,Monthly,Organic Search,19.0,228.0,17,8,14.3,0,43,At-Risk Low Value
+CUST-2666,Lumen Interactive 47,Starter,Monthly,Paid Social,19.0,228.0,8,8,33.3,0,43,At-Risk Low Value
+CUST-2557,Echo Labs 35,Starter,Monthly,Paid Social,19.0,228.0,9,8,14.3,0,43,At-Risk Low Value
+CUST-2350,Vector Digital 22,Starter,Monthly,Paid Search,19.0,228.0,10,9,28.6,0,43,At-Risk Low Value
+CUST-2475,Bright Commerce 50,Starter,Monthly,Paid Search,19.0,228.0,9,9,12.5,0,43,At-Risk Low Value
+CUST-3205,Ion Technologies 4,Starter,Monthly,Paid Search,19.0,228.0,4,9,-10.0,0,43,At-Risk Low Value
+CUST-3368,Wave Solutions 70,Starter,Monthly,Paid Social,19.0,228.0,3,9,0.0,0,43,At-Risk Low Value
+CUST-3420,Pulse Systems 25,Starter,Monthly,Organic Search,19.0,228.0,2,9,-10.0,0,43,At-Risk Low Value
+CUST-2010,Kite Analytics 70,Starter,Monthly,Product-Led Viral,19.0,228.0,13,9,0.0,0,43,At-Risk Low Value
+CUST-2336,Pivot Digital 8,Starter,Monthly,Partner Referral,19.0,228.0,10,9,50.0,0,43,At-Risk Low Value
+CUST-2156,Strata Ventures 22,Starter,Monthly,Paid Social,19.0,228.0,12,9,-10.0,0,43,At-Risk Low Value
+CUST-2988,Craft Studio 78,Starter,Monthly,Paid Search,19.0,228.0,5,9,-10.0,0,43,At-Risk Low Value
+CUST-3596,Strata Commerce 7,Starter,Monthly,Paid Search,19.0,228.0,1,9,0.0,0,43,At-Risk Low Value
+CUST-3357,Flux Interactive 59,Starter,Monthly,Partner Referral,19.0,228.0,3,9,125.0,0,43,At-Risk Low Value
+CUST-3427,Pivot Interactive 32,Starter,Monthly,Paid Social,19.0,228.0,2,9,200.0,0,43,At-Risk Low Value
+CUST-2183,Strata Labs 49,Starter,Monthly,Organic Search,19.0,228.0,12,10,-23.1,0,43,At-Risk Low Value
+CUST-3540,Crest Solutions 48,Starter,Monthly,Paid Social,19.0,228.0,1,10,0.0,0,43,At-Risk Low Value
+CUST-3587,Orbit Labs 95,Starter,Monthly,Paid Social,19.0,228.0,1,10,0.0,0,43,At-Risk Low Value
+CUST-3646,Grid Ops 57,Starter,Monthly,Paid Social,19.0,228.0,1,10,0.0,0,43,At-Risk Low Value
+CUST-2635,Craft Commerce 16,Starter,Monthly,Paid Search,19.0,228.0,8,10,66.7,0,43,At-Risk Low Value
+CUST-2665,Nexus Solutions 46,Starter,Monthly,Organic Search,19.0,228.0,8,10,-9.1,0,43,At-Risk Low Value
+CUST-3657,Metric Interactive 68,Starter,Monthly,Product-Led Viral,19.0,228.0,1,10,0.0,0,43,At-Risk Low Value
+CUST-2387,Vector Ventures 59,Starter,Monthly,Partner Referral,19.0,228.0,10,10,0.0,0,43,At-Risk Low Value
+CUST-3656,Grid Analytics 67,Starter,Monthly,Paid Search,19.0,228.0,1,10,0.0,0,43,At-Risk Low Value
+CUST-3604,Quanta Partners 15,Starter,Monthly,Partner Referral,19.0,228.0,1,10,0.0,0,43,At-Risk Low Value
+CUST-3543,Ridge Interactive 51,Starter,Monthly,Paid Social,19.0,228.0,1,10,0.0,0,43,At-Risk Low Value
+CUST-3566,Ridge Systems 74,Starter,Monthly,Product-Led Viral,19.0,228.0,1,10,0.0,0,43,At-Risk Low Value
+CUST-2217,Scale Labs 83,Starter,Monthly,Partner Referral,19.0,228.0,11,10,-28.6,0,43,At-Risk Low Value
+CUST-3473,Pivot Co 78,Starter,Monthly,Paid Social,19.0,228.0,2,10,11.1,0,43,At-Risk Low Value
+CUST-3070,Kite Works 63,Starter,Monthly,Paid Social,19.0,228.0,5,14,75.0,1,43,At-Risk Low Value
+CUST-1963,Orbit Works 23,Starter,Monthly,Product-Led Viral,19.0,228.0,14,6,50.0,0,45,At-Risk Low Value
+CUST-3282,Pivot Collective 81,Starter,Monthly,Paid Search,19.0,228.0,3,9,-43.8,0,45,At-Risk Low Value
+CUST-2534,Lumen Interactive 12,Starter,Monthly,Paid Social,19.0,228.0,9,13,0.0,1,45,At-Risk Low Value
+CUST-3074,Cloud Commerce 67,Starter,Monthly,Partner Referral,19.0,228.0,5,13,-18.8,1,45,At-Risk Low Value
+CUST-3127,Zenith Ventures 23,Starter,Monthly,Product-Led Viral,19.0,228.0,4,14,-6.7,1,45,At-Risk Low Value
+CUST-3194,Ridge Media 90,Starter,Monthly,Product-Led Viral,19.0,228.0,4,14,7.7,1,45,At-Risk Low Value
+CUST-3014,Scale Interactive 7,Starter,Monthly,Product-Led Viral,19.0,228.0,5,11,-35.3,0,47,At-Risk Low Value
+CUST-3277,Lumen Labs 76,Starter,Monthly,Paid Search,19.0,228.0,3,12,-33.3,0,47,At-Risk Low Value
+CUST-2062,Tempo Solutions 25,Starter,Monthly,Paid Social,19.0,228.0,13,13,-48.0,0,47,At-Risk Low Value
+CUST-2469,Delta Commerce 44,Starter,Monthly,Partner Referral,19.0,228.0,9,8,-27.3,0,51,Needs Attention
+CUST-3289,Delta Analytics 88,Starter,Monthly,Paid Social,19.0,228.0,3,8,-20.0,0,51,Needs Attention
+CUST-3643,Quanta HQ 54,Starter,Monthly,Paid Search,19.0,228.0,1,8,0.0,0,51,Needs Attention
+CUST-3431,Kite Labs 36,Starter,Monthly,Paid Social,19.0,228.0,2,9,0.0,0,51,Needs Attention
+CUST-3158,Kite Digital 54,Starter,Monthly,Paid Social,19.0,228.0,4,9,-25.0,0,51,Needs Attention
+CUST-3378,Bloom Co 80,Starter,Monthly,Paid Social,19.0,228.0,2,9,0.0,0,51,Needs Attention
+CUST-1621,Ion Interactive 69,Starter,Monthly,Partner Referral,19.0,228.0,17,9,-25.0,0,51,Needs Attention
+CUST-1062,Flux Technologies 92,Starter,Monthly,Product-Led Viral,19.0,228.0,24,9,0.0,0,51,Needs Attention
+CUST-2640,Crest Commerce 21,Starter,Monthly,Paid Search,19.0,228.0,8,9,80.0,0,51,Needs Attention
+CUST-3453,Craft Systems 58,Starter,Monthly,Paid Search,19.0,228.0,2,10,-23.1,0,51,Needs Attention
+CUST-2093,Delta HQ 56,Starter,Monthly,Paid Search,19.0,228.0,13,8,-20.0,0,53,Needs Attention
+CUST-3387,Wave Digital 89,Starter,Monthly,Paid Search,19.0,228.0,2,11,22.2,0,53,Needs Attention
+CUST-3538,Tempo Interactive 46,Starter,Monthly,Paid Social,19.0,228.0,1,11,0.0,0,53,Needs Attention
+CUST-2295,Delta HQ 64,Starter,Monthly,Organic Search,19.0,228.0,11,11,-26.7,0,53,Needs Attention
+CUST-2327,Metric Collective 96,Starter,Monthly,Partner Referral,19.0,228.0,10,11,22.2,0,53,Needs Attention
+CUST-3008,Velo Systems 1,Starter,Monthly,Product-Led Viral,19.0,228.0,5,11,-8.3,0,53,Needs Attention
+CUST-3456,Orbit Media 61,Starter,Monthly,Paid Social,19.0,228.0,2,11,0.0,0,53,Needs Attention
+CUST-1945,Pivot Systems 5,Starter,Monthly,Partner Referral,19.0,228.0,14,11,-8.3,0,53,Needs Attention
+CUST-1996,Unity Ventures 56,Starter,Monthly,Product-Led Viral,19.0,228.0,13,11,10.0,0,53,Needs Attention
+CUST-2669,Nexus Digital 50,Starter,Monthly,Organic Search,19.0,228.0,8,11,175.0,0,53,Needs Attention
+CUST-2432,Metric Analytics 7,Starter,Monthly,Organic Search,19.0,228.0,10,11,0.0,0,53,Needs Attention
+CUST-3025,Vector Ventures 18,Starter,Monthly,Paid Social,19.0,228.0,5,11,0.0,0,53,Needs Attention
+CUST-3425,Quanta Digital 30,Starter,Monthly,Organic Search,19.0,228.0,2,11,-26.7,0,53,Needs Attention
+CUST-1783,Nexus Partners 37,Starter,Monthly,Paid Social,19.0,228.0,15,12,20.0,0,53,Needs Attention
+CUST-1670,Ridge HQ 21,Starter,Monthly,Organic Search,19.0,228.0,17,12,33.3,0,53,Needs Attention
+CUST-3574,Flux Solutions 82,Starter,Monthly,Product-Led Viral,19.0,228.0,1,12,0.0,0,53,Needs Attention
+CUST-3395,Bright Digital 0,Starter,Monthly,Organic Search,19.0,228.0,2,12,-14.3,0,53,Needs Attention
+CUST-2808,Wave Digital 92,Starter,Monthly,Organic Search,19.0,228.0,7,12,9.1,0,53,Needs Attention
+CUST-3546,Shift Analytics 54,Starter,Monthly,Partner Referral,19.0,228.0,1,12,0.0,0,53,Needs Attention
+CUST-3539,Zenith Commerce 47,Starter,Monthly,Paid Search,19.0,228.0,1,12,0.0,0,53,Needs Attention
+CUST-2533,Bloom Digital 11,Starter,Monthly,Paid Social,19.0,228.0,9,12,-20.0,0,53,Needs Attention
+CUST-2721,Forge Interactive 5,Starter,Monthly,Paid Social,19.0,228.0,7,12,50.0,0,53,Needs Attention
+CUST-2495,Kite Ops 70,Starter,Monthly,Paid Social,19.0,228.0,9,12,-7.7,0,53,Needs Attention
+CUST-2353,Wave HQ 25,Starter,Monthly,Partner Referral,19.0,228.0,10,12,-20.0,0,53,Needs Attention
+CUST-1304,Strata Ops 43,Starter,Monthly,Organic Search,19.0,228.0,20,13,333.3,0,53,Needs Attention
+CUST-3662,Forge Collective 73,Starter,Monthly,Paid Social,19.0,228.0,1,13,0.0,0,53,Needs Attention
+CUST-1578,Metric Solutions 26,Starter,Monthly,Organic Search,19.0,228.0,17,13,-13.3,0,53,Needs Attention
+CUST-1441,Cloud Partners 83,Starter,Monthly,Paid Search,19.0,228.0,19,13,0.0,0,53,Needs Attention
+CUST-2127,Spark Technologies 90,Starter,Monthly,Paid Search,19.0,228.0,12,13,44.4,0,53,Needs Attention
+CUST-3542,Lumen Co 50,Starter,Monthly,Paid Social,19.0,228.0,1,13,0.0,0,53,Needs Attention
+CUST-2800,Lumen Media 84,Starter,Monthly,Paid Social,19.0,228.0,7,13,30.0,0,53,Needs Attention
+CUST-3066,Metric Partners 59,Starter,Monthly,Paid Social,19.0,228.0,5,13,-18.8,0,53,Needs Attention
+CUST-2935,Grid Interactive 25,Starter,Monthly,Product-Led Viral,19.0,228.0,6,13,8.3,0,53,Needs Attention
+CUST-2220,Vector Solutions 86,Starter,Monthly,Paid Search,19.0,228.0,11,13,-27.8,1,53,Needs Attention
+CUST-3037,Scale Systems 30,Starter,Monthly,Paid Social,19.0,228.0,5,14,-12.5,0,53,Needs Attention
+CUST-3465,Grid Commerce 70,Starter,Monthly,Paid Search,19.0,228.0,2,14,27.3,0,53,Needs Attention
+CUST-2953,Bright Group 43,Starter,Monthly,Paid Social,19.0,228.0,5,14,16.7,0,53,Needs Attention
+CUST-1340,Shift Partners 79,Starter,Monthly,Paid Search,19.0,228.0,20,14,250.0,0,53,Needs Attention
+CUST-3578,Halo Solutions 86,Starter,Monthly,Product-Led Viral,19.0,228.0,1,14,0.0,0,53,Needs Attention
+CUST-1825,Ripple Ops 79,Starter,Monthly,Paid Search,19.0,228.0,15,14,-17.6,1,53,Needs Attention
+CUST-2799,Cloud Ventures 83,Starter,Monthly,Paid Social,19.0,228.0,7,12,-36.8,0,55,Needs Attention
+CUST-3300,Zenith Commerce 2,Starter,Monthly,Paid Social,19.0,228.0,3,13,-35.0,0,55,Needs Attention
+CUST-1585,Forge Analytics 33,Starter,Monthly,Paid Search,19.0,228.0,17,14,-30.0,0,55,Needs Attention
+CUST-3182,Ridge Analytics 78,Starter,Monthly,Paid Social,19.0,228.0,4,16,-23.8,1,55,Needs Attention
+CUST-2504,Bloom Solutions 79,Starter,Monthly,Organic Search,19.0,228.0,9,17,30.8,1,55,Needs Attention
+CUST-2895,Craft Collective 82,Starter,Monthly,Organic Search,19.0,228.0,6,18,0.0,1,55,Needs Attention
+CUST-2954,Tempo Co 44,Starter,Monthly,Organic Search,19.0,228.0,5,18,28.6,1,55,Needs Attention
+CUST-2195,Zenith Solutions 61,Starter,Monthly,Partner Referral,19.0,228.0,12,10,0.0,0,61,Needs Attention
+CUST-2278,Velo Solutions 47,Starter,Monthly,Partner Referral,19.0,228.0,11,10,-23.1,0,61,Needs Attention
+CUST-3364,Echo Partners 66,Starter,Monthly,Paid Social,19.0,228.0,3,10,-9.1,0,61,Needs Attention
+CUST-1844,Grid Ventures 1,Starter,Monthly,Paid Search,19.0,228.0,15,11,-26.7,0,61,Needs Attention
+CUST-1009,Ion Labs 39,Starter,Monthly,Product-Led Viral,19.0,228.0,24,11,-15.4,0,61,Needs Attention
+CUST-2898,Flux Group 85,Starter,Monthly,Organic Search,19.0,228.0,6,11,120.0,0,61,Needs Attention
+CUST-2232,Apex Solutions 1,Starter,Monthly,Product-Led Viral,19.0,228.0,11,12,-25.0,0,61,Needs Attention
+CUST-2020,Nexus Systems 80,Starter,Monthly,Paid Search,19.0,228.0,13,12,50.0,0,61,Needs Attention
+CUST-3304,Bloom Digital 6,Starter,Monthly,Paid Social,19.0,228.0,3,12,33.3,0,61,Needs Attention
+CUST-3644,Unity Analytics 55,Starter,Monthly,Product-Led Viral,19.0,228.0,1,12,0.0,0,61,Needs Attention
+CUST-3572,Velo Systems 80,Starter,Monthly,Paid Social,19.0,228.0,1,12,0.0,0,61,Needs Attention
+CUST-2703,Velo Group 84,Starter,Monthly,Paid Social,19.0,228.0,7,12,-14.3,0,61,Needs Attention
+CUST-2993,Scale HQ 83,Starter,Monthly,Organic Search,19.0,228.0,5,13,85.7,0,61,Needs Attention
+CUST-3308,Ridge Technologies 10,Starter,Monthly,Paid Social,19.0,228.0,3,13,-18.8,0,61,Needs Attention
+CUST-3631,Pulse Media 42,Starter,Monthly,Organic Search,19.0,228.0,1,13,0.0,0,61,Needs Attention
+CUST-1332,Apex Ventures 71,Starter,Monthly,Paid Search,19.0,228.0,20,14,40.0,0,61,Needs Attention
+CUST-1836,Quanta Works 90,Starter,Monthly,Organic Search,19.0,228.0,15,14,27.3,0,61,Needs Attention
+CUST-2119,Delta Media 82,Starter,Monthly,Partner Referral,19.0,228.0,12,14,55.6,0,61,Needs Attention
+CUST-3597,Metric Works 8,Starter,Monthly,Organic Search,19.0,228.0,1,14,0.0,0,61,Needs Attention
+CUST-3249,Apex Ops 48,Starter,Monthly,Paid Social,19.0,228.0,3,14,180.0,0,61,Needs Attention
+CUST-3393,Crest Digital 95,Starter,Monthly,Paid Search,19.0,228.0,2,14,75.0,0,61,Needs Attention
+CUST-2732,Ridge Labs 16,Starter,Monthly,Paid Social,19.0,228.0,7,14,27.3,0,61,Needs Attention
+CUST-2580,Pivot Interactive 58,Starter,Monthly,Organic Search,19.0,228.0,8,14,27.3,0,61,Needs Attention
+CUST-1841,Quanta Collective 95,Starter,Monthly,Paid Search,19.0,228.0,15,11,-21.4,0,63,Needs Attention
+CUST-3475,Bloom Group 80,Starter,Monthly,Paid Search,19.0,228.0,2,12,-25.0,0,63,Needs Attention
+CUST-3506,Ridge Solutions 14,Starter,Monthly,Product-Led Viral,19.0,228.0,2,13,0.0,0,63,Needs Attention
+CUST-2903,Grid Digital 90,Starter,Monthly,Paid Social,19.0,228.0,6,13,85.7,0,63,Needs Attention
+CUST-1276,Shift Co 15,Starter,Monthly,Product-Led Viral,19.0,228.0,21,13,-13.3,0,63,Needs Attention
+CUST-2929,Flux Media 19,Starter,Monthly,Partner Referral,19.0,228.0,6,14,-6.7,0,63,Needs Attention
+CUST-2983,Spark Commerce 73,Starter,Monthly,Paid Social,19.0,228.0,5,14,40.0,0,63,Needs Attention
+CUST-1392,Craft Group 34,Starter,Monthly,Paid Social,19.0,228.0,19,14,-12.5,0,63,Needs Attention
+CUST-2976,Ripple Labs 66,Starter,Monthly,Paid Social,19.0,228.0,5,14,-26.3,0,63,Needs Attention
+CUST-2791,Quanta Labs 75,Starter,Monthly,Paid Search,19.0,228.0,7,15,36.4,0,63,Needs Attention
+CUST-3093,Spark Works 86,Starter,Monthly,Paid Social,19.0,228.0,4,15,66.7,0,63,Needs Attention
+CUST-3488,Apex Ventures 93,Starter,Monthly,Paid Social,19.0,228.0,2,15,0.0,0,63,Needs Attention
+CUST-1929,Zenith Partners 86,Starter,Monthly,Partner Referral,19.0,228.0,14,15,7.1,0,63,Needs Attention
+CUST-3190,Vector HQ 86,Starter,Monthly,Product-Led Viral,19.0,228.0,4,15,66.7,0,63,Needs Attention
+CUST-2441,Delta Studio 16,Starter,Monthly,Paid Social,19.0,228.0,9,16,60.0,0,63,Needs Attention
+CUST-1259,Cloud Co 95,Starter,Monthly,Paid Search,19.0,228.0,21,16,0.0,0,63,Needs Attention
+CUST-3632,Spark Commerce 43,Starter,Monthly,Paid Social,19.0,228.0,1,16,0.0,0,63,Needs Attention
+CUST-3138,Forge HQ 34,Starter,Monthly,Paid Social,19.0,228.0,4,16,23.1,0,63,Needs Attention
+CUST-3116,Flux Digital 12,Starter,Monthly,Paid Search,19.0,228.0,4,16,-11.1,0,63,Needs Attention
+CUST-3437,Cloud Analytics 42,Starter,Monthly,Product-Led Viral,19.0,228.0,2,16,-27.3,1,63,Needs Attention
+CUST-3097,Spark Interactive 90,Starter,Monthly,Paid Social,19.0,228.0,4,17,-5.6,0,63,Needs Attention
+CUST-2460,Lumen Co 35,Starter,Monthly,Paid Search,19.0,228.0,9,18,28.6,0,63,Needs Attention
+CUST-3361,Flux Labs 63,Starter,Monthly,Product-Led Viral,19.0,228.0,3,16,-30.4,0,65,Healthy Loyal
+CUST-3561,Shift Media 69,Starter,Monthly,Organic Search,19.0,228.0,1,10,0.0,0,69,Healthy Loyal
+CUST-3633,Flux Interactive 44,Starter,Monthly,Paid Social,19.0,228.0,1,11,0.0,0,69,Healthy Loyal
+CUST-1542,Ridge Interactive 87,Starter,Monthly,Product-Led Viral,19.0,228.0,18,11,-26.7,0,71,Healthy Loyal
+CUST-3291,Unity Interactive 90,Starter,Monthly,Paid Social,19.0,228.0,3,13,30.0,0,71,Healthy Loyal
+CUST-3598,Orbit Group 9,Starter,Monthly,Paid Search,19.0,228.0,1,13,0.0,0,71,Healthy Loyal
+CUST-3156,Kite Partners 52,Starter,Monthly,Paid Search,19.0,228.0,4,13,-18.8,0,71,Healthy Loyal
+CUST-3348,Pulse Group 50,Starter,Monthly,Organic Search,19.0,228.0,3,14,7.7,0,71,Healthy Loyal
+CUST-3363,Strata Commerce 65,Starter,Monthly,Organic Search,19.0,228.0,3,14,55.6,0,71,Healthy Loyal
+CUST-3017,Lumen Works 10,Starter,Monthly,Paid Search,19.0,228.0,5,15,36.4,0,71,Healthy Loyal
+CUST-3398,Flux Partners 3,Starter,Monthly,Partner Referral,19.0,228.0,2,15,50.0,0,71,Healthy Loyal
+CUST-3508,Ion Technologies 16,Starter,Monthly,Organic Search,19.0,228.0,2,15,25.0,0,71,Healthy Loyal
+CUST-1400,Pulse Solutions 42,Starter,Monthly,Paid Social,19.0,228.0,19,15,7.1,0,71,Healthy Loyal
+CUST-3171,Shift Ops 67,Starter,Monthly,Paid Social,19.0,228.0,4,16,23.1,0,71,Healthy Loyal
+CUST-3507,Echo Interactive 15,Starter,Monthly,Partner Referral,19.0,228.0,2,16,6.7,0,71,Healthy Loyal
+CUST-3179,Scale Interactive 75,Starter,Monthly,Paid Social,19.0,228.0,4,17,70.0,0,71,Healthy Loyal
+CUST-3336,Strata Studio 38,Starter,Monthly,Paid Social,19.0,228.0,3,17,0.0,0,71,Healthy Loyal
+CUST-3021,Ion Group 14,Starter,Monthly,Paid Search,19.0,228.0,5,17,21.4,0,71,Healthy Loyal
+CUST-3391,Strata Commerce 93,Starter,Monthly,Paid Social,19.0,228.0,2,18,5.9,0,71,Healthy Loyal
+CUST-3246,Spark Interactive 45,Starter,Monthly,Paid Social,19.0,228.0,3,15,-16.7,0,73,Healthy Loyal
+CUST-3155,Nexus Labs 51,Starter,Monthly,Organic Search,19.0,228.0,4,15,15.4,0,73,Healthy Loyal
+CUST-2962,Unity Studio 52,Starter,Monthly,Paid Social,19.0,228.0,5,15,7.1,0,73,Healthy Loyal
+CUST-3254,Delta HQ 53,Starter,Monthly,Paid Social,19.0,228.0,3,15,0.0,0,73,Healthy Loyal
+CUST-2974,Pivot Ventures 64,Starter,Monthly,Paid Social,19.0,228.0,5,16,-20.0,0,73,Healthy Loyal
+CUST-3647,Grid Systems 58,Starter,Monthly,Paid Social,19.0,228.0,1,16,0.0,0,73,Healthy Loyal
+CUST-3024,Zenith Works 17,Starter,Monthly,Paid Social,19.0,228.0,5,16,166.7,0,73,Healthy Loyal
+CUST-3339,Flux Technologies 41,Starter,Monthly,Paid Social,19.0,228.0,3,17,13.3,0,73,Healthy Loyal
+CUST-1325,Pivot Ops 64,Starter,Monthly,Paid Search,19.0,228.0,20,17,13.3,0,73,Healthy Loyal
+CUST-3634,Shift HQ 45,Starter,Monthly,Partner Referral,19.0,228.0,1,17,0.0,0,73,Healthy Loyal
+CUST-2397,Bloom Interactive 69,Starter,Monthly,Organic Search,19.0,228.0,10,17,21.4,0,73,Healthy Loyal
+CUST-3042,Delta Group 35,Starter,Monthly,Partner Referral,19.0,228.0,5,17,13.3,0,73,Healthy Loyal
+CUST-3484,Spark Interactive 89,Starter,Monthly,Organic Search,19.0,228.0,2,17,21.4,0,73,Healthy Loyal
+CUST-2806,Crest Co 90,Starter,Monthly,Paid Social,19.0,228.0,7,17,21.4,0,73,Healthy Loyal
+CUST-2969,Wave Analytics 59,Starter,Monthly,Partner Referral,19.0,228.0,5,17,0.0,0,73,Healthy Loyal
+CUST-3180,Craft Analytics 76,Starter,Monthly,Paid Search,19.0,228.0,4,18,28.6,0,73,Healthy Loyal
+CUST-3230,Wave HQ 29,Starter,Monthly,Paid Search,19.0,228.0,3,18,-21.7,0,73,Healthy Loyal
+CUST-3512,Scale Ops 20,Starter,Monthly,Organic Search,19.0,228.0,2,18,38.5,0,73,Healthy Loyal
+CUST-3163,Delta Solutions 59,Starter,Monthly,Partner Referral,19.0,228.0,4,18,50.0,0,73,Healthy Loyal
+CUST-2753,Wave Works 37,Starter,Monthly,Organic Search,19.0,228.0,7,18,20.0,0,73,Healthy Loyal
+CUST-3120,Pivot Labs 16,Starter,Monthly,Paid Social,19.0,228.0,4,18,38.5,0,73,Healthy Loyal
+CUST-3233,Scale Group 32,Starter,Monthly,Paid Search,19.0,228.0,3,18,0.0,0,73,Healthy Loyal
+CUST-3639,Unity Partners 50,Starter,Monthly,Partner Referral,19.0,228.0,1,18,0.0,0,73,Healthy Loyal
+CUST-3676,Forge Ventures 87,Starter,Monthly,Paid Social,19.0,228.0,1,18,0.0,0,73,Healthy Loyal
+CUST-3125,Ripple Solutions 21,Starter,Monthly,Product-Led Viral,19.0,228.0,4,20,5.3,0,73,Healthy Loyal
+CUST-3146,Halo Analytics 42,Starter,Monthly,Product-Led Viral,19.0,228.0,4,20,33.3,0,73,Healthy Loyal
+CUST-3286,Scale HQ 85,Starter,Monthly,Paid Social,19.0,228.0,3,21,16.7,0,73,Healthy Loyal
+CUST-3552,Crest Systems 60,Starter,Monthly,Partner Referral,19.0,228.0,1,22,0.0,0,73,Healthy Loyal
+CUST-1760,Tempo Works 14,Starter,Monthly,Paid Search,19.0,228.0,16,14,7.7,0,79,Healthy Loyal
+CUST-3303,Velo Media 5,Starter,Monthly,Paid Social,19.0,228.0,3,16,14.3,0,79,Healthy Loyal
+CUST-3260,Spark Digital 59,Starter,Monthly,Paid Social,19.0,228.0,3,16,-20.0,0,79,Healthy Loyal
+CUST-3224,Cloud Analytics 23,Starter,Monthly,Paid Social,19.0,228.0,4,17,6.3,0,79,Healthy Loyal
+CUST-1626,Kite Technologies 74,Starter,Monthly,Organic Search,19.0,228.0,17,15,-11.8,0,81,Healthy Loyal
+CUST-3029,Cloud Ventures 22,Starter,Monthly,Partner Referral,19.0,228.0,5,15,50.0,0,81,Healthy Loyal
+CUST-3113,Shift Works 9,Starter,Monthly,Paid Search,19.0,228.0,4,15,-21.1,0,81,Healthy Loyal
+CUST-3320,Kite Ops 22,Starter,Monthly,Partner Referral,19.0,228.0,3,15,-16.7,0,81,Healthy Loyal
+CUST-2795,Halo Technologies 79,Starter,Monthly,Paid Social,19.0,228.0,7,15,-28.6,0,81,Healthy Loyal
+CUST-3559,Ridge Interactive 67,Starter,Monthly,Paid Social,19.0,228.0,1,15,0.0,0,81,Healthy Loyal
+CUST-1734,Spark Digital 85,Starter,Monthly,Paid Search,19.0,228.0,16,15,-25.0,0,81,Healthy Loyal
+CUST-3276,Metric Partners 75,Starter,Monthly,Paid Search,19.0,228.0,3,15,-25.0,0,81,Healthy Loyal
+CUST-3592,Zenith Ventures 3,Starter,Monthly,Organic Search,19.0,228.0,1,16,0.0,0,81,Healthy Loyal
+CUST-1440,Strata Partners 82,Starter,Monthly,Paid Search,19.0,228.0,19,16,14.3,0,81,Healthy Loyal
+CUST-3379,Zenith Partners 81,Starter,Monthly,Paid Search,19.0,228.0,2,16,23.1,0,81,Healthy Loyal
+CUST-2946,Bright HQ 36,Starter,Monthly,Paid Social,19.0,228.0,6,16,-5.9,0,81,Healthy Loyal
+CUST-3675,Scale Systems 86,Starter,Monthly,Paid Search,19.0,228.0,1,17,0.0,0,81,Healthy Loyal
+CUST-2194,Echo Media 60,Starter,Monthly,Product-Led Viral,19.0,228.0,12,17,0.0,0,81,Healthy Loyal
+CUST-1554,Halo HQ 2,Starter,Monthly,Organic Search,19.0,228.0,18,17,0.0,0,81,Healthy Loyal
+CUST-3594,Bloom Ops 5,Starter,Monthly,Paid Social,19.0,228.0,1,17,0.0,0,81,Healthy Loyal
+CUST-3672,Spark Partners 83,Starter,Monthly,Paid Search,19.0,228.0,1,17,0.0,0,81,Healthy Loyal
+CUST-2598,Tempo Labs 76,Starter,Monthly,Organic Search,19.0,228.0,8,17,0.0,0,81,Healthy Loyal
+CUST-1769,Forge Partners 23,Starter,Monthly,Paid Social,19.0,228.0,16,18,-5.3,0,81,Healthy Loyal
+CUST-2912,Flux Systems 2,Starter,Monthly,Organic Search,19.0,228.0,6,18,5.9,0,81,Healthy Loyal
+CUST-3579,Zenith Digital 87,Starter,Monthly,Paid Search,19.0,228.0,1,18,0.0,0,81,Healthy Loyal
+CUST-2275,Flux Co 44,Starter,Monthly,Paid Social,19.0,228.0,11,18,50.0,0,81,Healthy Loyal
+CUST-1964,Cloud Group 24,Starter,Monthly,Partner Referral,19.0,228.0,14,18,-21.7,0,81,Healthy Loyal
+CUST-2430,Vector Co 5,Starter,Monthly,Paid Social,19.0,228.0,10,18,20.0,0,81,Healthy Loyal
+CUST-2576,Strata Digital 54,Starter,Monthly,Paid Search,19.0,228.0,8,18,80.0,0,81,Healthy Loyal
+CUST-3103,Shift Ventures 96,Starter,Monthly,Organic Search,19.0,228.0,4,18,-14.3,0,81,Healthy Loyal
+CUST-3079,Nexus Labs 72,Starter,Monthly,Organic Search,19.0,228.0,5,18,80.0,0,81,Healthy Loyal
+CUST-3651,Echo Systems 62,Starter,Monthly,Organic Search,19.0,228.0,1,20,0.0,0,81,Healthy Loyal
+CUST-1177,Bright Solutions 13,Starter,Monthly,Paid Search,19.0,228.0,22,24,14.3,0,81,Healthy Loyal
+CUST-1912,Vector Solutions 69,Starter,Monthly,Product-Led Viral,19.0,228.0,14,26,13.0,0,81,Healthy Loyal
+CUST-1904,Ridge HQ 61,Starter,Monthly,Organic Search,19.0,228.0,14,19,-9.5,0,83,Healthy Loyal
+CUST-3434,Strata Digital 39,Starter,Monthly,Paid Social,19.0,228.0,2,19,-13.6,0,83,Healthy Loyal
+CUST-3082,Bloom Group 75,Starter,Monthly,Paid Social,19.0,228.0,5,19,0.0,0,83,Healthy Loyal
+CUST-2203,Kite Partners 69,Starter,Monthly,Paid Search,19.0,228.0,12,19,-5.0,0,83,Healthy Loyal
+CUST-3667,Vector Media 78,Starter,Monthly,Product-Led Viral,19.0,228.0,1,20,0.0,0,83,Healthy Loyal
+CUST-3436,Metric Analytics 41,Starter,Monthly,Partner Referral,19.0,228.0,2,20,-4.8,0,83,Healthy Loyal
+CUST-3424,Scale Interactive 29,Starter,Monthly,Partner Referral,19.0,228.0,2,20,5.3,0,83,Healthy Loyal
+CUST-2402,Flux Interactive 74,Starter,Monthly,Paid Social,19.0,228.0,10,20,5.3,0,83,Healthy Loyal
+CUST-3108,Grid Works 4,Starter,Monthly,Paid Search,19.0,228.0,4,20,25.0,0,83,Healthy Loyal
+CUST-2076,Ridge Media 39,Starter,Monthly,Paid Search,19.0,228.0,13,20,17.6,0,83,Healthy Loyal
+CUST-2722,Forge Ventures 6,Starter,Monthly,Product-Led Viral,19.0,228.0,7,20,33.3,0,83,Healthy Loyal
+CUST-3206,Bloom Studio 5,Starter,Monthly,Paid Search,19.0,228.0,4,20,0.0,0,83,Healthy Loyal
+CUST-2437,Pulse Labs 12,Starter,Monthly,Paid Search,19.0,228.0,10,21,23.5,0,83,Healthy Loyal
+CUST-1073,Cloud Group 6,Starter,Monthly,Paid Social,19.0,228.0,23,21,61.5,0,83,Healthy Loyal
+CUST-2036,Pivot Ventures 96,Starter,Monthly,Paid Search,19.0,228.0,13,21,-4.5,0,83,Healthy Loyal
+CUST-3589,Apex Digital 0,Starter,Monthly,Paid Search,19.0,228.0,1,22,0.0,0,83,Healthy Loyal
+CUST-3591,Craft Ventures 2,Starter,Monthly,Paid Social,19.0,228.0,1,22,0.0,0,83,Healthy Loyal
+CUST-3217,Cloud Studio 16,Starter,Monthly,Partner Referral,19.0,228.0,4,22,-4.3,0,83,Healthy Loyal
+CUST-3068,Unity HQ 61,Starter,Monthly,Paid Social,19.0,228.0,5,23,35.3,0,83,Healthy Loyal
+CUST-1468,Cloud Collective 13,Starter,Monthly,Partner Referral,19.0,228.0,19,23,27.8,0,83,Healthy Loyal
+CUST-1813,Grid Labs 67,Starter,Monthly,Product-Led Viral,19.0,228.0,15,23,15.0,0,83,Healthy Loyal
+CUST-1266,Pivot Labs 5,Starter,Monthly,Organic Search,19.0,228.0,21,24,26.3,0,83,Healthy Loyal
+CUST-2886,Halo Co 73,Starter,Monthly,Organic Search,19.0,228.0,6,26,44.4,0,83,Healthy Loyal
+CUST-2687,Orbit Media 68,Starter,Monthly,Partner Referral,19.0,228.0,7,27,22.7,0,83,Healthy Loyal
+CUST-2374,Vector Interactive 46,Starter,Monthly,Paid Social,19.0,228.0,10,15,-16.7,0,89,Healthy Loyal
+CUST-3515,Ripple Interactive 23,Starter,Monthly,Paid Search,19.0,228.0,2,15,-25.0,0,89,Healthy Loyal
+CUST-2240,Apex HQ 9,Starter,Monthly,Organic Search,19.0,228.0,11,15,-6.3,0,89,Healthy Loyal
+CUST-1164,Velo Solutions 0,Starter,Monthly,Product-Led Viral,19.0,228.0,22,18,-5.3,0,89,Healthy Loyal
+CUST-2396,Velo Technologies 68,Starter,Monthly,Partner Referral,19.0,228.0,10,19,-13.6,0,91,Healthy Loyal
+CUST-3366,Pulse Commerce 68,Starter,Monthly,Paid Search,19.0,228.0,3,19,18.8,0,91,Healthy Loyal
+CUST-1586,Wave Co 34,Starter,Monthly,Paid Search,19.0,228.0,17,19,-24.0,0,91,Healthy Loyal
+CUST-2356,Forge Commerce 28,Starter,Monthly,Paid Search,19.0,228.0,10,19,-5.0,0,91,Healthy Loyal
+CUST-3661,Cloud Analytics 72,Starter,Monthly,Organic Search,19.0,228.0,1,19,0.0,0,91,Healthy Loyal
+CUST-3681,Orbit Ventures 92,Starter,Monthly,Partner Referral,19.0,228.0,1,19,0.0,0,91,Healthy Loyal
+CUST-2715,Forge HQ 96,Starter,Monthly,Partner Referral,19.0,228.0,7,19,46.2,0,91,Healthy Loyal
+CUST-3003,Nexus Commerce 93,Starter,Monthly,Paid Search,19.0,228.0,5,19,18.8,0,91,Healthy Loyal
+CUST-3078,Kite HQ 71,Starter,Monthly,Paid Search,19.0,228.0,5,19,26.7,0,91,Healthy Loyal
+CUST-1072,Nexus Solutions 5,Starter,Monthly,Partner Referral,19.0,228.0,23,20,25.0,0,91,Healthy Loyal
+CUST-1317,Apex Technologies 56,Starter,Monthly,Paid Search,19.0,228.0,20,20,-4.8,0,91,Healthy Loyal
+CUST-2047,Shift HQ 10,Starter,Monthly,Partner Referral,19.0,228.0,13,20,33.3,0,91,Healthy Loyal
+CUST-2367,Kite Interactive 39,Starter,Monthly,Paid Social,19.0,228.0,10,20,-13.0,0,91,Healthy Loyal
+CUST-3413,Lumen Ventures 18,Starter,Monthly,Paid Search,19.0,228.0,2,20,17.6,0,91,Healthy Loyal
+CUST-1667,Halo Analytics 18,Starter,Monthly,Organic Search,19.0,228.0,17,20,-13.0,0,91,Healthy Loyal
+CUST-3557,Spark Interactive 65,Starter,Monthly,Paid Search,19.0,228.0,1,20,0.0,0,91,Healthy Loyal
+CUST-3645,Craft Systems 56,Starter,Monthly,Partner Referral,19.0,228.0,1,21,0.0,0,91,Healthy Loyal
+CUST-2889,Echo Partners 76,Starter,Monthly,Paid Search,19.0,228.0,6,21,31.3,0,91,Healthy Loyal
+CUST-3384,Quanta Studio 86,Starter,Monthly,Organic Search,19.0,228.0,2,22,-15.4,0,91,Healthy Loyal
+CUST-1534,Forge HQ 79,Starter,Monthly,Product-Led Viral,19.0,228.0,18,22,10.0,0,91,Healthy Loyal
+CUST-2560,Forge Collective 38,Starter,Monthly,Organic Search,19.0,228.0,9,22,-15.4,0,91,Healthy Loyal
+CUST-1812,Crest Digital 66,Starter,Monthly,Organic Search,19.0,228.0,15,22,29.4,0,91,Healthy Loyal
+CUST-1648,Wave Co 96,Starter,Monthly,Paid Social,19.0,228.0,17,23,15.0,0,91,Healthy Loyal
+CUST-3160,Unity Works 56,Starter,Monthly,Paid Social,19.0,228.0,4,23,64.3,0,91,Healthy Loyal
+CUST-2550,Ridge HQ 28,Starter,Monthly,Paid Search,19.0,228.0,9,23,9.5,0,91,Healthy Loyal
+CUST-2145,Grid Labs 11,Starter,Monthly,Product-Led Viral,19.0,228.0,12,24,14.3,0,91,Healthy Loyal
+CUST-3141,Ripple Solutions 37,Starter,Monthly,Product-Led Viral,19.0,228.0,4,24,20.0,0,91,Healthy Loyal
+CUST-3397,Ion Interactive 2,Starter,Monthly,Paid Search,19.0,228.0,2,25,38.9,0,91,Healthy Loyal
+CUST-3095,Shift Group 88,Starter,Monthly,Partner Referral,19.0,228.0,4,25,31.6,0,91,Healthy Loyal
+CUST-3137,Spark Technologies 33,Starter,Monthly,Paid Search,19.0,228.0,4,25,19.0,0,91,Healthy Loyal
+CUST-2136,Zenith Media 2,Starter,Monthly,Paid Search,19.0,228.0,12,27,42.1,0,91,Healthy Loyal
+CUST-2335,Quanta Systems 7,Starter,Monthly,Partner Referral,19.0,228.0,10,27,58.8,0,91,Healthy Loyal
+CUST-2221,Lumen Digital 87,Starter,Monthly,Product-Led Viral,19.0,228.0,11,30,25.0,0,91,Healthy Loyal
+CUST-3394,Ridge Commerce 96,Starter,Monthly,Paid Social,19.0,228.0,2,20,-9.1,0,99,Healthy Loyal
+CUST-3307,Apex Partners 9,Starter,Monthly,Paid Social,19.0,228.0,3,20,5.3,0,99,Healthy Loyal
+CUST-2811,Apex Commerce 95,Starter,Monthly,Paid Search,19.0,228.0,7,22,15.8,0,99,Healthy Loyal
+CUST-3186,Metric Solutions 82,Starter,Monthly,Partner Referral,19.0,228.0,4,23,0.0,0,99,Healthy Loyal
+CUST-2596,Delta Interactive 74,Starter,Monthly,Paid Social,19.0,228.0,8,23,15.0,0,99,Healthy Loyal
+CUST-2454,Craft Technologies 29,Starter,Monthly,Paid Search,19.0,228.0,9,27,17.4,0,99,Healthy Loyal
+CUST-2985,Ripple Collective 75,Starter,Annual,Paid Search,16.15,193.8,5,5,-50.0,1,3,At-Risk Low Value
+CUST-2890,Strata Media 77,Starter,Annual,Partner Referral,16.15,193.8,6,6,-50.0,1,3,At-Risk Low Value
+CUST-2814,Delta Media 1,Starter,Annual,Product-Led Viral,16.15,193.8,6,1,-87.5,0,21,At-Risk Low Value
+CUST-2717,Ridge Digital 1,Starter,Annual,Organic Search,16.15,193.8,7,2,-50.0,0,21,At-Risk Low Value
+CUST-3059,Ridge Technologies 52,Starter,Annual,Paid Social,16.15,193.8,5,3,-50.0,0,21,At-Risk Low Value
+CUST-1937,Metric Group 94,Starter,Annual,Organic Search,16.15,193.8,14,5,-37.5,0,21,At-Risk Low Value
+CUST-2981,Metric Solutions 71,Starter,Annual,Paid Search,16.15,193.8,5,6,-40.0,0,21,At-Risk Low Value
+CUST-1690,Halo Media 41,Starter,Annual,Partner Referral,16.15,193.8,16,2,-50.0,0,29,At-Risk Low Value
+CUST-2847,Orbit Partners 34,Starter,Annual,Paid Search,16.15,193.8,6,6,-50.0,0,29,At-Risk Low Value
+CUST-2045,Kite Works 8,Starter,Annual,Paid Search,16.15,193.8,13,7,-50.0,0,29,At-Risk Low Value
+CUST-2989,Zenith Solutions 79,Starter,Annual,Paid Search,16.15,193.8,5,8,-38.5,0,35,At-Risk Low Value
+CUST-3367,Bright Partners 69,Starter,Annual,Paid Search,16.15,193.8,3,3,50.0,0,37,At-Risk Low Value
+CUST-3521,Nexus Collective 29,Starter,Annual,Paid Social,16.15,193.8,2,4,-20.0,0,37,At-Risk Low Value
+CUST-2496,Nexus Partners 71,Starter,Annual,Paid Social,16.15,193.8,9,5,-16.7,0,37,At-Risk Low Value
+CUST-2487,Nexus Interactive 62,Starter,Annual,Organic Search,16.15,193.8,9,6,0.0,0,37,At-Risk Low Value
+CUST-3119,Ridge Digital 15,Starter,Annual,Paid Social,16.15,193.8,4,6,20.0,0,37,At-Risk Low Value
+CUST-3358,Crest Digital 60,Starter,Annual,Organic Search,16.15,193.8,3,7,75.0,0,37,At-Risk Low Value
+CUST-2675,Ripple Technologies 56,Starter,Annual,Partner Referral,16.15,193.8,8,7,-22.2,0,37,At-Risk Low Value
+CUST-3207,Zenith Group 6,Starter,Annual,Partner Referral,16.15,193.8,4,8,0.0,1,41,At-Risk Low Value
+CUST-3629,Quanta HQ 40,Starter,Annual,Organic Search,16.15,193.8,1,12,0.0,1,43,At-Risk Low Value
+CUST-2288,Spark Ventures 57,Starter,Annual,Paid Search,16.15,193.8,11,8,-11.1,0,51,Needs Attention
+CUST-1058,Tempo Group 88,Starter,Annual,Organic Search,16.15,193.8,24,8,0.0,0,51,Needs Attention
+CUST-3447,Shift Group 52,Starter,Annual,Organic Search,16.15,193.8,2,9,-10.0,0,51,Needs Attention
+CUST-1880,Zenith Digital 37,Starter,Annual,Organic Search,16.15,193.8,15,9,12.5,0,51,Needs Attention
+CUST-3485,Echo HQ 90,Starter,Annual,Organic Search,16.15,193.8,2,9,28.6,0,51,Needs Attention
+CUST-2142,Pivot Systems 8,Starter,Annual,Paid Search,16.15,193.8,12,9,-30.8,0,51,Needs Attention
+CUST-2595,Grid Ventures 73,Starter,Annual,Paid Search,16.15,193.8,8,10,42.9,0,51,Needs Attention
+CUST-2179,Pulse Labs 45,Starter,Annual,Paid Social,16.15,193.8,12,10,100.0,0,51,Needs Attention
+CUST-3560,Bloom Technologies 68,Starter,Annual,Paid Social,16.15,193.8,1,10,0.0,0,51,Needs Attention
+CUST-2319,Quanta Works 88,Starter,Annual,Product-Led Viral,16.15,193.8,11,10,42.9,0,51,Needs Attention
+CUST-3129,Metric Group 25,Starter,Annual,Paid Search,16.15,193.8,4,11,450.0,1,51,Needs Attention
+CUST-3290,Strata Solutions 89,Starter,Annual,Organic Search,16.15,193.8,3,11,-26.7,1,53,Needs Attention
+CUST-3345,Velo Systems 47,Starter,Annual,Organic Search,16.15,193.8,3,10,-16.7,0,61,Needs Attention
+CUST-1927,Scale Commerce 84,Starter,Annual,Paid Social,16.15,193.8,14,11,-8.3,0,61,Needs Attention
+CUST-2521,Wave Group 96,Starter,Annual,Organic Search,16.15,193.8,9,11,37.5,0,61,Needs Attention
+CUST-1849,Spark Group 6,Starter,Annual,Partner Referral,16.15,193.8,15,11,0.0,0,61,Needs Attention
+CUST-3422,Bright Group 27,Starter,Annual,Paid Social,16.15,193.8,2,11,10.0,0,61,Needs Attention
+CUST-1006,Bright Co 36,Starter,Annual,Product-Led Viral,16.15,193.8,24,11,-15.4,0,61,Needs Attention
+CUST-2285,Scale Interactive 54,Starter,Annual,Partner Referral,16.15,193.8,11,12,33.3,0,61,Needs Attention
+CUST-2249,Pivot Digital 18,Starter,Annual,Paid Search,16.15,193.8,11,12,-7.7,0,61,Needs Attention
+CUST-3433,Zenith Partners 38,Starter,Annual,Paid Search,16.15,193.8,2,13,0.0,0,61,Needs Attention
+CUST-3272,Kite Solutions 71,Starter,Annual,Paid Social,16.15,193.8,3,13,62.5,0,61,Needs Attention
+CUST-2787,Spark Commerce 71,Starter,Annual,Paid Social,16.15,193.8,7,13,18.2,0,61,Needs Attention
+CUST-2850,Nexus Interactive 37,Starter,Annual,Partner Referral,16.15,193.8,6,14,-6.7,0,61,Needs Attention
+CUST-2857,Delta Works 44,Starter,Annual,Paid Social,16.15,193.8,6,14,75.0,0,61,Needs Attention
+CUST-2570,Velo Group 48,Starter,Annual,Organic Search,16.15,193.8,8,14,-12.5,1,61,Needs Attention
+CUST-2569,Pivot Systems 47,Starter,Annual,Partner Referral,16.15,193.8,8,10,-44.4,0,63,Needs Attention
+CUST-1677,Craft Interactive 28,Starter,Annual,Product-Led Viral,16.15,193.8,16,10,-23.1,0,69,Healthy Loyal
+CUST-1887,Orbit Analytics 44,Starter,Annual,Organic Search,16.15,193.8,14,10,66.7,0,69,Healthy Loyal
+CUST-3275,Flux Commerce 74,Starter,Annual,Organic Search,16.15,193.8,3,12,0.0,0,69,Healthy Loyal
+CUST-2594,Flux Commerce 72,Starter,Annual,Partner Referral,16.15,193.8,8,13,116.7,0,69,Healthy Loyal
+CUST-3494,Grid Ops 2,Starter,Annual,Organic Search,16.15,193.8,2,13,-7.1,0,69,Healthy Loyal
+CUST-3529,Cloud Labs 37,Starter,Annual,Partner Referral,16.15,193.8,1,11,0.0,0,71,Healthy Loyal
+CUST-3252,Metric Labs 51,Starter,Annual,Organic Search,16.15,193.8,3,12,0.0,0,71,Healthy Loyal
+CUST-2623,Delta Partners 4,Starter,Annual,Paid Social,16.15,193.8,8,15,-6.3,0,71,Healthy Loyal
+CUST-2731,Zenith Studio 15,Starter,Annual,Partner Referral,16.15,193.8,7,15,-11.8,0,71,Healthy Loyal
+CUST-3593,Echo Interactive 4,Starter,Annual,Organic Search,16.15,193.8,1,15,0.0,0,71,Healthy Loyal
+CUST-2695,Halo Labs 76,Starter,Annual,Product-Led Viral,16.15,193.8,7,15,66.7,0,71,Healthy Loyal
+CUST-2465,Delta Commerce 40,Starter,Annual,Organic Search,16.15,193.8,9,15,7.1,0,71,Healthy Loyal
+CUST-3658,Unity Group 69,Starter,Annual,Product-Led Viral,16.15,193.8,1,16,0.0,0,71,Healthy Loyal
+CUST-2843,Wave Group 30,Starter,Annual,Paid Search,16.15,193.8,6,16,14.3,0,71,Healthy Loyal
+CUST-3229,Nexus Group 28,Starter,Annual,Paid Search,16.15,193.8,3,16,33.3,0,71,Healthy Loyal
+CUST-2282,Grid Studio 51,Starter,Annual,Organic Search,16.15,193.8,11,17,54.5,0,71,Healthy Loyal
+CUST-2880,Lumen Solutions 67,Starter,Annual,Organic Search,16.15,193.8,6,17,21.4,0,71,Healthy Loyal
+CUST-1869,Pivot Analytics 26,Starter,Annual,Organic Search,16.15,193.8,15,17,88.9,0,71,Healthy Loyal
+CUST-3553,Spark Digital 61,Starter,Annual,Organic Search,16.15,193.8,1,17,0.0,1,71,Healthy Loyal
+CUST-1097,Kite Technologies 30,Starter,Annual,Organic Search,16.15,193.8,23,18,50.0,0,71,Healthy Loyal
+CUST-2824,Nexus Ventures 11,Starter,Annual,Organic Search,16.15,193.8,6,11,-21.4,0,79,Healthy Loyal
+CUST-2409,Vector Ops 81,Starter,Annual,Organic Search,16.15,193.8,10,15,15.4,0,79,Healthy Loyal
+CUST-3104,Kite Works 0,Starter,Annual,Paid Search,16.15,193.8,4,15,-11.8,0,81,Healthy Loyal
+CUST-2819,Cloud Solutions 6,Starter,Annual,Organic Search,16.15,193.8,6,16,14.3,0,81,Healthy Loyal
+CUST-3245,Echo Solutions 44,Starter,Annual,Paid Search,16.15,193.8,3,15,-6.3,0,89,Healthy Loyal
+CUST-1955,Craft Collective 15,Starter,Annual,Organic Search,16.15,193.8,14,18,-14.3,0,89,Healthy Loyal
+CUST-2950,Nexus HQ 40,Starter,Annual,Product-Led Viral,16.15,193.8,5,20,0.0,0,91,Healthy Loyal
+CUST-3244,Zenith Group 43,Starter,Annual,Partner Referral,16.15,193.8,3,20,17.6,0,91,Healthy Loyal
+CUST-2613,Zenith Analytics 91,Starter,Annual,Organic Search,16.15,193.8,8,20,25.0,0,91,Healthy Loyal
+CUST-3030,Echo Partners 23,Starter,Annual,Organic Search,16.15,193.8,5,20,25.0,0,91,Healthy Loyal
+CUST-3302,Forge Digital 4,Starter,Annual,Paid Search,16.15,193.8,3,19,-5.0,0,99,Healthy Loyal
+CUST-2281,Bloom Labs 50,Starter,Annual,Partner Referral,16.15,193.8,11,22,-4.3,0,99,Healthy Loyal
+CUST-3537,Lumen Studio 45,Starter,Annual,Organic Search,16.15,193.8,1,24,0.0,0,99,Healthy Loyal
+CUST-2893,Kite Commerce 80,Starter,Annual,Organic Search,16.15,193.8,6,26,-3.7,0,99,Healthy Loyal
